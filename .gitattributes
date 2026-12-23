@@ -4,3 +4,5 @@
 *.zip binary
 # XDFs are XML but multi-megabyte; keep them byte-exact and out of text diffs
 *.xdf -text -diff linguist-generated
+# Spreadsheets: binary, keep out of text diffs
+*.xlsx binary
