@@ -39096,7 +39096,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x1A1" flags="0x0">
     <title>O2/Closed-Loop :: Threshold @0x15593A</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 03a1b6; subsystem O2/Closed-Loop. Stock 90 (u16 0..65535). Near maps: HO2 Monitor :: Enable Max Vacuum vs Baro x RPM (flat); Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 03a1b6 (ESD solenoid diagnostic/monitor); subsystem O2/Closed-Loop. Stock 90 (u16 0..65535). Near maps: HO2 Monitor :: Enable Max Vacuum vs Baro x RPM (flat); Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="47" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x15593A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -39132,7 +39132,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x1A4" flags="0x0">
     <title>O2/Closed-Loop :: Threshold @0x155940</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 03a32e; subsystem O2/Closed-Loop. Stock 3 (u16 0..65535). Near maps: HO2 Monitor :: Enable Max Vacuum vs Baro x RPM (flat); Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 03a32e (ESD solenoid diagnostic/monitor); subsystem O2/Closed-Loop. Stock 3 (u16 0..65535). Near maps: HO2 Monitor :: Enable Max Vacuum vs Baro x RPM (flat); Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="47" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155940" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -39144,7 +39144,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x1A5" flags="0x0">
     <title>Steering Damper :: factor (inferred) @0x155942</title>
-    <description>INFERRED by proximity (verify); role operand; reader 03a0be; subsystem Speed/Wheel. Stock 4260 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 03a0be (ESD solenoid diagnostic/monitor); subsystem Speed/Wheel. Stock 4260 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155942" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -43736,14 +43736,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB6A">
     <title>Diagnostics - HO2 :: factor (inferred; subsystem by proximity) @0x155C2D</title>
-    <description>INFERRED by proximity (verify); role operand; reader 03986e. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 03986e (sensor monitor id 0x35 (range low)). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155C2D" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB6B">
     <title>Diagnostics - HO2 :: factor (inferred; subsystem by proximity) @0x155C2E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 039972. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 039972 (sensor monitor id 0x34 (range high)). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155C2E" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -43778,7 +43778,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB70">
     <title>Diagnostics - HO2 :: factor (inferred; subsystem by proximity) @0x155C33</title>
-    <description>INFERRED by proximity (verify); role operand; reader 03b190. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 03b190 (position-sensor monitor id 0x36). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155C33" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -44401,7 +44401,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB8D">
     <title>Diagnostics - HO2 :: factor (inferred; subsystem by proximity) @0x155C73</title>
-    <description>INFERRED by proximity (verify); role operand; reader 041548. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 041548 (sensor monitor id 0x37 (fault)). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155C73" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -45059,7 +45059,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x350" flags="0x0">
     <title>Table/array base @0x166E50</title>
-    <description>code-traced (conf LOW); role map; reader 04ff2e. Stock 131 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04ff2e (idle per-channel servo update). Stock 131 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166E50" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45071,7 +45071,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x351" flags="0x0">
     <title>Table/array base @0x166E54</title>
-    <description>code-traced (conf LOW); role map; reader 04ff2e. Stock 16384 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04ff2e (idle per-channel servo update). Stock 16384 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166E54" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45083,7 +45083,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x352" flags="0x0">
     <title>Table/array base @0x166E58</title>
-    <description>code-traced (conf LOW); role map; reader 04ff2e. Stock 65535 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04ff2e (idle per-channel servo update). Stock 65535 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166E58" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45155,7 +45155,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x358" flags="0x0">
     <title>Table/array base @0x166E6C</title>
-    <description>code-traced (conf LOW); role map; reader 04ff2e. Stock 1311 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04ff2e (idle per-channel servo update). Stock 1311 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166E6C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45505,7 +45505,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x374" flags="0x0">
     <title>Table/array base @0x166EB6</title>
-    <description>code-traced (conf LOW); role map; reader 04ff2e. Stock 50 (u8 0..255).</description>
+    <description>code-traced (conf LOW); role map; reader 04ff2e (idle per-channel servo update). Stock 50 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166EB6" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48674,7 +48674,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x463" flags="0x0">
     <title>Table/array base @0x16715C</title>
-    <description>code-traced (conf LOW); role map; reader 04ff2e. Stock 34079 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04ff2e (idle per-channel servo update). Stock 34079 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16715C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48686,7 +48686,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x464" flags="0x0">
     <title>Table/array base @0x16719C</title>
-    <description>code-traced (conf LOW); role map; reader 04ff2e. Stock 31457 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04ff2e (idle per-channel servo update). Stock 31457 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16719C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51969,7 +51969,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBF5">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1702C4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 055016; subsystem Ignition. Stock bit7 off (0x00); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 055016 (traction-control per-level block selector (slip 0xFEBF6164)); subsystem Ignition. Stock bit7 off (0x00); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x1702C4" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -55110,7 +55110,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x656" flags="0x0">
     <title>Diagnostics :: unreferenced data (inferred; subsystem by proximity) @0x172E36</title>
-    <description>INFERRED by proximity (verify); role unref; reader 078058. Stock 16384 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role unref; reader 078058 (ESD curve combine/mix). Stock 16384 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E36" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55122,7 +55122,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x657" flags="0x0">
     <title>Threshold @0x172E38</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 077a8c. Stock 512 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 077a8c (ESD activation gate (speed vs threshold 0x172E3A)). Stock 512 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E38" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55148,7 +55148,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x659" flags="0x0">
     <title>Diagnostics :: factor (inferred; subsystem by proximity) @0x172E3C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 077a8c. Stock 0 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 077a8c (ESD activation gate (speed vs threshold 0x172E3A)). Stock 0 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E3C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55232,7 +55232,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x660" flags="0x0">
     <title>Steering Damper :: factor (inferred; subsystem by proximity) @0x172E4A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078058. Stock 3277 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078058 (ESD curve combine/mix). Stock 3277 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E4A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55256,7 +55256,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x662" flags="0x0">
     <title>Threshold @0x172E4E</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 078534. Stock 4500 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 078534 (ESD enable/disable branch (0x172F28)). Stock 4500 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E4E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55268,7 +55268,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x663" flags="0x0">
     <title>Steering Damper :: factor (inferred; subsystem by proximity) @0x172E50</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078534. Stock 100 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078534 (ESD enable/disable branch (0x172F28)). Stock 100 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E50" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55280,7 +55280,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x664" flags="0x0">
     <title>Steering Damper :: factor (inferred; subsystem by proximity) @0x172E52</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078534. Stock 14909 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078534 (ESD enable/disable branch (0x172F28)). Stock 14909 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E52" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55292,7 +55292,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x665" flags="0x0">
     <title>Steering Damper :: factor (inferred; subsystem by proximity) @0x172E54</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078534. Stock 0 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078534 (ESD enable/disable branch (0x172F28)). Stock 0 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E54" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55304,7 +55304,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x666" flags="0x0">
     <title>Threshold @0x172E56</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 078534. Stock 0 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 078534 (ESD enable/disable branch (0x172F28)). Stock 0 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E56" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55316,7 +55316,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x667" flags="0x0">
     <title>Steering Damper :: factor (inferred) @0x172E58</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078308; subsystem Speed/Wheel. Stock 32768 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078308 (ESD duty-output path); subsystem Speed/Wheel. Stock 32768 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E58" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55328,7 +55328,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x668" flags="0x0">
     <title>Steering Damper :: factor (inferred) @0x172E5A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078308; subsystem Speed/Wheel. Stock 0 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078308 (ESD duty-output path); subsystem Speed/Wheel. Stock 0 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E5A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55460,7 +55460,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x673" flags="0x0">
     <title>Steering Damper :: factor (inferred; subsystem by proximity) @0x172E70</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078058. Stock 16384 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078058 (ESD curve combine/mix). Stock 16384 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E70" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55508,7 +55508,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x677" flags="0x0">
     <title>Steering Damper :: unreferenced data (inferred; subsystem by proximity) @0x172E78</title>
-    <description>INFERRED by proximity (verify); role unref; reader 078058. Stock 33 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role unref; reader 078058 (ESD curve combine/mix). Stock 33 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E78" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55532,7 +55532,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x679" flags="0x0">
     <title>Steering Damper :: factor (inferred; subsystem by proximity) @0x172E7C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078058. Stock 14582 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078058 (ESD curve combine/mix). Stock 14582 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E7C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55640,7 +55640,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x682" flags="0x0">
     <title>Fuel :: factor (inferred; subsystem by proximity) @0x172E8E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078058. Stock 13107 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078058 (ESD curve combine/mix). Stock 13107 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E8E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -56966,14 +56966,14 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFFLAG>
   <XDFFLAG uniqueid="0xC2E">
     <title>Steering Damper :: threshold (inferred; subsystem by proximity) @0x172F26</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078058. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078058 (ESD curve combine/mix). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="61" />
     <EMBEDDEDDATA mmedaddress="0x172F26" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x6DF" flags="0x0">
     <title>Steering Damper :: unreferenced data (inferred; subsystem by proximity) @0x172F27</title>
-    <description>INFERRED by proximity (verify); role unref; reader 078058. Stock 32 (u8 0..255).</description>
+    <description>INFERRED by proximity (verify); role unref; reader 078058 (ESD curve combine/mix). Stock 32 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="61" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172F27" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -56999,7 +56999,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x6E1" flags="0x0">
     <title>Threshold @0x172F29</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 078534. Stock 3 (u8 0..255).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 078534 (ESD enable/disable branch (0x172F28)). Stock 3 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="61" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172F29" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -57032,7 +57032,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFFLAG>
   <XDFFLAG uniqueid="0xC32">
     <title>Steering Damper :: factor (inferred) @0x172F2D</title>
-    <description>INFERRED by proximity (verify); role operand; reader 078308; subsystem Speed/Wheel. Stock bit7 off (0x00); 0x80=set. Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 078308 (ESD duty-output path); subsystem Speed/Wheel. Stock bit7 off (0x00); 0x80=set. Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedaddress="0x172F2D" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -62966,7 +62966,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x89C" flags="0x0">
     <title>Table/array base @0x192BA8</title>
-    <description>code-traced (conf LOW); role map; reader 08be2c. Stock 1525560 (u32 0..4294967295).</description>
+    <description>code-traced (conf LOW); role map; reader 08be2c (ETV power-mode map dispatcher (pointer table 0x192BA8 by gear x mode)). Stock 1525560 (u32 0..4294967295).</description>
     <CATEGORYMEM index="0" category="62" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x192BA8" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>

@@ -1,0 +1,64 @@
+address,name,subsystem,confidence,evidence
+0x0A201E,map interpolation (2D descriptor reader),Core,HIGH,tracing.md 1 - reads 20-byte descriptor + bilinear
+0x0A1FCA,map interpolation (1D descriptor reader),Core,HIGH,tracing.md 1
+0x0A1F60,bilinear interpolation helper,Core,HIGH,tracing.md 1
+0x0A1F9E,bilinear interpolation helper,Core,HIGH,tracing.md 1
+0x0A1B5C,clamp/scale helper (rev-limit signal),Core,MEDIUM,tracing.md 3 - called by FUN_00064506
+0x0A1CC2,clamp helper,Core,MEDIUM,tracing.md 3
+0x0A1C86,lower-bound clamp (injector base time),Fuel,MEDIUM,curated-names.json 0x1509xx
+0x024CB4,PWM actuator driver (sets channel duty),Core,HIGH,tracing.md 3o - channel 0x500 ESD solenoid drive
+0x024C5A,PWM duty setter,Core,MEDIUM,tracing.md 3o
+0x01DF42,output-enable helper,Core,MEDIUM,tracing.md 3o
+0x064506,rev limiter (engine-RPM fuel cut),Limiters,HIGH,tracing.md 3/3c - gates 0x172EA6/EA8/EAA on RPM 0xFEF02622
+0x02B720,quickshifter dispatcher (runs QS pipeline while 0x154DD2==0),Quickshifter,HIGH,tracing.md 3h / curated-names.json
+0x02A96E,quickshifter upshift detection (GP-sensor window; latches cut flags 0xFEF005A3),Quickshifter,HIGH,tracing.md 3h
+0x029F22,quickshifter cut actuator,Quickshifter,HIGH,tracing.md 3h
+0x02A698,quickshifter phase sequencer (phases 1-4; selects retard maps),Quickshifter,HIGH,tracing.md 3h
+0x02A652,quickshifter per-gear window target,Quickshifter,HIGH,tracing.md 3h
+0x028CA6,downshift auto-blip controller (output 0xFEF005C0),Quickshifter,MEDIUM,curated-names.json 0x00028ca6
+0x029198,SDMS power-mode throttle scaler (indexes mode-gain curve 0x1513B0),Throttle/ETV,HIGH,tracing.md 3g
+0x028EE4,power-mode fallback-curve selector,Throttle/ETV,MEDIUM,tracing.md 3g
+0x08BE2C,ETV power-mode map dispatcher (pointer table 0x192BA8 by gear x mode),Throttle/ETV,HIGH,tracing.md 3l
+0x08BDC8,ETV power-mode axis setup (X=APS 0xFEBF63AE Y=RPM 0xFEBF637C),Throttle/ETV,HIGH,tracing.md 3l / variables.csv
+0x08AE3E,ETV Level-2 torque-demand clamp (to 0xFEF02D98; hi/lo 0x192CEA/CEC),Throttle/ETV,HIGH,tracing.md 3n / curated-names.json
+0x08E3B8,ETV Level-2 air/torque safety monitor,Throttle/ETV,MEDIUM,tracing.md 3n
+0x08A91C,ETV direction/rate-of-change increment,Throttle/ETV,MEDIUM,curated-names.json 0x0008a91c
+0x08AFE0,ETV correction signed bias (0x8000=neutral),Throttle/ETV,MEDIUM,curated-names.json 0x0008afe0
+0x089064,altitude/baro air lookup (baro 0xFEBF6394),Throttle/ETV,MEDIUM,curated-names.json 0x00089064
+0x08C500,ECT-based ETV lookup (ECT 0xFEBF6440 to 0xFEF02E50),Throttle/ETV,MEDIUM,curated-names.json 0x0008c500
+0x055016,traction-control per-level block selector (slip 0xFEBF6164),Traction Control,HIGH,tracing.md 3k/3r / curated-names.json
+0x053DC6,idle air-control enable gate (0x1702C0),Idle,HIGH,tracing.md 3i
+0x053C0C,idle air-control feedback step (debounce 0x1702C1),Idle,HIGH,tracing.md 3i
+0x053F3E,idle airflow moving-average filter (window 0x1744AE),Idle,HIGH,tracing.md 3i
+0x04FF2E,idle per-channel servo update,Idle,MEDIUM,tracing.md 3i
+0x04D68C,per-cylinder primary injector pulse scaler,Fuel,HIGH,curated-names.json 0x0004d68c
+0x04E5FA,injector final-time scaler (deadtime + base*(K-400)/200),Fuel,HIGH,curated-names.json 0x0004e5fa
+0x04C6E8,fuel enable/cut condition test (vs vehicle speed),Fuel,MEDIUM,curated-names.json 0x0004c6e8
+0x04C8D0,fuel enable gate (==0x80),Fuel,MEDIUM,curated-names.json 0x0004c8d0
+0x056EC4,ignition correction enable gate (map 0x167834 vs IAT),Ignition,MEDIUM,curated-names.json 0x00056ec4
+0x056F9E,ignition correction enable gate (map 0x167848),Ignition,MEDIUM,curated-names.json 0x00056f9e
+0x057082,ignition timing-correction ramp rate,Ignition,MEDIUM,curated-names.json 0x00057082
+0x02DA0E,cruise/speed-governor set-speed tracker,Cruise,LOW,tracing.md 3g - ported labels; cruise not on GSX-R1000R
+0x02E0AE,cruise governor target ramp,Cruise,LOW,tracing.md 3g
+0x02D95E,cruise governor state machine (0xFEF005F8),Cruise,LOW,tracing.md 3g
+0x040BAC,HO2/catalyst O2 monitor completion (threshold 0x155AB2),Diagnostics,HIGH,tracing.md 3n / curated-names.json
+0x03F8B2,HO2 O2-monitor reference voltage (0x155A62/64),Diagnostics,HIGH,tracing.md 3n / curated-names.json
+0x05721A,HO2 baro-correction enable-window monitor,Diagnostics,MEDIUM,curated-names.json 0x0005721a
+0x03986E,sensor monitor id 0x35 (range low),Diagnostics,MEDIUM,curated-names.json 0x0003986e
+0x039972,sensor monitor id 0x34 (range high),Diagnostics,MEDIUM,curated-names.json 0x00039972
+0x03B190,position-sensor monitor id 0x36,Diagnostics,MEDIUM,curated-names.json 0x0003b190
+0x041548,sensor monitor id 0x37 (fault),Diagnostics,MEDIUM,curated-names.json 0x00041548
+0x0784DC,steering-damper (ESD) controller,Steering Damper,HIGH,tracing.md 3o - rear-wheel-speed to PWM solenoid
+0x077A8C,ESD activation gate (speed vs threshold 0x172E3A),Steering Damper,HIGH,tracing.md 3o
+0x078006,ESD speed->modulation lookup (mode-selected curve),Steering Damper,HIGH,tracing.md 3o
+0x078058,ESD curve combine/mix,Steering Damper,MEDIUM,tracing.md 3o
+0x077F88,ESD curve combine/mix,Steering Damper,MEDIUM,tracing.md 3o
+0x077FD2,ESD curve combine/mix,Steering Damper,MEDIUM,tracing.md 3o
+0x0784A8,ESD PWM output scaler (to FUN_00024CB4),Steering Damper,HIGH,tracing.md 3o
+0x078308,ESD duty-output path,Steering Damper,MEDIUM,tracing.md 3o
+0x078534,ESD enable/disable branch (0x172F28),Steering Damper,HIGH,tracing.md 3o
+0x0655D0,task that runs the ESD controller,Steering Damper,MEDIUM,tracing.md 3o
+0x03A062,ESD solenoid diagnostic/monitor,Steering Damper,MEDIUM,tracing.md 3o
+0x03A0BE,ESD solenoid diagnostic/monitor,Steering Damper,MEDIUM,tracing.md 3o
+0x03A1B6,ESD solenoid diagnostic/monitor,Steering Damper,MEDIUM,tracing.md 3o
+0x03A32E,ESD solenoid diagnostic/monitor,Steering Damper,MEDIUM,tracing.md 3o

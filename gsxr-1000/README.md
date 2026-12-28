@@ -142,6 +142,14 @@ manual/SDS/pinout — see **[`docs/tracing.md`](docs/tracing.md)** for the full 
   `0x172EA8` (**~14,933 rpm hard cut** — matches the GSX-R1000) and `0x172EAA` (~1,500 rpm running
   gate). These are named in the XDF and listed in `docs/scalar-index.csv`.
 - **Every constant, flag and map is role-traced from the decompiled code** — no item is left "Scalar @0x.."/"Flag @0x.."/"Unknown". See `docs/autodef-trace.csv` (role, quantity, unit, converted value, reader fn, confidence, code line). Applied by `tools/apply_autodef.py` (build order: `make_gsxr_xdf.py` then `apply_autodef.py`). Specific names only where the code proves them; bare operands are labelled by role + code line, not guessed.
+- **Key functions are hand-named** — `docs/function-names.csv` assigns readable names to 63 decompiled
+  functions (rev limiter, quickshifter dispatcher/detect/sequencer, SDMS power-mode scaler, ETV
+  clamp/dispatch, traction-control selector, idle air-control loop, steering-damper controller, PWM
+  driver, map interpolators, O2/sensor monitors, …), each with a confidence and an evidence citation
+  (`tracing.md` section or `curated-names.json`). The names flow into the XDF reader citations
+  (`reader 055016 (traction-control per-level block selector …)`), the catalogue, and the road map's
+  Functions sheet. `docs/function-registry.csv` lists every calibration-referencing function with its
+  name or `unidentified`. Named only where the trace proves a role; the rest keep their `FUN_` handle.
 - **Full-decompile re-trace (this pass).** The scalar/flag role trace is now produced by
   `tools/trace_autodef.py` from the **complete** decompile in [`re/`](re/) (`all_functions.c`,
   9,518 functions) rather than a partial one. For each scalar it reads every statement that uses it

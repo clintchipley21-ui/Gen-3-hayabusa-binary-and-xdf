@@ -19,7 +19,27 @@ from openpyxl.utils import get_column_letter
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # gsxr-1000/
 XDF = os.path.join(BASE, 'M7', '32990-48L00.xdf')
 FUNIDX = os.path.join(BASE, 'docs', 'function-index.csv')
+FNAMES = os.path.join(BASE, 'docs', 'function-names.csv')
 OUT = os.path.join(BASE, 'docs', 'xdf-roadmap.xlsx')
+
+# hand-verified function names: addr(int) -> (name, subsystem, confidence, evidence)
+FN = {}
+if os.path.exists(FNAMES):
+    for _r in csv.DictReader(open(FNAMES)):
+        try:
+            FN[int(_r['address'], 16)] = (_r['name'].strip(), _r.get('subsystem', '').strip(),
+                                          _r.get('confidence', '').strip(), _r.get('evidence', '').strip())
+        except (KeyError, ValueError):
+            pass
+def fn_name(addr_str):
+    """'0x064506' -> 'rev limiter ...' appended, else unchanged."""
+    if not addr_str:
+        return addr_str
+    try:
+        t = FN.get(int(addr_str, 16))
+    except ValueError:
+        t = None
+    return '%s (%s)' % (addr_str, t[0]) if t else addr_str
 
 def clean(s):
     return re.sub(r'\s+', ' ', (s or '')).strip()
@@ -117,7 +137,7 @@ for el in root:
         reader = ''
         rm = re.search(r'(?:reader|fn|FUN_)\s*0?x?([0-9A-Fa-f]{4,8})', desc)
         if rm:
-            reader = '0x' + rm.group(1).lower()
+            reader = fn_name('0x' + rm.group(1).lower())
         if el.tag == 'XDFCONSTANT':
             scalars.append({'title': title, 'folder': home_folder(el), 'conf': conf_of(title, desc),
                             'what': desc, 'addr': addr, 'cell_type': '%s%d' % (signed, bits),
@@ -142,17 +162,22 @@ for row in csv.DictReader(open(FUNIDX)):
     except (KeyError, ValueError):
         continue
     seen.add(a)
+    cur = FN.get(a)
     funcs.append({'addr': '0x%06X' % a, 'size': sizes.get(a, ''),
-                  'name': names.get(a, row.get('fun_handle', '')),
-                  'subsystem': (row.get('subsystem') or '').strip(),
+                  'name': (cur[0] if cur else names.get(a, row.get('fun_handle', ''))),
+                  'conf': (cur[2] if cur else ''), 'evidence': (cur[3] if cur else ''),
+                  'subsystem': (cur[1] if cur and cur[1] else (row.get('subsystem') or '').strip()),
                   'role': clean(row.get('roles') or ''),
                   'what': clean(row.get('functional_note') or ''),
                   'touches': (row.get('items_touched') or '').strip()})
 # add functions present in the decompile but not in the index (so the list is complete)
 for a in sorted(sizes):
     if a not in seen:
-        funcs.append({'addr': '0x%06X' % a, 'size': sizes[a], 'name': names.get(a, ''),
-                      'subsystem': '', 'role': '', 'what': '', 'touches': ''})
+        cur = FN.get(a)
+        funcs.append({'addr': '0x%06X' % a, 'size': sizes[a],
+                      'name': (cur[0] if cur else names.get(a, '')),
+                      'conf': (cur[2] if cur else ''), 'evidence': (cur[3] if cur else ''),
+                      'subsystem': (cur[1] if cur else ''), 'role': '', 'what': '', 'touches': ''})
 funcs.sort(key=lambda r: int(r['addr'], 16))
 maps.sort(key=lambda r: (r['folder'], r['title']))
 scalars.sort(key=lambda r: (r['folder'], r['addr']))
@@ -184,7 +209,7 @@ def sheet(name, headers, rows, widths, wrapcols):
     return ws
 
 headers_keys = {
-    'Functions': ['addr', 'size', 'name', 'subsystem', 'role', 'touches', 'what'],
+    'Functions': ['addr', 'size', 'name', 'conf', 'subsystem', 'role', 'touches', 'what', 'evidence'],
     'Maps & Curves': ['title', 'folder', 'conf', 'data_addr', 'cols', 'rows', 'cell_type',
                       'data_bytes', 'x_addr', 'x_n', 'x_units', 'x_bytes', 'y_addr', 'y_n',
                       'y_units', 'y_bytes', 'z_units', 'equation', 'what'],
@@ -203,7 +228,7 @@ ov['A2'].font = SUBF; ov['A2'].alignment = WRAP; ov.merge_cells('A2:F2'); ov.row
 info = [
     ('', ''),
     ('ECU', 'Renesas RH850 (V850E3 core), M7 generation, 2 MB full read, loaded at base 0x0.'),
-    ('Functions', '%d (from the full Ghidra decompile, re/decompiled.zip). Entry address + byte size; subsystem/role/notes where identified. Functions are context for the maps/scalars - they are not XDF items themselves.' % len(funcs)),
+    ('Functions', '%d (from the full Ghidra decompile, re/decompiled.zip). Entry address + byte size; subsystem/role/notes where identified. %d are hand-named with evidence (docs/function-names.csv); the rest keep their FUN_ handle. Functions are context for the maps/scalars - they are not XDF items themselves.' % (len(funcs), len(FN))),
     ('Maps & curves', '%d. Each row has the data address, dimensions (cols x rows), cell type (u/s + bits), total data bytes, and each axis\'s address / point count / size, plus the scaling equation and units - everything needed to define the table in TunerPro/CalStudio.' % len(maps)),
     ('Scalars (constants)', '%d. Address, cell type, byte size, units/quantity, the reading function, and what the code does with it.' % len(scalars)),
     ('Flags', '%d. Address, bit mask, byte size, the reading function, and what the bit does.' % len(flags)),
@@ -224,8 +249,9 @@ for r in range(4, row):
     ov.row_dimensions[r].height = 42
 
 sheet('Functions',
-      ['Entry Address', 'Size (bytes)', 'Name / Handle', 'Subsystem', 'Role(s)', 'Items Touched', 'What it does'],
-      funcs, [15, 12, 22, 22, 26, 13, 70], wrapcols={5, 7})
+      ['Entry Address', 'Size (bytes)', 'Name / Handle', 'Conf', 'Subsystem', 'Role(s)',
+       'Items Touched', 'What it does', 'Evidence'],
+      funcs, [15, 12, 40, 9, 20, 24, 12, 55, 34], wrapcols={6, 8})
 sheet('Maps & Curves',
       ['Title', 'Folder', 'Conf', 'Data Addr', 'Cols', 'Rows', 'Cell', 'Data Bytes',
        'X Addr', 'X Pts', 'X Units', 'X Bytes', 'Y Addr', 'Y Pts', 'Y Units', 'Y Bytes',

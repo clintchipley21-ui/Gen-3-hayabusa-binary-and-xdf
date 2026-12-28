@@ -14,14 +14,25 @@ OUT = os.path.join(BASE, 'docs', 'xdf-catalogue.xlsx')
 def clean(s):
     return (s or '').strip()
 
+# hand-verified function names: addr(int) -> name (docs/function-names.csv)
+import csv as _csv
+FN = {}
+try:
+    for _r in _csv.DictReader(open(os.path.join(BASE, 'docs', 'function-names.csv'))):
+        FN[int(_r['address'], 16)] = _r['name'].strip()
+except Exception:
+    pass
+
 # routine references in descriptions: "FUN_xxxx", "fn 0xXXXX", and the role-trace's "reader 0a1b2c"
 ROUTINE = re.compile(r'(?:FUN_|fn\s+0x|reader\s+)([0-9A-Fa-f]{4,8})')
 def resolve_funcs(desc):
     seen = []
     for m in ROUTINE.findall(desc):
-        tok = '0x%s' % m.lower()
-        if tok not in seen:
-            seen.append(tok)
+        a = int(m, 16)
+        tok = '0x%06x' % a
+        label = ('%s (%s)' % (tok, FN[a])) if a in FN else tok
+        if label not in seen:
+            seen.append(label)
     return '; '.join(seen)
 
 def confidence(title, desc):

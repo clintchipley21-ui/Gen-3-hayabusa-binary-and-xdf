@@ -21,6 +21,27 @@ from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROLES = json.load(open(os.path.join(ROOT, 'docs', 'autodef-roles.json')))
+
+# hand-verified function names (docs/function-names.csv): address(int) -> readable name
+FUNC_NAMES = {}
+_fn_path = os.path.join(ROOT, 'docs', 'function-names.csv')
+if os.path.exists(_fn_path):
+    import csv as _csv
+    for _r in _csv.DictReader(open(_fn_path)):
+        try:
+            FUNC_NAMES[int(_r['address'], 16)] = _r['name'].strip()
+        except (KeyError, ValueError):
+            pass
+
+def func_label(fn):
+    """'06463c' -> '06463c (rev limiter ...)' when the function is named, else unchanged."""
+    if not fn:
+        return fn
+    try:
+        nm = FUNC_NAMES.get(int(fn, 16))
+    except ValueError:
+        nm = None
+    return '%s (%s)' % (fn, nm) if nm else fn
 _cur = json.load(open(os.path.join(ROOT, 'docs', 'curated-names.json')))
 CURATED_SCALAR = {int(k, 16): v for k, v in _cur.get('scalars', {}).items()}
 CURATED_TABLE = {int(k, 16): v for k, v in _cur.get('tables', {}).items()}
@@ -126,7 +147,7 @@ def role_desc(addr, info, blk, old_desc):
                                            info.get('scalenote') or '')
         bits.append(q)
     if info.get('func'):
-        bits.append('reader %s' % info['func'])
+        bits.append('reader %s' % func_label(info['func']))
     if info.get('sub'):
         bits.append('subsystem %s' % info['sub'])
     s = '; '.join(bits) + '.'
