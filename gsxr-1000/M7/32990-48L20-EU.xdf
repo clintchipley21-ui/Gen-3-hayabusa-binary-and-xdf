@@ -33691,7 +33691,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFTABLE>
   <XDFCONSTANT uniqueid="0x1" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x150000</title>
-    <description>INFERRED by proximity (verify); role unref; reader 012CEA; subsystem Fuel. Stock 32768 (u16 0..65535). Near maps: Accel Enrichment :: TP Factor; ETV - PWR 1 | Gear 4.</description>
+    <description>INFERRED by proximity (verify); role unref; reader 012CEA (Core: calibration-region bank-pointer table init (registers 0x140000..0x1EC000 via FUN_000118b0)); subsystem Fuel. Stock 32768 (u16 0..65535). Near maps: Accel Enrichment :: TP Factor; ETV - PWR 1 | Gear 4.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x150000" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -34353,7 +34353,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x37" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C0E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02c670; subsystem Quickshifter. Stock 51 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02c670 (Rear-wheel-speed correction lookup (curve 0x151338 by rear speed 0xFEBF63F4)); subsystem Quickshifter. Stock 51 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C0E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -34365,7 +34365,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x38" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C10</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02c670; subsystem Quickshifter. Stock 6912 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02c670 (Rear-wheel-speed correction lookup (curve 0x151338 by rear speed 0xFEBF63F4)); subsystem Quickshifter. Stock 6912 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C10" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -34377,7 +34377,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x39" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C12</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02c670; subsystem Quickshifter. Stock 35187 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02c670 (Rear-wheel-speed correction lookup (curve 0x151338 by rear speed 0xFEBF63F4)); subsystem Quickshifter. Stock 35187 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C12" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -34965,7 +34965,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x6A" flags="0x0">
     <title>Threshold @0x154C74</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02a11c. Stock 50 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02a11c (QS: debounce gate - fef005a2 bit0 (threshold 0x154C74)). Stock 50 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C74" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -34977,7 +34977,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x6B" flags="0x0">
     <title>Quickshifter :: Threshold @0x154C76</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02a19a; subsystem Quickshifter. Stock 18 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02a19a (QS: window/state update (fef00598)); subsystem Quickshifter. Stock 18 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C76" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -34989,7 +34989,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x6C" flags="0x0">
     <title>Quickshifter :: Threshold @0x154C78</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02a19a; subsystem Quickshifter. Stock 18 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02a19a (QS: window/state update (fef00598)); subsystem Quickshifter. Stock 18 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C78" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35061,7 +35061,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x72" flags="0x0">
     <title>Quickshifter :: engine RPM threshold @0x154C84</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 25500.0 rpm; scale raw/2.56); reader 02afa4; subsystem Quickshifter. Stock 65280 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 25500.0 rpm; scale raw/2.56); reader 02afa4 (QS: upshift state update); subsystem Quickshifter. Stock 65280 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C84" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35073,7 +35073,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x73" flags="0x0">
     <title>Quickshifter :: Threshold @0x154C86</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02afa4; subsystem Quickshifter. Stock 5 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02afa4 (QS: upshift state update); subsystem Quickshifter. Stock 5 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C86" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35097,7 +35097,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x75" flags="0x0">
     <title>Quickshifter :: engine RPM threshold @0x154C8A</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 2000.0 rpm; scale raw/2.56); reader 02b1cc; subsystem Quickshifter. Stock 5120 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 2000.0 rpm; scale raw/2.56); reader 02b1cc (QS: cut-phase computation); subsystem Quickshifter. Stock 5120 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C8A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35109,7 +35109,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x76" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C8C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 0 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 0 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C8C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35121,7 +35121,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x77" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C8E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C8E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35133,7 +35133,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x78" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C90</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C90" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35145,7 +35145,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x79" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C92</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C92" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35157,7 +35157,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7A" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C94</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C94" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35169,7 +35169,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7B" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C96</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C96" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35181,7 +35181,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7C" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C98</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C98" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35193,7 +35193,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7D" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C9A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C9A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35205,7 +35205,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7E" flags="0x0">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154C9C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b2a0; subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b2a0 (QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C)); subsystem Rider Aids - Quickshifter. Stock 256 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C9C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35217,7 +35217,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7F" flags="0x0">
     <title>Threshold @0x154C9E</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02b666. Stock 50 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02b666 (QS: timing/debounce stage (threshold 0x154C9E)). Stock 50 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154C9E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35229,7 +35229,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x80" flags="0x0">
     <title>Threshold @0x154CA0</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02b8b6. Stock 4864 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02b8b6 (QS: detection threshold compare (0x154CA0/0x154CA2 vs sensor 0xFEBF6378)). Stock 4864 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CA0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35241,7 +35241,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x81" flags="0x0">
     <title>Threshold @0x154CA2</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02b8b6. Stock 5120 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02b8b6 (QS: detection threshold compare (0x154CA0/0x154CA2 vs sensor 0xFEBF6378)). Stock 5120 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CA2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35313,7 +35313,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x87" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154CAE</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0290fe; subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0290fe (Anti-Lift: drag/speed throttle-demand compensation (LF Drag curve 0x150B7C by speed 0xFEBF63F0; - fef00530)); subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CAE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35337,7 +35337,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x89" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154CB2</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0297e2; subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0297e2 (Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; - fef00548)); subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CB2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35349,7 +35349,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x8A" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154CB4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0297e2; subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0297e2 (Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; - fef00548)); subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CB4" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35385,7 +35385,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x8D" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154CBA</title>
-    <description>INFERRED by proximity (verify); role operand; reader 029a94; subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 029a94 (Anti-Lift: pitch-angle correction stage 2 (curve 0x150D20 by fef0055a; - fef0055c)); subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CBA" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35409,7 +35409,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x8F" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154CBE</title>
-    <description>INFERRED by proximity (verify); role operand; reader 029bea; subsystem Quickshifter. Stock 20971 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 029bea (Anti-Lift: threshold selector (LF speed curve 0x150D34 / LF Threshold Map 0x1511A8; - fef00560)); subsystem Quickshifter. Stock 20971 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CBE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35421,7 +35421,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x90" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154CC0</title>
-    <description>INFERRED by proximity (verify); role operand; reader 029bea; subsystem Quickshifter. Stock 839 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 029bea (Anti-Lift: threshold selector (LF speed curve 0x150D34 / LF Threshold Map 0x1511A8; - fef00560)); subsystem Quickshifter. Stock 839 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CC0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35433,7 +35433,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x91" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154CC2</title>
-    <description>INFERRED by proximity (verify); role operand; reader 029bea; subsystem Quickshifter. Stock 52428 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 029bea (Anti-Lift: threshold selector (LF speed curve 0x150D34 / LF Threshold Map 0x1511A8; - fef00560)); subsystem Quickshifter. Stock 52428 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CC2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35445,7 +35445,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x92" flags="0x0">
     <title>Quickshifter :: Threshold @0x154CC4</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 029ce4; subsystem Quickshifter. Stock 3840 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 029ce4 (QS: arming condition check (gear flag 0xFEBF6499; speed 0xFEBF63F0)); subsystem Quickshifter. Stock 3840 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154CC4" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -36753,7 +36753,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xFF" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154D9E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02f3e6; subsystem Quickshifter. Stock 11776 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02f3e6 (Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; - fef0067e/fef00680)); subsystem Quickshifter. Stock 11776 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D9E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -36765,7 +36765,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x100" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154DA0</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02f3e6; subsystem Quickshifter. Stock 32786 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02f3e6 (Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; - fef0067e/fef00680)); subsystem Quickshifter. Stock 32786 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154DA0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -36777,7 +36777,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x101" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154DA2</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02f3e6; subsystem Quickshifter. Stock 577 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02f3e6 (Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; - fef0067e/fef00680)); subsystem Quickshifter. Stock 577 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154DA2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -36789,7 +36789,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x102" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154DA4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02f3e6; subsystem Quickshifter. Stock 21758 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02f3e6 (Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; - fef0067e/fef00680)); subsystem Quickshifter. Stock 21758 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154DA4" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -36933,7 +36933,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x10E" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154DBC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02fe3e; subsystem Quickshifter. Stock 3338 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02fe3e (Anti-Lift: threshold-map rate limiter B (LF Threshold Map 0x1511A8; gated flag 0xFEBF6499 bit0; - fef006b4/fef005f4)); subsystem Quickshifter. Stock 3338 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154DBC" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -36945,7 +36945,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x10F" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154DBE</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02fe3e; subsystem Quickshifter. Stock 22374 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02fe3e (Anti-Lift: threshold-map rate limiter B (LF Threshold Map 0x1511A8; gated flag 0xFEBF6499 bit0; - fef006b4/fef005f4)); subsystem Quickshifter. Stock 22374 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154DBE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37424,7 +37424,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x11F" flags="0x0">
     <title>Rider Aids - Quickshifter :: gain (inferred) @0x154DF9</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b40a; subsystem Quickshifter. Stock 255 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b40a (QS: upshift phase-4 output A (fef005f6==4)); subsystem Quickshifter. Stock 255 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154DF9" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37436,7 +37436,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x120" flags="0x0">
     <title>Rider Aids - Quickshifter :: gain (inferred) @0x154DFA</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02b538; subsystem Quickshifter. Stock 255 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02b538 (QS: upshift phase-4 output B (fef005f7==4)); subsystem Quickshifter. Stock 255 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154DFA" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37448,14 +37448,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xB23">
     <title>Rider Aids - Quickshifter :: factor (inferred) @0x154DFB</title>
-    <description>INFERRED by proximity (verify); role operand; reader 029f34; subsystem Rider Aids - Quickshifter. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 029f34 (QS: set state-flag 0xFEBF5E6F bit2 from enable const 0x154DFB); subsystem Rider Aids - Quickshifter. Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedaddress="0x154DFB" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x121" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154DFC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 029348; subsystem Quickshifter. Stock 1 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 029348 (Anti-Lift: engine-torque-estimate + gear-delay stage (map 0x151170 + gear-delay 0x150B90; - febf5e7c)); subsystem Quickshifter. Stock 1 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154DFC" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37539,7 +37539,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x128" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154E03</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0297e2; subsystem Quickshifter. Stock 237 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0297e2 (Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; - fef00548)); subsystem Quickshifter. Stock 237 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E03" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37551,7 +37551,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x129" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154E04</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0297e2; subsystem Quickshifter. Stock 237 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0297e2 (Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; - fef00548)); subsystem Quickshifter. Stock 237 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E04" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37563,7 +37563,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x12A" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154E05</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0297e2; subsystem Quickshifter. Stock 255 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0297e2 (Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; - fef00548)); subsystem Quickshifter. Stock 255 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E05" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37575,7 +37575,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x12B" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154E06</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0297e2; subsystem Quickshifter. Stock 255 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0297e2 (Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; - fef00548)); subsystem Quickshifter. Stock 255 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E06" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37599,14 +37599,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xB24">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154E08</title>
-    <description>INFERRED by proximity (verify); role operand; reader 029bea; subsystem Quickshifter. Stock bit7 off (0x00); 0x80=set. Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 029bea (Anti-Lift: threshold selector (LF speed curve 0x150D34 / LF Threshold Map 0x1511A8; - fef00560)); subsystem Quickshifter. Stock bit7 off (0x00); 0x80=set. Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedaddress="0x154E08" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x12D" flags="0x0">
     <title>Quickshifter :: Bit mask @0x154E09</title>
-    <description>code-traced (conf MED); role bitmask: bit mask - change individual bits; reader 029bea; subsystem Quickshifter. Stock 100 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role bitmask: bit mask - change individual bits; reader 029bea (Anti-Lift: threshold selector (LF speed curve 0x150D34 / LF Threshold Map 0x1511A8; - fef00560)); subsystem Quickshifter. Stock 100 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E09" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37618,7 +37618,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x12E" flags="0x0">
     <title>Quickshifter :: Threshold @0x154E0A</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 029ce4; subsystem Quickshifter. Stock 4 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 029ce4 (QS: arming condition check (gear flag 0xFEBF6499; speed 0xFEBF63F0)); subsystem Quickshifter. Stock 4 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E0A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37923,7 +37923,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x141" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred; subsystem by proximity) @0x154E28</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02d384. Stock 1 (u8 0..255).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02d384 (Cruise: governor state handler (reads governor state fef005f8)). Stock 1 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="56" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E28" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37942,7 +37942,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x142" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred) @0x154E2A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02f3e6; subsystem Quickshifter. Stock 16 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02f3e6 (Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; - fef0067e/fef00680)); subsystem Quickshifter. Stock 16 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E2A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -43792,7 +43792,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB73">
     <title>Diagnostics - HO2 :: factor (inferred; subsystem by proximity) @0x155C35</title>
-    <description>INFERRED by proximity (verify); role operand; reader 03ab44. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 03ab44 (QS: shift-sensor range monitor low (DTC 0x3B; window 0x1559BA)). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155C35" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -49730,7 +49730,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4BB" flags="0x0">
     <title>Rider Aids - Traction Control :: threshold (inferred) @0x1701C8</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054d80; subsystem Rider Aids - Traction Control. Stock 64000 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054d80 (TC: slip engage/disengage window state machine (thresholds 0x1701C8/CA/CC)); subsystem Rider Aids - Traction Control. Stock 64000 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701C8" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49742,7 +49742,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4BC" flags="0x0">
     <title>Threshold @0x1701CA</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 054d80. Stock 25 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 054d80 (TC: slip engage/disengage window state machine (thresholds 0x1701C8/CA/CC)). Stock 25 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701CA" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49754,7 +49754,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4BD" flags="0x0">
     <title>Threshold @0x1701CC</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 054d80. Stock 3 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 054d80 (TC: slip engage/disengage window state machine (thresholds 0x1701C8/CA/CC)). Stock 3 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701CC" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49766,7 +49766,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4BE" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701CE</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 188 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 188 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701CE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49778,7 +49778,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4BF" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701D0</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 185 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 185 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701D0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49790,7 +49790,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C0" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701D2</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 182 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 182 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701D2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49802,7 +49802,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C1" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701D4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 150 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 150 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701D4" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49814,7 +49814,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C2" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701D6</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 120 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 120 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701D6" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49826,7 +49826,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C3" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701D8</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 91 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 91 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701D8" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49838,7 +49838,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C4" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701DA</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 74 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 74 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701DA" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49850,7 +49850,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C5" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701DC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 62 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 62 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701DC" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49862,7 +49862,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C6" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701DE</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 44 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 44 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701DE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49874,7 +49874,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C7" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701E0</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 34 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 34 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701E0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49886,7 +49886,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4C8" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1701E2</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock 19 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock 19 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701E2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49934,7 +49934,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4CC" flags="0x0">
     <title>Threshold @0x1701EA</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 05411e. Stock 65535 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 05411e (TC: slip/launch feedback step (debounce fef00f40 vs 0x1701EA; curve 0x168CD0 by slip 0xFEBF6166)). Stock 65535 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1701EA" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51955,14 +51955,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBF4">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1702C2</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedaddress="0x1702C2" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBF5">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1702C3</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054e02; subsystem Rider Aids - Traction Control. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054e02 (TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2)); subsystem Rider Aids - Traction Control. Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedaddress="0x1702C3" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -58801,7 +58801,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x76F" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x174372</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086872; subsystem Sensors. Stock 5782 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086872 (Wheel-speed lean correction front (curves 0x1730D0/0x1730E4 by lean 0xFEBF6430; - fef0271a/c)); subsystem Sensors. Stock 5782 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174372" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58813,7 +58813,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x770" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x174374</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086928; subsystem Sensors. Stock 6302 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086928 (Wheel-speed lean correction rear (curve 0x1730F8 by lean 0xFEBF6430; - fef0261c/a)); subsystem Sensors. Stock 6302 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174374" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58861,7 +58861,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x774" flags="0x0">
     <title>Rider Aids - Traction Control :: gain (inferred) @0x17437C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086cf0; subsystem Sensors. Stock 1692 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086cf0 (Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; - fef02724); subsystem Sensors. Stock 1692 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17437C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58873,7 +58873,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x775" flags="0x0">
     <title>Rider Aids - Traction Control :: gain (inferred) @0x17437E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086cf0; subsystem Sensors. Stock 2711 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086cf0 (Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; - fef02724); subsystem Sensors. Stock 2711 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17437E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58909,7 +58909,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x778" flags="0x0">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x174384</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086872; subsystem Sensors. Stock 5792 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086872 (Wheel-speed lean correction front (curves 0x1730D0/0x1730E4 by lean 0xFEBF6430; - fef0271a/c)); subsystem Sensors. Stock 5792 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174384" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -59941,7 +59941,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7CE" flags="0x0">
     <title>Quickshifter :: engine RPM threshold @0x174432</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 250.0 rpm; scale raw/2.56); reader 0280a4; subsystem Quickshifter. Stock 640 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 250.0 rpm; scale raw/2.56); reader 0280a4 (Anti-Lift: pitch-signal gain selector (curve 0x1513C4 by IMU pitch 0xFEBF642E; neutral 0x8000 when disarmed; - fef005c2)); subsystem Quickshifter. Stock 640 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174432" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -60837,7 +60837,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xC52">
     <title>Rider Aids - Traction Control :: factor (inferred) @0x1744A7</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086872; subsystem Sensors. Stock bit7 off (0x00); 0x80=set. Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086872 (Wheel-speed lean correction front (curves 0x1730D0/0x1730E4 by lean 0xFEBF6430; - fef0271a/c)); subsystem Sensors. Stock bit7 off (0x00); 0x80=set. Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedaddress="0x1744A7" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>

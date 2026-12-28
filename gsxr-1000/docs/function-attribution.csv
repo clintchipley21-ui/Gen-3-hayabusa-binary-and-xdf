@@ -4,7 +4,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x010FEA,,,,{},{},{}
 0x011074,,,,{},{},{}
 0x0110BE,,,,{},{},{}
-0x012CEA,,,Traction Control,{},{'Fuel': 1},"{'Fuel': 3, 'Ignition': 1, 'Throttle By Wire': 3, 'Launch Control': 1}"
+0x012CEA,Core: calibration-region bank-pointer table init (registers 0x140000..0x1EC000 via FUN_000118b0),,Traction Control,{},{'Fuel': 1},"{'Fuel': 3, 'Ignition': 1, 'Throttle By Wire': 3, 'Launch Control': 1}"
 0x0180BA,,,,{},{},{}
 0x018180,,,,{},{},{}
 0x0182F2,,,,{},{},{}
@@ -39,10 +39,10 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x01F278,,,,{},{},{'Fuel': 1}
 0x024C5A,PWM duty setter,,,{},{},{}
 0x024CB4,PWM actuator driver (sets channel duty),,,{},{},{}
-0x0280A4,,,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
+0x0280A4,Anti-Lift: pitch-signal gain selector (curve 0x1513C4 by IMU pitch 0xFEBF642E; neutral 0x8000 when disarmed; -> fef005c2),,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x0281F4,,,,{},{},{}
 0x0282B4,Launch Control: arm/active flag getter (0xFEBF5E58 bit0),Launch Control,,{},{},{}
-0x028340,,Traction Control,,{},{},{}
+0x028340,flag getter 0xFEBF5E58 bit6 (TC gate),Traction Control,,{},{},{}
 0x028378,Launch Control: hold flag getter (0xFEBF5E59 bit0),Launch Control,,{},{},{}
 0x028382,Launch Control: hold flag setter (0xFEBF5E59 bit0),Launch Control,,{},{},{}
 0x02847C,,,,{},{},{}
@@ -73,50 +73,50 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x028EE4,power-mode fallback-curve selector,,,{},{},{}
 0x028F70,,,,{},{},{}
 0x028FA0,,Misc (traced),Anti-Lift Control,{},{'Quickshifter': 2},{'Quickshifter': 2}
-0x0290FE,,,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
+0x0290FE,Anti-Lift: drag/speed throttle-demand compensation (LF Drag curve 0x150B7C by speed 0xFEBF63F0; -> fef00530),,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x029198,SDMS power-mode throttle scaler (indexes mode-gain curve 0x1513B0),,,{},{},{}
 0x029220,,,,{},{},{}
 0x02926E,,,,{},{},{}
 0x0292CA,,,,{},{},{}
-0x029348,,,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
+0x029348,Anti-Lift: engine-torque-estimate + gear-delay stage (map 0x151170 + gear-delay 0x150B90; -> febf5e7c),,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x02940A,,,,{},{},{}
 0x02963C,,Engine Brake,,{},{},{}
 0x029662,Anti-Lift/Pitch: cut-output flag getter (0xFEBF5E6D bit0),Traction Control,,{},{},{}
 0x02966C,Anti-Lift/Pitch: cut-output flag setter (0xFEBF5E6D bit0),Launch Control,,{},{},{}
 0x029760,,,,{},{},{}
 0x02978C,,,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
-0x0297E2,,,Anti-Lift Control,{},{'Quickshifter': 6},{'Quickshifter': 6}
+0x0297E2,Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; -> fef00548),,Anti-Lift Control,{},{'Quickshifter': 6},{'Quickshifter': 6}
 0x02987A,,,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
 0x029934,,,,{},{},{'Sensor Scaling': 1}
 0x029986,,,,{},{},{}
 0x029A56,,Misc (traced),,{},{},{}
-0x029A94,,,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
+0x029A94,Anti-Lift: pitch-angle correction stage 2 (curve 0x150D20 by fef0055a; -> fef0055c),,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x029AEA,,,,{},{},{}
-0x029BEA,,,Anti-Lift Control,{},{'Quickshifter': 5},{'Quickshifter': 5}
-0x029CE4,,,Quickshifter,{},{'Quickshifter': 2},{'Quickshifter': 2}
+0x029BEA,Anti-Lift: threshold selector (LF speed curve 0x150D34 / LF Threshold Map 0x1511A8; -> fef00560),,Anti-Lift Control,{},{'Quickshifter': 5},{'Quickshifter': 5}
+0x029CE4,QS: arming condition check (gear flag 0xFEBF6499; speed 0xFEBF63F0),,Quickshifter,{},{'Quickshifter': 2},{'Quickshifter': 2}
 0x029D84,,,,{},{},{}
-0x029E0A,,Quickshifter,,{},{},{}
-0x029E26,,Quickshifter,,{},{},{}
-0x029E42,,Quickshifter,,{},{},{}
+0x029E0A,QS state-flag setter 0xFEBF5E6E bit2,Quickshifter,,{},{},{}
+0x029E26,QS state-flag setter 0xFEBF5E6E bit3,Quickshifter,,{},{},{}
+0x029E42,QS state-flag setter 0xFEBF5E6E bit4,Quickshifter,,{},{},{}
 0x029E54,,Throttle By Wire,,{},{},{}
-0x029E5E,,Quickshifter,,{},{},{}
-0x029E7A,,Quickshifter,,{},{},{}
+0x029E5E,QS state-flag setter 0xFEBF5E6E bit5,Quickshifter,,{},{},{}
+0x029E7A,QS state-flag setter 0xFEBF5E6E bit6,Quickshifter,,{},{},{}
 0x029E8C,,Throttle By Wire,,{},{},{}
-0x029E96,,Quickshifter,,{},{},{}
-0x029EB2,,Quickshifter,,{},{},{}
-0x029ECE,,Quickshifter,,{},{},{}
-0x029EEA,,Quickshifter,,{},{},{}
-0x029EFC,,Quickshifter,,{},{},{}
-0x029F06,,Quickshifter,,{},{},{}
-0x029F18,,Quickshifter,,{},{},{}
+0x029E96,QS state-flag setter 0xFEBF5E6E bit7,Quickshifter,,{},{},{}
+0x029EB2,QS state-flag setter 0xFEBF5E6F bit0,Quickshifter,,{},{},{}
+0x029ECE,QS state-flag setter 0xFEBF5E6F bit1,Quickshifter,,{},{},{}
+0x029EEA,QS state-flag setter 0xFEBF5E6F bit2,Quickshifter,,{},{},{}
+0x029EFC,QS state-flag getter 0xFEBF5E6F bit3,Quickshifter,,{},{},{}
+0x029F06,QS state-flag setter 0xFEBF5E6F bit3,Quickshifter,,{},{},{}
+0x029F18,QS state-flag getter 0xFEBF5E6F bit4,Quickshifter,,{},{},{}
 0x029F22,quickshifter cut actuator,Quickshifter,,{},{},{}
-0x029F34,,Quickshifter,,{},{'Rider Aids - Quickshifter': 1},{}
+0x029F34,QS: set state-flag 0xFEBF5E6F bit2 from enable const 0x154DFB,Quickshifter,,{},{'Rider Aids - Quickshifter': 1},{}
 0x029F9A,,,,{},{},{}
 0x02A0CA,,,,{},{},{}
-0x02A11C,,Quickshifter,,{},{},{}
-0x02A16A,,Quickshifter,,{},{},{}
-0x02A19A,,Quickshifter,Quickshifter,{},{'Quickshifter': 2},{'Quickshifter': 2}
-0x02A220,,Quickshifter,,{},{},{}
+0x02A11C,QS: debounce gate -> fef005a2 bit0 (threshold 0x154C74),Quickshifter,,{},{},{}
+0x02A16A,QS: cut-arm combiner -> fef005a2 bit1,Quickshifter,,{},{},{}
+0x02A19A,QS: window/state update (fef00598),Quickshifter,Quickshifter,{},{'Quickshifter': 2},{'Quickshifter': 2}
+0x02A220,QS: per-gear window-base select (gear -> febf5e78 from fef0260a..fef02616),Quickshifter,,{},{},{}
 0x02A2BA,,Engine Brake,Quickshifter,{},{'Quickshifter': 4},{'Quickshifter': 1}
 0x02A4D6,,,,{},{},{}
 0x02A5AE,,,,{},{},{}
@@ -125,29 +125,29 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02A698,quickshifter phase sequencer (phases 1-4; selects retard maps),Quickshifter,,{},{},{}
 0x02A786,,,,{},{},{}
 0x02A830,,,,{},{},{}
-0x02A8F4,,Quickshifter,,{},{},{}
+0x02A8F4,QS: downshift auto-blip pipeline runner (calls the downshift stage functions),Quickshifter,,{},{},{}
 0x02A96E,quickshifter upshift detection (GP-sensor window; latches cut flags 0xFEF005A3),Quickshifter,Quickshifter,{},{'Quickshifter': 1},{}
 0x02AB44,,,,{},{},{}
 0x02AC1A,,,,{},{},{}
 0x02AC86,,,,{},{},{}
 0x02ADF2,,,,{},{},{}
 0x02AE9C,,,,{},{},{}
-0x02AF60,,Quickshifter,,{},{},{}
-0x02AFA4,,,Quickshifter,{},{'Quickshifter': 2},{'Quickshifter': 2}
+0x02AF60,QS: upshift pipeline runner (calls upshift detect 0x2A96E + stages),Quickshifter,,{},{},{}
+0x02AFA4,QS: upshift state update,,Quickshifter,{},{'Quickshifter': 2},{'Quickshifter': 2}
 0x02B084,,,,{},{},{}
 0x02B0D0,,,,{},{},{}
-0x02B160,,Quickshifter,,{},{},{}
-0x02B180,,Quickshifter,,{},{},{}
-0x02B1CC,,Quickshifter,Quickshifter,{},{'Quickshifter': 1},{'Quickshifter': 1}
-0x02B272,,Quickshifter,,{},{},{}
-0x02B2A0,,Quickshifter,,{},{'Rider Aids - Quickshifter': 9},{}
-0x02B40A,,,Quickshifter,{},{'Quickshifter': 1},{'Quickshifter': 1}
-0x02B538,,,Quickshifter,{},{'Quickshifter': 1},{'Quickshifter': 1}
-0x02B63A,,Quickshifter,,{},{},{}
-0x02B666,,Quickshifter,,{},{},{}
-0x02B6F8,,Quickshifter,,{},{},{}
+0x02B160,QS: upshift stage-group runner,Quickshifter,,{},{},{}
+0x02B180,QS: cut-phase reset (clears state flags when inactive),Quickshifter,,{},{},{}
+0x02B1CC,QS: cut-phase computation,Quickshifter,Quickshifter,{},{'Quickshifter': 1},{'Quickshifter': 1}
+0x02B272,QS: arm-flag combiner -> 0xFEBF5E6F bit0,Quickshifter,,{},{},{}
+0x02B2A0,QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C),Quickshifter,,{},{'Rider Aids - Quickshifter': 9},{}
+0x02B40A,QS: upshift phase-4 output A (fef005f6==4),,Quickshifter,{},{'Quickshifter': 1},{'Quickshifter': 1}
+0x02B538,QS: upshift phase-4 output B (fef005f7==4),,Quickshifter,{},{'Quickshifter': 1},{'Quickshifter': 1}
+0x02B63A,QS: cut-phase stage-group runner,Quickshifter,,{},{},{}
+0x02B666,QS: timing/debounce stage (threshold 0x154C9E),Quickshifter,,{},{},{}
+0x02B6F8,QS: cut-duration counter (fef005f2),Quickshifter,,{},{},{}
 0x02B720,quickshifter dispatcher (runs QS pipeline while 0x154DD2==0),Quickshifter,,{},{},{}
-0x02B8B6,,,,{'Quickshifter': 1},{},{}
+0x02B8B6,QS: detection threshold compare (0x154CA0/0x154CA2 vs sensor 0xFEBF6378),,,{'Quickshifter': 1},{},{}
 0x02B9DE,,,,{},{},{}
 0x02BA0C,,,,{},{},{}
 0x02BAA4,,,,{},{},{}
@@ -166,7 +166,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02C350,,,Limiters,{},{'Quickshifter': 2},{'Quickshifter': 2}
 0x02C430,,,,{},{},{}
 0x02C5BA,,,,{},{},{}
-0x02C670,,,Quickshifter,{},{'Quickshifter': 3},{'Quickshifter': 3}
+0x02C670,Rear-wheel-speed correction lookup (curve 0x151338 by rear speed 0xFEBF63F4),,Quickshifter,{},{'Quickshifter': 3},{'Quickshifter': 3}
 0x02C790,,Throttle By Wire,,{},{},{}
 0x02C840,,,,{},{},{}
 0x02C8FE,Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C),Launch Control,Anti-Lift Control,{},{'Quickshifter': 7},{'Quickshifter': 7}
@@ -180,7 +180,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02D118,,,Cruise Control,{},{'Quickshifter': 2},{'Quickshifter': 2}
 0x02D258,,,,{},{},{}
 0x02D30A,,,,{},{},{}
-0x02D384,,,,{},{},{'Quickshifter': 1}
+0x02D384,Cruise: governor state handler (reads governor state fef005f8),,,{},{},{'Quickshifter': 1}
 0x02D568,,,,{},{},{}
 0x02D6D6,,,,{},{},{}
 0x02D738,,,,{},{},{}
@@ -210,7 +210,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02E864,,,,{},{},{}
 0x02E916,,,,{},{},{}
 0x02E9BC,,,,{},{},{}
-0x02EBAA,,,,{},{},{'Quickshifter': 1}
+0x02EBAA,Cruise: governor enable stage (state fef005f8<10; flag 0x154E24 -> fef0065c bit6),,,{},{},{'Quickshifter': 1}
 0x02EC24,,,,{},{},{}
 0x02ECDC,,,,{},{},{}
 0x02ED74,,,,{},{},{}
@@ -223,19 +223,19 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02F16A,,Throttle By Wire,Cruise Control,{},{'Quickshifter': 2},{'Quickshifter': 2}
 0x02F218,,Throttle By Wire,,{},{},{}
 0x02F286,,,,{},{},{}
-0x02F3E6,,,Anti-Lift Control,{},{'Quickshifter': 5},{'Quickshifter': 5}
+0x02F3E6,Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; -> fef0067e/fef00680),,Anti-Lift Control,{},{'Quickshifter': 5},{'Quickshifter': 5}
 0x02F49A,,,,{},{},{}
 0x02F5F4,,,,{},{},{}
 0x02F6B4,,,Cruise Control,{},{'Quickshifter': 4},{'Quickshifter': 4}
-0x02F816,,,,{},{},{'Quickshifter': 2}
-0x02F890,,,,{},{},{'Quickshifter': 4}
-0x02F9F4,,,,{},{},{'Quickshifter': 2}
+0x02F816,QS: per-channel cut output A (RPM gate fef02622; enable 0x154E2F),,,{},{},{'Quickshifter': 2}
+0x02F890,QS: multi-channel cut state machine,,,{},{},{'Quickshifter': 4}
+0x02F9F4,QS: per-channel cut output B (RPM gate fef02622; enable 0x154E2F),,,{},{},{'Quickshifter': 2}
 0x02FAEE,,,,{},{},{}
 0x02FB70,,,,{},{},{}
 0x02FC62,,,,{},{},{}
 0x02FCAA,,,,{},{},{}
 0x02FD42,,Misc (traced),Cruise Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
-0x02FE3E,,,Anti-Lift Control,{},{'Quickshifter': 2},{'Quickshifter': 5}
+0x02FE3E,Anti-Lift: threshold-map rate limiter B (LF Threshold Map 0x1511A8; gated flag 0xFEBF6499 bit0; -> fef006b4/fef005f4),,Anti-Lift Control,{},{'Quickshifter': 2},{'Quickshifter': 5}
 0x02FF2A,,Throttle By Wire,,{},{},{}
 0x02FF50,,,Speed Monitor,{},{'Speed/Wheel': 1},{'IMU / Wheel Speed': 1}
 0x030182,,,,{},{},{}
@@ -469,11 +469,11 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03A980,,,,{},{},{}
 0x03AA24,,,,{},{},{}
 0x03AA68,,,,{},{},{}
-0x03AB44,,,,{},{'Quickshifter': 1},{}
+0x03AB44,QS: shift-sensor range monitor low (DTC 0x3B; window 0x1559BA),,,{},{'Quickshifter': 1},{}
 0x03AB84,,,,{},{},{}
 0x03ABD8,,,,{},{},{}
 0x03AC18,,,,{},{},{}
-0x03AC6C,,,,{},{'Quickshifter': 1},{}
+0x03AC6C,QS: shift-sensor range monitor high (DTC 0x3C; window 0x1559BC),,,{},{'Quickshifter': 1},{}
 0x03ACAC,,,,{},{},{}
 0x03AD00,,,,{},{},{}
 0x03AD40,,,,{},{},{}
@@ -955,7 +955,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x053792,,,Ignition,{},{'Fuel': 2},{'Fuel': 2}
 0x053822,,,Ignition,{},{'Fuel': 2},{'Fuel': 2}
 0x0538FA,,Ignition,Ignition,{},{'Fuel': 1},{'Fuel': 1}
-0x053B4A,,Traction Control,,{},{},{}
+0x053B4A,flag getter 0xFEBF60E0 bit5 (TC),Traction Control,,{},{},{}
 0x053BC8,,,,{},{},{}
 0x053BF0,,,,{},{},{}
 0x053C0C,idle air-control feedback step (debounce 0x1702C1),,,{},{},{}
@@ -963,11 +963,11 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x053C7E,,,,{},{},{}
 0x053CA2,,,,{},{},{}
 0x053DC6,idle air-control enable gate (0x1702C0),,,{},{},{}
-0x053EA2,,Traction Control,,{},{},{}
+0x053EA2,TC: wheel-speed-band lookup (curve 0x168380 by RPM 0xFEBF63F8; -> febf60e8),Traction Control,,{},{},{}
 0x053F3E,idle airflow moving-average filter (window 0x1744AE),,,{},{},{}
 0x05400E,,,,{},{},{}
 0x054098,,,,{},{},{}
-0x05411E,,Traction Control,,{},{},{}
+0x05411E,TC: slip/launch feedback step (debounce fef00f40 vs 0x1701EA; curve 0x168CD0 by slip 0xFEBF6166),Traction Control,,{},{},{}
 0x0542AE,,,,{},{},{}
 0x0542D4,,,,{},{},{}
 0x0542FA,,,,{},{},{}
@@ -981,14 +981,14 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x054766,,,,{},{},{}
 0x054792,,,Ignition,{},{'Ignition': 3},{'Ignition': 3}
 0x05484E,,,,{},{},{}
-0x054C3C,,Traction Control,,{},{},{}
-0x054D80,,,,{},{'Traction Control': 1},{}
-0x054E02,,,,{},{'Traction Control': 13},{}
+0x054C3C,TC: lean-slip-offset per-level map selector (0x168394.. by TC level 0xFEBF6459),Traction Control,,{},{},{}
+0x054D80,TC: slip engage/disengage window state machine (thresholds 0x1701C8/CA/CC),,,{},{'Traction Control': 1},{}
+0x054E02,TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2),,,{},{'Traction Control': 13},{}
 0x055016,traction-control per-level block selector (slip 0xFEBF6164),Traction Control,Traction Control,{},{'Ignition': 13},{'Ignition': 1}
 0x05534A,,,,{},{},{}
 0x055380,,,,{},{},{}
 0x055402,,,,{},{},{}
-0x0554AA,,Traction Control,,{},{},{}
+0x0554AA,TC: ignition-retard band selector (TC Ignition Retard table 0x168DF0 banded by 0xFEBF6116),Traction Control,,{},{},{}
 0x055706,,,,{},{},{}
 0x055796,,,,{},{},{}
 0x0557BA,,,Ignition,{},{'Ignition': 1},{'Ignition': 1}
@@ -1603,13 +1603,13 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x08651C,,,,{},{},{}
 0x086796,,,,{},{},{}
 0x08680C,,,,{},{},{}
-0x086872,,,Traction Control,{},{'Sensors': 3},{'Sensor Scaling': 3}
-0x086928,,,Traction Control,{},{'Sensors': 1},{'Sensor Scaling': 2}
+0x086872,Wheel-speed lean correction front (curves 0x1730D0/0x1730E4 by lean 0xFEBF6430; -> fef0271a/c),,Traction Control,{},{'Sensors': 3},{'Sensor Scaling': 3}
+0x086928,Wheel-speed lean correction rear (curve 0x1730F8 by lean 0xFEBF6430; -> fef0261c/a),,Traction Control,{},{'Sensors': 1},{'Sensor Scaling': 2}
 0x0869C8,,,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 2}
 0x086AAC,,,,{},{},{}
 0x086B4E,,,,{},{},{'Sensor Scaling': 1}
 0x086C52,,,,{},{},{}
-0x086CF0,,,Traction Control,{},{'Sensors': 2},{'Sensor Scaling': 2}
+0x086CF0,Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; -> fef02724,,Traction Control,{},{'Sensors': 2},{'Sensor Scaling': 2}
 0x086DE0,,,,{},{},{}
 0x086E94,,,,{},{},{}
 0x086F14,,,,{},{},{}
@@ -1661,7 +1661,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x089F88,,,,{},{},{}
 0x08A08A,,,,{},{},{}
 0x08A118,,,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
-0x08A1B2,,Traction Control,,{},{},{}
+0x08A1B2,rider-aids/TC master enable flag getter (0xFEBF6526 bit0),Traction Control,,{},{},{}
 0x08A240,,,,{},{},{}
 0x08A298,,,,{},{},{}
 0x08A2E2,,,,{},{},{}

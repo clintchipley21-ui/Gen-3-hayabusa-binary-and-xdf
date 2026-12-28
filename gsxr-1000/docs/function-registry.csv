@@ -4,7 +4,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x010FEA,,,reads-only-unverified-scalars,,2 items: 2 map,(*(char *)((uint)(ushort)(&DAT_0015004a)[iVar3 * 6] + unaff_gp + -0x6200) == 'i'
 0x011074,,,reads-only-unverified-scalars,,1 calibration refs,
 0x0110BE,,,reads-only-unverified-scalars,,1 calibration refs,
-0x012CEA,,Traction Control,function-index subsystem,MEDIUM,1 items: 1 unref,
+0x012CEA,Core: calibration-region bank-pointer table init (registers 0x140000..0x1EC000 via FUN_000118b0),Core,curated,HIGH,1 items: 1 unref,
 0x0180BA,,,reads-only-unverified-scalars,,4 items: 4 map,for (uVar4 = 0; (int)(uVar4 - (*(ushort *)(&DAT_001a16ec + param_1 * 2) >> 2)) <
 0x018180,,,reads-only-unverified-scalars,,3 items: 3 map,puVar1 = (undefined2 *)((uint)(*(ushort *)(&DAT_001a1704 + iVar5) >> 1) * 2 + iV
 0x0182F2,,,reads-only-unverified-scalars,,1 items: 1 map,for (uVar5 = 0; uVar5 < *(ushort *)(&DAT_001a16f8 + param_1 * 2); uVar5 = uVar5 
@@ -39,10 +39,10 @@ address,name,subsystem,basis,confidence,reads,example
 0x01F278,,Fuel,attributed by items read,LOW,1 calibration refs,
 0x024C5A,PWM duty setter,Core,curated,MEDIUM,,
 0x024CB4,PWM actuator driver (sets channel duty),Core,curated,HIGH,,
-0x0280A4,,Anti-Lift Control,function-index subsystem,MEDIUM,1 items: 1 threshold,if ((((uVar3 < uVar2) && (uVar1 < uVar2)) || (iVar4 == 1)) ||
+0x0280A4,Anti-Lift: pitch-signal gain selector (curve 0x1513C4 by IMU pitch 0xFEBF642E; neutral 0x8000 when disarmed; -> fef005c2),Anti-Lift Control,curated,HIGH,1 items: 1 threshold,if ((((uVar3 < uVar2) && (uVar1 < uVar2)) || (iVar4 == 1)) ||
 0x0281F4,,,reads-only-unverified-scalars,,5 items: 5 threshold,if (((_DAT_fef00302 < DAT_00154cf8) ||
 0x0282B4,Launch Control: arm/active flag getter (0xFEBF5E58 bit0),Launch Control,curated,MEDIUM,,
-0x028340,,Traction Control,hand-traced (trace-*.c),MEDIUM,,
+0x028340,flag getter 0xFEBF5E58 bit6 (TC gate),Traction Control,curated,MEDIUM,,
 0x028378,Launch Control: hold flag getter (0xFEBF5E59 bit0),Launch Control,curated,MEDIUM,,
 0x028382,Launch Control: hold flag setter (0xFEBF5E59 bit0),Launch Control,curated,MEDIUM,,
 0x02847C,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 bitmask",if ((((DAT_00154e0c == -0x80) && (*(char *)(unaff_gp + -0x5ba5) != '\0')) &&
@@ -73,50 +73,50 @@ address,name,subsystem,basis,confidence,reads,example
 0x028EE4,power-mode fallback-curve selector,Throttle By Wire,curated,MEDIUM,,
 0x028F70,,,reads-only-unverified-scalars,,"3 items: 2 gain, 1 threshold",DAT_00154cac * (ushort)(_DAT_febf6164 <= DAT_00154ca8) +
 0x028FA0,,Misc (traced),hand-traced (trace-*.c),MEDIUM,2 items: 2 operand,uVar3 = (uint)DAT_00154dfd;
-0x0290FE,,Anti-Lift Control,function-index subsystem,MEDIUM,1 items: 1 operand,uVar1 = DAT_00154cae;
+0x0290FE,Anti-Lift: drag/speed throttle-demand compensation (LF Drag curve 0x150B7C by speed 0xFEBF63F0; -> fef00530),Anti-Lift Control,curated,HIGH,1 items: 1 operand,uVar1 = DAT_00154cae;
 0x029198,SDMS power-mode throttle scaler (indexes mode-gain curve 0x1513B0),Throttle By Wire,curated,HIGH,,
 0x029220,,,reads-only-unverified-scalars,,1 items: 1 gain,"FUN_000a1a66(&uStack_a,(ushort)DAT_00154dff * -0x100,_DAT_fef00532);"
 0x02926E,,,reads-only-unverified-scalars,,1 items: 1 threshold,FUN_00028ecc(DAT_00154e00 <= DAT_fef0053b);
 0x0292CA,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_00154e01 == '\x01') {
-0x029348,,Anti-Lift Control,function-index subsystem,MEDIUM,1 items: 1 operand,uVar3 = (uint)DAT_00154dfc;
+0x029348,Anti-Lift: engine-torque-estimate + gear-delay stage (map 0x151170 + gear-delay 0x150B90; -> febf5e7c),Anti-Lift Control,curated,HIGH,1 items: 1 operand,uVar3 = (uint)DAT_00154dfc;
 0x02940A,,,reads-only-unverified-scalars,,2 items: 2 operand,uVar1 = DAT_00154ca4;
 0x02963C,,Engine Brake,hand-traced (trace-*.c),MEDIUM,,
 0x029662,Anti-Lift/Pitch: cut-output flag getter (0xFEBF5E6D bit0),Anti-Lift Control,curated,MEDIUM,,
 0x02966C,Anti-Lift/Pitch: cut-output flag setter (0xFEBF5E6D bit0),Anti-Lift Control,curated,MEDIUM,,
 0x029760,,,reads-only-unverified-scalars,,1 items: 1 offset,FUN_000a1cc2((uint)*(ushort *)(unaff_gp + -0x5bd4) + (uint)DAT_00154cb0 + -0x800
 0x02978C,,Throttle By Wire,function-index subsystem,MEDIUM,1 items: 1 operand,uVar2 = (uint)DAT_00154e02;
-0x0297E2,,Anti-Lift Control,function-index subsystem,MEDIUM,6 items: 6 operand,sVar2 = DAT_00154cb2;
+0x0297E2,Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; -> fef00548),Anti-Lift Control,curated,HIGH,6 items: 6 operand,sVar2 = DAT_00154cb2;
 0x02987A,,Throttle By Wire,function-index subsystem,MEDIUM,1 items: 1 operand,uVar5 = (uint)DAT_00154d18;
 0x029934,,Sensor Scaling,attributed by items read,LOW,1 calibration refs,
 0x029986,,,reads-only-unverified-scalars,,"4 items: 3 operand, 1 bitmask","_DAT_fef0054e = FUN_000a1d0a(_DAT_fef0054c,DAT_00154cb6);"
 0x029A56,,Misc (traced),hand-traced (trace-*.c),MEDIUM,,
-0x029A94,,Anti-Lift Control,function-index subsystem,MEDIUM,1 items: 1 operand,uVar1 = DAT_00154cba;
+0x029A94,Anti-Lift: pitch-angle correction stage 2 (curve 0x150D20 by fef0055a; -> fef0055c),Anti-Lift Control,curated,HIGH,1 items: 1 operand,uVar1 = DAT_00154cba;
 0x029AEA,,,reads-only-unverified-scalars,,1 calibration refs,
-0x029BEA,,Anti-Lift Control,function-index subsystem,MEDIUM,"5 items: 4 operand, 1 bitmask",uVar10 = (uint)DAT_00154cbe;
-0x029CE4,,Quickshifter,function-index subsystem,MEDIUM,2 items: 2 threshold,((((bVar1 & 1) != 0 || (iVar4 != 0)) || (uVar2 <= DAT_00154cc4)))) {
+0x029BEA,Anti-Lift: threshold selector (LF speed curve 0x150D34 / LF Threshold Map 0x1511A8; -> fef00560),Anti-Lift Control,curated,HIGH,"5 items: 4 operand, 1 bitmask",uVar10 = (uint)DAT_00154cbe;
+0x029CE4,QS: arming condition check (gear flag 0xFEBF6499; speed 0xFEBF63F0),Quickshifter,curated,MEDIUM,2 items: 2 threshold,((((bVar1 & 1) != 0 || (iVar4 != 0)) || (uVar2 <= DAT_00154cc4)))) {
 0x029D84,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_00154e0b == '\x01') {
-0x029E0A,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029E26,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029E42,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
+0x029E0A,QS state-flag setter 0xFEBF5E6E bit2,Quickshifter,curated,MEDIUM,,
+0x029E26,QS state-flag setter 0xFEBF5E6E bit3,Quickshifter,curated,MEDIUM,,
+0x029E42,QS state-flag setter 0xFEBF5E6E bit4,Quickshifter,curated,MEDIUM,,
 0x029E54,,Throttle By Wire,hand-traced (trace-*.c),MEDIUM,,
-0x029E5E,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029E7A,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
+0x029E5E,QS state-flag setter 0xFEBF5E6E bit5,Quickshifter,curated,MEDIUM,,
+0x029E7A,QS state-flag setter 0xFEBF5E6E bit6,Quickshifter,curated,MEDIUM,,
 0x029E8C,,Throttle By Wire,hand-traced (trace-*.c),MEDIUM,,
-0x029E96,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029EB2,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029ECE,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029EEA,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029EFC,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029F06,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x029F18,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
+0x029E96,QS state-flag setter 0xFEBF5E6E bit7,Quickshifter,curated,MEDIUM,,
+0x029EB2,QS state-flag setter 0xFEBF5E6F bit0,Quickshifter,curated,MEDIUM,,
+0x029ECE,QS state-flag setter 0xFEBF5E6F bit1,Quickshifter,curated,MEDIUM,,
+0x029EEA,QS state-flag setter 0xFEBF5E6F bit2,Quickshifter,curated,MEDIUM,,
+0x029EFC,QS state-flag getter 0xFEBF5E6F bit3,Quickshifter,curated,MEDIUM,,
+0x029F06,QS state-flag setter 0xFEBF5E6F bit3,Quickshifter,curated,MEDIUM,,
+0x029F18,QS state-flag getter 0xFEBF5E6F bit4,Quickshifter,curated,MEDIUM,,
 0x029F22,quickshifter cut actuator,Quickshifter,curated,HIGH,,
-0x029F34,,Quickshifter,hand-traced (trace-*.c),MEDIUM,1 items: 1 operand,FUN_00029eea(DAT_00154dfb == -0x80);
+0x029F34,QS: set state-flag 0xFEBF5E6F bit2 from enable const 0x154DFB,Quickshifter,curated,MEDIUM,1 items: 1 operand,FUN_00029eea(DAT_00154dfb == -0x80);
 0x029F9A,,,reads-only-unverified-scalars,,1 items: 1 operand,"(cVar2 = DAT_00154dd2, DAT_00154dd2 != '\0')) {"
 0x02A0CA,,,reads-only-unverified-scalars,,1 items: 1 operand,bVar1 = DAT_00154dd3 == -0x80;
-0x02A11C,,Quickshifter,hand-traced (trace-*.c),MEDIUM,1 items: 1 threshold,if (uVar2 < uVar1) {
-0x02A16A,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x02A19A,,Quickshifter,hand-traced (trace-*.c),MEDIUM,2 items: 2 threshold,if (uVar2 <= uVar5) {
-0x02A220,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
+0x02A11C,QS: debounce gate -> fef005a2 bit0 (threshold 0x154C74),Quickshifter,curated,MEDIUM,1 items: 1 threshold,if (uVar2 < uVar1) {
+0x02A16A,QS: cut-arm combiner -> fef005a2 bit1,Quickshifter,curated,MEDIUM,,
+0x02A19A,QS: window/state update (fef00598),Quickshifter,curated,LOW,2 items: 2 threshold,if (uVar2 <= uVar5) {
+0x02A220,QS: per-gear window-base select (gear -> febf5e78 from fef0260a..fef02616),Quickshifter,curated,HIGH,,
 0x02A2BA,,Engine Brake,hand-traced (trace-*.c),MEDIUM,"4 items: 2 threshold, 2 operand",bVar1 = uVar6 <= uVar12;
 0x02A4D6,,,reads-only-unverified-scalars,,2 calibration refs,
 0x02A5AE,,,reads-only-unverified-scalars,,1 items: 1 threshold,iVar5 = iVar5 * (uint)(uVar3 < uVar1);
@@ -125,29 +125,29 @@ address,name,subsystem,basis,confidence,reads,example
 0x02A698,quickshifter phase sequencer (phases 1-4; selects retard maps),Quickshifter,curated,HIGH,,
 0x02A786,,,reads-only-unverified-scalars,,16 items: 16 operand,uVar1 = DAT_00154dd6;
 0x02A830,,,reads-only-unverified-scalars,,16 items: 16 operand,uVar1 = DAT_00154de6;
-0x02A8F4,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
+0x02A8F4,QS: downshift auto-blip pipeline runner (calls the downshift stage functions),Quickshifter,curated,HIGH,,
 0x02A96E,quickshifter upshift detection (GP-sensor window; latches cut flags 0xFEF005A3),Quickshifter,curated,HIGH,1 items: 1 threshold,bVar1 = uVar6 <= uVar15;
 0x02AB44,,,reads-only-unverified-scalars,,2 calibration refs,
 0x02AC1A,,,reads-only-unverified-scalars,,1 items: 1 threshold,iVar5 = iVar5 * (uint)(uVar3 < uVar1);
 0x02AC86,,,reads-only-unverified-scalars,,1 items: 1 operand,if ((((bVar1 & 8) == 0) && (iVar2 == 1)) || (DAT_00154df7 == -0x80)) {
 0x02ADF2,,,reads-only-unverified-scalars,,16 calibration refs,
 0x02AE9C,,,reads-only-unverified-scalars,,16 calibration refs,
-0x02AF60,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x02AFA4,,Quickshifter,function-index subsystem,MEDIUM,2 items: 2 threshold,((uVar4 < uVar3 && (cVar1 != '\x01')))) &&
+0x02AF60,QS: upshift pipeline runner (calls upshift detect 0x2A96E + stages),Quickshifter,curated,HIGH,,
+0x02AFA4,QS: upshift state update,Quickshifter,curated,LOW,2 items: 2 threshold,((uVar4 < uVar3 && (cVar1 != '\x01')))) &&
 0x02B084,,,reads-only-unverified-scalars,,1 items: 1 threshold,if ((_DAT_fef0059e <= _DAT_fef005a0) || (bVar1 && uVar2 <= uVar3)) {
 0x02B0D0,,,reads-only-unverified-scalars,,1 items: 1 operand,if ((((DAT_fef005b1 & 0x10) == 0) && ((DAT_fef005a3 & 0x20) != 0)) || (DAT_00154
-0x02B160,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x02B180,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x02B1CC,,Quickshifter,hand-traced (trace-*.c),MEDIUM,1 items: 1 threshold,if (((uVar1 < uVar2) || (cVar10 == '\x01')) || ((cVar3 != '\0' && (uVar7 <= uVar
-0x02B272,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x02B2A0,,Quickshifter,hand-traced (trace-*.c),MEDIUM,9 items: 9 operand,uVar4 = DAT_00154c8c;
-0x02B40A,,Quickshifter,function-index subsystem,MEDIUM,1 items: 1 operand,"uVar1 = FUN_000a1cc2((int)((uVar4 - 0x40) * (uint)DAT_00154df9) / 0x100 + 0x40,0"
-0x02B538,,Quickshifter,function-index subsystem,MEDIUM,1 items: 1 operand,"uVar1 = FUN_000a1cc2((int)((uVar4 - 0x40) * (uint)DAT_00154dfa) / 0x100 + 0x40,0"
-0x02B63A,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
-0x02B666,,Quickshifter,hand-traced (trace-*.c),MEDIUM,1 items: 1 threshold,uVar3 = (uint)(uVar2 < uVar1);
-0x02B6F8,,Quickshifter,hand-traced (trace-*.c),MEDIUM,,
+0x02B160,QS: upshift stage-group runner,Quickshifter,curated,MEDIUM,,
+0x02B180,QS: cut-phase reset (clears state flags when inactive),Quickshifter,curated,MEDIUM,,
+0x02B1CC,QS: cut-phase computation,Quickshifter,curated,LOW,1 items: 1 threshold,if (((uVar1 < uVar2) || (cVar10 == '\x01')) || ((cVar3 != '\0' && (uVar7 <= uVar
+0x02B272,QS: arm-flag combiner -> 0xFEBF5E6F bit0,Quickshifter,curated,MEDIUM,,
+0x02B2A0,QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C),Quickshifter,curated,MEDIUM,9 items: 9 operand,uVar4 = DAT_00154c8c;
+0x02B40A,QS: upshift phase-4 output A (fef005f6==4),Quickshifter,curated,MEDIUM,1 items: 1 operand,"uVar1 = FUN_000a1cc2((int)((uVar4 - 0x40) * (uint)DAT_00154df9) / 0x100 + 0x40,0"
+0x02B538,QS: upshift phase-4 output B (fef005f7==4),Quickshifter,curated,MEDIUM,1 items: 1 operand,"uVar1 = FUN_000a1cc2((int)((uVar4 - 0x40) * (uint)DAT_00154dfa) / 0x100 + 0x40,0"
+0x02B63A,QS: cut-phase stage-group runner,Quickshifter,curated,MEDIUM,,
+0x02B666,QS: timing/debounce stage (threshold 0x154C9E),Quickshifter,curated,MEDIUM,1 items: 1 threshold,uVar3 = (uint)(uVar2 < uVar1);
+0x02B6F8,QS: cut-duration counter (fef005f2),Quickshifter,curated,MEDIUM,,
 0x02B720,quickshifter dispatcher (runs QS pipeline while 0x154DD2==0),Quickshifter,curated,HIGH,1 calibration refs,
-0x02B8B6,,Quickshifter,attributed by items read,LOW,2 items: 2 threshold,if ((iVar5 == 1) && (uVar2 <= uVar1)) {
+0x02B8B6,QS: detection threshold compare (0x154CA0/0x154CA2 vs sensor 0xFEBF6378),Quickshifter,curated,MEDIUM,2 items: 2 threshold,if ((iVar5 == 1) && (uVar2 <= uVar1)) {
 0x02B9DE,,,reads-only-unverified-scalars,,2 items: 2 operand,if (*(ushort *)(unaff_gp + -0x5c5e) < DAT_00154bec) {
 0x02BA0C,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",if ((((uVar1 <= uVar2) && ((DAT_fef005b6 & 1) != 0)) && ((*(byte *)(unaff_gp + -
 0x02BAA4,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_00154dc3 <= DAT_fef005b5) {
@@ -166,7 +166,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x02C350,,Limiters,function-index subsystem,MEDIUM,2 items: 2 threshold,if (bVar1 < bVar2) {
 0x02C430,,,reads-only-unverified-scalars,,15 items: 15 threshold,(((uVar4 <= DAT_00154bf0 || (DAT_00154bf2 <= uVar4)) &&
 0x02C5BA,,,reads-only-unverified-scalars,,"5 items: 4 threshold, 1 operand",if (((DAT_00154c08 < uVar2) && (DAT_00154c08 < uVar1)) ||
-0x02C670,,Quickshifter,function-index subsystem,MEDIUM,3 items: 3 operand,uVar5 = (uint)DAT_00154c0e;
+0x02C670,Rear-wheel-speed correction lookup (curve 0x151338 by rear speed 0xFEBF63F4),IMU / Wheel Speed,curated,MEDIUM,3 items: 3 operand,uVar5 = (uint)DAT_00154c0e;
 0x02C790,,Throttle By Wire,hand-traced (trace-*.c),MEDIUM,,
 0x02C840,,,reads-only-unverified-scalars,,"6 items: 5 threshold, 1 operand",if (((iVar7 == 1) && (DAT_00154bde <= uVar1)) || ((iVar7 == 0 && (DAT_00154be2 <
 0x02C8FE,Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C),Anti-Lift Control,curated,HIGH,7 items: 7 threshold,if (((((cVar10 == '\x01') && (iVar16 == 0)) && (uVar15 <= uVar1)) &&
@@ -180,7 +180,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x02D118,,Cruise Control,function-index subsystem,MEDIUM,2 items: 2 operand,uVar12 = (uint)DAT_00154d8c;
 0x02D258,,,reads-only-unverified-scalars,,2 items: 2 operand,if ((((((DAT_fef00652 == '\0') && (DAT_00154e25 == '\x01')) && (iVar1 == 1)) &&
 0x02D30A,,,reads-only-unverified-scalars,,2 items: 2 operand,uVar1 = DAT_00154d88;
-0x02D384,,Quickshifter,attributed by items read,LOW,1 items: 1 operand,cVar1 = DAT_00154e28;
+0x02D384,Cruise: governor state handler (reads governor state fef005f8),Cruise Control,curated,LOW,1 items: 1 operand,cVar1 = DAT_00154e28;
 0x02D568,,,reads-only-unverified-scalars,,"6 items: 5 operand, 1 offset",uVar13 = (uint)DAT_00154d28;
 0x02D6D6,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar4 = (uint)DAT_00154d2e;
 0x02D738,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar4 = (uint)DAT_00154d36;
@@ -210,7 +210,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x02E864,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar2 = (uint)DAT_00154d94;
 0x02E916,,,reads-only-unverified-scalars,,2 items: 2 threshold,if ((-1 < iVar2) || (DAT_00154d90 < _DAT_fef0063c)) {
 0x02E9BC,,,reads-only-unverified-scalars,,2 calibration refs,
-0x02EBAA,,Quickshifter,attributed by items read,LOW,1 calibration refs,
+0x02EBAA,Cruise: governor enable stage (state fef005f8<10; flag 0x154E24 -> fef0065c bit6),Cruise Control,curated,LOW,1 calibration refs,
 0x02EC24,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",if (_DAT_fef0064e < DAT_00154d86) {
 0x02ECDC,,,reads-only-unverified-scalars,,1 items: 1 gain,(DAT_001744f1 * bVar1 + DAT_febf5e8f * !bVar1) * (cVar2 != '\0');
 0x02ED74,,,reads-only-unverified-scalars,,1 calibration refs,
@@ -223,19 +223,19 @@ address,name,subsystem,basis,confidence,reads,example
 0x02F16A,,Throttle By Wire,hand-traced (trace-*.c),MEDIUM,"2 items: 1 operand, 1 threshold",uVar1 = DAT_00154dac;
 0x02F218,,Throttle By Wire,hand-traced (trace-*.c),MEDIUM,,
 0x02F286,,,reads-only-unverified-scalars,,1 items: 1 operand,_DAT_fef0066e = DAT_00154d9c;
-0x02F3E6,,Anti-Lift Control,function-index subsystem,MEDIUM,5 items: 5 operand,uVar1 = DAT_00154d9e;
+0x02F3E6,Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; -> fef0067e/fef00680),Anti-Lift Control,curated,MEDIUM,5 items: 5 operand,uVar1 = DAT_00154d9e;
 0x02F49A,,,reads-only-unverified-scalars,,"3 items: 2 operand, 1 threshold",uVar5 = (uint)DAT_00154da6;
 0x02F5F4,,,reads-only-unverified-scalars,,2 items: 2 operand,uVar5 = (uint)DAT_00154e2c;
 0x02F6B4,,Cruise Control,function-index subsystem,MEDIUM,"4 items: 3 threshold, 1 operand",bVar21 = (bVar1 <= bVar5) + bVar21 * (bVar1 > bVar5);
-0x02F816,,Quickshifter,attributed by items read,LOW,2 calibration refs,
-0x02F890,,Quickshifter,attributed by items read,LOW,4 calibration refs,
-0x02F9F4,,Quickshifter,attributed by items read,LOW,2 calibration refs,
+0x02F816,QS: per-channel cut output A (RPM gate fef02622; enable 0x154E2F),Quickshifter,curated,LOW,2 calibration refs,
+0x02F890,QS: multi-channel cut state machine,Quickshifter,curated,LOW,4 calibration refs,
+0x02F9F4,QS: per-channel cut output B (RPM gate fef02622; enable 0x154E2F),Quickshifter,curated,LOW,2 calibration refs,
 0x02FAEE,,,reads-only-unverified-scalars,,2 items: 2 threshold,if ((DAT_00154db0 < uVar2) && (DAT_00154db0 < uVar3)) {
 0x02FB70,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 operand",if (uVar1 <= _DAT_fef006b0) {
 0x02FC62,,,reads-only-unverified-scalars,,1 items: 1 operand,_DAT_fef005f4 = DAT_00154dc0;
 0x02FCAA,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar2 = DAT_00154e32;
 0x02FD42,,Misc (traced),hand-traced (trace-*.c),MEDIUM,1 items: 1 offset,_DAT_fef006ba = FUN_000a1cc2(((uint)DAT_00154dba - (uint)_DAT_fef005da) + 0x8000
-0x02FE3E,,Anti-Lift Control,function-index subsystem,MEDIUM,2 items: 2 operand,uVar3 = DAT_00154dbc;
+0x02FE3E,Anti-Lift: threshold-map rate limiter B (LF Threshold Map 0x1511A8; gated flag 0xFEBF6499 bit0; -> fef006b4/fef005f4),Anti-Lift Control,curated,MEDIUM,2 items: 2 operand,uVar3 = DAT_00154dbc;
 0x02FF2A,,Throttle By Wire,hand-traced (trace-*.c),MEDIUM,,
 0x02FF50,,Speed Monitor,function-index subsystem,MEDIUM,"12 items: 9 threshold, 3 operand",else if (((((bVar17 <= bVar2) && (uVar9 <= uVar5)) &&
 0x030182,,,reads-only-unverified-scalars,,3 items: 3 threshold,if ((uVar1 < DAT_00155b80) || (DAT_00155b82 < uVar1)) {
@@ -469,11 +469,11 @@ address,name,subsystem,basis,confidence,reads,example
 0x03A980,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = DAT_001559a4 <= _DAT_fef009d6;
 0x03AA24,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar1 = DAT_001559a0;
 0x03AA68,,,reads-only-unverified-scalars,,1 calibration refs,
-0x03AB44,,Quickshifter,attributed by items read,LOW,"2 items: 1 threshold, 1 operand",if ((cVar2 == -0x80) && (uVar1 < uVar3)) {
+0x03AB44,QS: shift-sensor range monitor low (DTC 0x3B; window 0x1559BA),Quickshifter,curated,MEDIUM,"2 items: 1 threshold, 1 operand",if ((cVar2 == -0x80) && (uVar1 < uVar3)) {
 0x03AB84,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = _DAT_fef009d8 >= DAT_001559c0;
 0x03ABD8,,,reads-only-unverified-scalars,,2 calibration refs,
 0x03AC18,,,reads-only-unverified-scalars,,1 items: 1 threshold,iVar3 = iVar3 * (uint)(_DAT_fef009da < DAT_001559be);
-0x03AC6C,,Quickshifter,attributed by items read,LOW,1 items: 1 threshold,if ((cVar2 == -0x80) && (uVar3 < uVar1)) {
+0x03AC6C,QS: shift-sensor range monitor high (DTC 0x3C; window 0x1559BC),Quickshifter,curated,MEDIUM,1 items: 1 threshold,if ((cVar2 == -0x80) && (uVar3 < uVar1)) {
 0x03ACAC,,,reads-only-unverified-scalars,,1 calibration refs,
 0x03AD00,,,reads-only-unverified-scalars,,2 calibration refs,
 0x03AD40,,,reads-only-unverified-scalars,,1 calibration refs,
@@ -955,7 +955,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x053792,,Ignition,function-index subsystem,MEDIUM,2 items: 2 threshold,if (((DAT_00167012 < uVar2) && (iVar6 == 0)) && (iVar7 == 0)) {
 0x053822,,Ignition,function-index subsystem,MEDIUM,"2 items: 1 operand, 1 threshold",uVar6 = (uint)DAT_00167008;
 0x0538FA,,Ignition,hand-traced (trace-*.c),MEDIUM,1 items: 1 operand,uVar2 = DAT_00167016;
-0x053B4A,,Traction Control,hand-traced (trace-*.c),MEDIUM,,
+0x053B4A,flag getter 0xFEBF60E0 bit5 (TC),Traction Control,curated,MEDIUM,,
 0x053BC8,,,reads-only-unverified-scalars,,2 items: 2 operand,if ((DAT_001701c0 <= *(ushort *)(unaff_gp + -0x5c86)) &&
 0x053BF0,,,reads-only-unverified-scalars,,1 items: 1 operand,if (*(ushort *)(unaff_gp + -0x5c5e) < DAT_001701c4) {
 0x053C0C,idle air-control feedback step (debounce 0x1702C1),Idle Control,curated,HIGH,1 items: 1 threshold,if (DAT_fef00f4c < DAT_001702c1) {
@@ -963,11 +963,11 @@ address,name,subsystem,basis,confidence,reads,example
 0x053C7E,,,reads-only-unverified-scalars,,1 items: 1 operand,if ((DAT_001701c6 <= *(ushort *)(unaff_gp + -0x5c0e)) &&
 0x053CA2,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (_DAT_fef00f3e < DAT_001701be) {
 0x053DC6,idle air-control enable gate (0x1702C0),Idle Control,curated,HIGH,1 items: 1 operand,cVar3 = DAT_001702c0;
-0x053EA2,,Traction Control,hand-traced (trace-*.c),MEDIUM,,
+0x053EA2,TC: wheel-speed-band lookup (curve 0x168380 by RPM 0xFEBF63F8; -> febf60e8),Traction Control,curated,MEDIUM,,
 0x053F3E,idle airflow moving-average filter (window 0x1744AE),Idle Control,curated,HIGH,1 items: 1 threshold,bVar1 = 0x13 < DAT_001744ae - 1;
 0x05400E,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = 0x31 < DAT_001702c5 - 1;
 0x054098,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 threshold",if (*(ushort *)(unaff_gp + -0x5efe) < DAT_001701e6) {
-0x05411E,,Traction Control,hand-traced (trace-*.c),MEDIUM,1 items: 1 threshold,if (uVar2 <= _DAT_fef00f40) {
+0x05411E,TC: slip/launch feedback step (debounce fef00f40 vs 0x1701EA; curve 0x168CD0 by slip 0xFEBF6166),Traction Control,curated,MEDIUM,1 items: 1 threshold,if (uVar2 <= _DAT_fef00f40) {
 0x0542AE,,,reads-only-unverified-scalars,,1 calibration refs,
 0x0542D4,,,reads-only-unverified-scalars,,3 calibration refs,
 0x0542FA,,,reads-only-unverified-scalars,,1 items: 1 flag-test,for (uVar1 = 0x80; ((DAT_001702bf & uVar1) == 0 && (uVar1 != 0)); uVar1 = (int)u
@@ -981,14 +981,14 @@ address,name,subsystem,basis,confidence,reads,example
 0x054766,,,reads-only-unverified-scalars,,1 calibration refs,
 0x054792,,Ignition,function-index subsystem,MEDIUM,"3 items: 2 operand, 1 threshold",uVar2 = DAT_00170204;
 0x05484E,,,reads-only-unverified-scalars,,1 calibration refs,
-0x054C3C,,Traction Control,hand-traced (trace-*.c),MEDIUM,,
-0x054D80,,Traction Control,attributed by items read,LOW,"3 items: 2 threshold, 1 operand",if ((DAT_001701cc <= _DAT_fef00f34) && (*(ushort *)(unaff_gp + -0x5c0e) <= DAT_0
-0x054E02,,Traction Control,attributed by items read,LOW,13 items: 13 operand,uVar3 = DAT_001701ce;
+0x054C3C,TC: lean-slip-offset per-level map selector (0x168394.. by TC level 0xFEBF6459),Traction Control,curated,HIGH,,
+0x054D80,TC: slip engage/disengage window state machine (thresholds 0x1701C8/CA/CC),Traction Control,curated,MEDIUM,"3 items: 2 threshold, 1 operand",if ((DAT_001701cc <= _DAT_fef00f34) && (*(ushort *)(unaff_gp + -0x5c0e) <= DAT_0
+0x054E02,TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2),Traction Control,curated,MEDIUM,13 items: 13 operand,uVar3 = DAT_001701ce;
 0x055016,traction-control per-level block selector (slip 0xFEBF6164),Traction Control,curated,HIGH,"13 items: 12 operand, 1 threshold",if (uVar4 < uVar17) {
 0x05534A,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_00170202 != 0) {
 0x055380,,,reads-only-unverified-scalars,,1 calibration refs,
 0x055402,,,reads-only-unverified-scalars,,1 calibration refs,
-0x0554AA,,Traction Control,hand-traced (trace-*.c),MEDIUM,,
+0x0554AA,TC: ignition-retard band selector (TC Ignition Retard table 0x168DF0 banded by 0xFEBF6116),Traction Control,curated,MEDIUM,,
 0x055706,,,reads-only-unverified-scalars,,1 calibration refs,
 0x055796,,,reads-only-unverified-scalars,,1 calibration refs,
 0x0557BA,,Ignition,function-index subsystem,MEDIUM,1 items: 1 map,"uVar1 = FUN_000a1fca((&PTR_PTR_DAT_00167758)[param_1],uVar1);"
@@ -1603,13 +1603,13 @@ address,name,subsystem,basis,confidence,reads,example
 0x08651C,,,reads-only-unverified-scalars,,"7 items: 3 threshold, 3 operand, 1 bitmask",if (DAT_0017435a < uVar15) {
 0x086796,,,reads-only-unverified-scalars,,"3 items: 2 operand, 1 threshold",bVar1 = DAT_00174380 < *(ushort *)(unaff_gp + -0x5c70);
 0x08680C,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (DAT_fef02731 < DAT_001744aa) {
-0x086872,,Traction Control,function-index subsystem,MEDIUM,3 items: 3 operand,uVar1 = DAT_00174372;
-0x086928,,Traction Control,function-index subsystem,MEDIUM,1 items: 1 operand,uVar1 = DAT_00174374;
+0x086872,Wheel-speed lean correction front (curves 0x1730D0/0x1730E4 by lean 0xFEBF6430; -> fef0271a/c),IMU / Wheel Speed,curated,MEDIUM,3 items: 3 operand,uVar1 = DAT_00174372;
+0x086928,Wheel-speed lean correction rear (curve 0x1730F8 by lean 0xFEBF6430; -> fef0261c/a),IMU / Wheel Speed,curated,MEDIUM,1 items: 1 operand,uVar1 = DAT_00174374;
 0x0869C8,,Sensor Scaling,function-index subsystem,MEDIUM,"3 items: 2 operand, 1 threshold","FUN_00018024(param_1,DAT_00174378);"
 0x086AAC,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = 0x13 < DAT_001744ac - 1;
 0x086B4E,,Sensor Scaling,attributed by items read,LOW,2 items: 2 threshold,if (((_DAT_fef02714 == 0) || (DAT_001744a9 == 0)) || (DAT_00174376 == 0)) {
 0x086C52,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = 0x13 < DAT_001744ad - 1;
-0x086CF0,,Traction Control,function-index subsystem,MEDIUM,2 items: 2 operand,uVar3 = (uint)DAT_0017437c;
+0x086CF0,Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; -> fef02724,fef02626),curated,IMU / Wheel Speed,2 items: 2 operand,uVar3 = (uint)DAT_0017437c;
 0x086DE0,,,reads-only-unverified-scalars,,1 calibration refs,
 0x086E94,,,reads-only-unverified-scalars,,1 calibration refs,
 0x086F14,,,reads-only-unverified-scalars,,3 items: 3 threshold,if (((uVar2 < uVar3) || (uVar1 < uVar4)) || ((DAT_fef02736 & 2) == 0)) {
@@ -1661,7 +1661,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x089F88,,,reads-only-unverified-scalars,,1 items: 1 operand,"(uint)DAT_0017442e) / 0x32) * 5 + 500) / 1000 + (uint)_DAT_fef02644,"
 0x08A08A,,,reads-only-unverified-scalars,,"2 items: 1 bitmask, 1 operand","FUN_000a1a66(&uStack_e,(-(uint)DAT_00174559 & 0xff) << 8,_DAT_fef02644);"
 0x08A118,,Sensor Scaling,function-index subsystem,MEDIUM,1 items: 1 threshold,if (((DAT_00174430 <= _DAT_fef02888) && (iVar3 == 0)) && (iVar4 == 0)) {
-0x08A1B2,,Traction Control,hand-traced (trace-*.c),MEDIUM,,
+0x08A1B2,rider-aids/TC master enable flag getter (0xFEBF6526 bit0),Traction Control,curated,MEDIUM,,
 0x08A240,,,reads-only-unverified-scalars,,"2 items: 1 gain, 1 offset",FUN_000a1c02((uint)DAT_00174436 + ((uint)_DAT_fef025e8 * (uint)DAT_00174434 * 5 
 0x08A298,,,reads-only-unverified-scalars,,1 items: 1 bitmask,"FUN_000a1a66(&DAT_fef02666,(-(uint)DAT_00174568 & 0xff) << 8,_DAT_fef0290e);"
 0x08A2E2,,,reads-only-unverified-scalars,,13 items: 13 threshold,if ((_DAT_fef02628 < DAT_00174438) || (DAT_0017443a < _DAT_fef02628)) {

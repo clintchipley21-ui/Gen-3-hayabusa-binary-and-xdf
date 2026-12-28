@@ -79,3 +79,64 @@ address,name,subsystem,confidence,evidence
 0x077B20,Steering Damper: activation/ready flag (sets fef02243 bit6 when enabled + speed>=0x155934 + fault-free),Steering Damper,MEDIUM,decompile 0x77B20
 0x077DC2,Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C),Steering Damper,MEDIUM,decompile 0x77DC2 + tracing.md 3o mode byte 0xFEBF6480
 0x0BB688,Steering Damper: activation precondition check (enable 0x172F28 + speed>=0x172E38 + state fef01fd3==6),Steering Damper,MEDIUM,decompile 0xBB688 + tracing.md 3o threshold 0x172E38
+0x0280A4,Anti-Lift: pitch-signal gain selector (curve 0x1513C4 by IMU pitch 0xFEBF642E; neutral 0x8000 when disarmed; -> fef005c2),Anti-Lift Control,HIGH,decompile 0x280A4 + map 0x1513C4 = Pitch Signal Gain Curve
+0x0290FE,Anti-Lift: drag/speed throttle-demand compensation (LF Drag curve 0x150B7C by speed 0xFEBF63F0; -> fef00530),Anti-Lift Control,HIGH,decompile 0x290FE + map 0x150B7C = LF - Drag vs Vehicle Speed
+0x029348,Anti-Lift: engine-torque-estimate + gear-delay stage (map 0x151170 + gear-delay 0x150B90; -> febf5e7c),Anti-Lift Control,HIGH,decompile 0x29348 + maps 0x151170 LF Engine Torque Estimate / 0x150B90 LF Gear Delay
+0x0297E2,Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; -> fef00548),Anti-Lift Control,HIGH,decompile 0x297E2 + maps 0x150BE0/BF4/C08 = LF Level Threshold/Param2/Param3
+0x029A94,Anti-Lift: pitch-angle correction stage 2 (curve 0x150D20 by fef0055a; -> fef0055c),Anti-Lift Control,HIGH,decompile 0x29A94 + map 0x150D20 = Anti-Lift Pitch-Angle Correction stage 2
+0x029BEA,Anti-Lift: threshold selector (LF speed curve 0x150D34 / LF Threshold Map 0x1511A8; -> fef00560),Anti-Lift Control,HIGH,decompile 0x29BEA + maps 0x150D34 / 0x1511A8
+0x02F3E6,Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; -> fef0067e/fef00680),Anti-Lift Control,MEDIUM,decompile 0x2F3E6 + map 0x1511A8 = LF Threshold Map
+0x02FE3E,Anti-Lift: threshold-map rate limiter B (LF Threshold Map 0x1511A8; gated flag 0xFEBF6499 bit0; -> fef006b4/fef005f4),Anti-Lift Control,MEDIUM,decompile 0x2FE3E + map 0x1511A8
+0x012CEA,Core: calibration-region bank-pointer table init (registers 0x140000..0x1EC000 via FUN_000118b0),Core,HIGH,decompile 0x12CEA
+0x028340,flag getter 0xFEBF5E58 bit6 (TC gate),Traction Control,MEDIUM,decompile 0x28340
+0x053B4A,flag getter 0xFEBF60E0 bit5 (TC),Traction Control,MEDIUM,decompile 0x53B4A
+0x053EA2,TC: wheel-speed-band lookup (curve 0x168380 by RPM 0xFEBF63F8; -> febf60e8),Traction Control,MEDIUM,decompile 0x53EA2 + map 0x168380 = TC Wheel-Speed Band
+0x05411E,TC: slip/launch feedback step (debounce fef00f40 vs 0x1701EA; curve 0x168CD0 by slip 0xFEBF6166),Traction Control,MEDIUM,decompile 0x5411E + map 0x168CD0 = TC Launch Value
+0x054C3C,TC: lean-slip-offset per-level map selector (0x168394.. by TC level 0xFEBF6459),Traction Control,HIGH,decompile 0x54C3C + maps 0x168394.. = TC Lean Slip Offset Level 1..
+0x054D80,TC: slip engage/disengage window state machine (thresholds 0x1701C8/CA/CC),Traction Control,MEDIUM,decompile 0x54D80
+0x054E02,TC: main slip-error controller (per-level params 0x1701DA..0x1701E2; enable 0x1702C2),Traction Control,MEDIUM,decompile 0x54E02
+0x0554AA,TC: ignition-retard band selector (TC Ignition Retard table 0x168DF0 banded by 0xFEBF6116),Traction Control,MEDIUM,decompile 0x554AA + map 0x168DF0 = TC Ignition Retard Band 1
+0x086872,Wheel-speed lean correction front (curves 0x1730D0/0x1730E4 by lean 0xFEBF6430; -> fef0271a/c),IMU / Wheel Speed,MEDIUM,decompile 0x86872 + maps 0x1730D0 Wheel Speed Lean Correction B / 0x1730E4 IMU Lean Angle Cal A
+0x086928,Wheel-speed lean correction rear (curve 0x1730F8 by lean 0xFEBF6430; -> fef0261c/a),IMU / Wheel Speed,MEDIUM,decompile 0x86928 + map 0x1730F8 = Wheel Speed Lean Correction A
+0x086CF0,Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; -> fef02724, fef02626),IMU / Wheel Speed,MEDIUM,decompile 0x86CF0 + map 0x17310C = Gear Ratio Table
+0x08A1B2,rider-aids/TC master enable flag getter (0xFEBF6526 bit0),Traction Control,MEDIUM,decompile 0x8A1B2 (queried by anti-lift/TC/launch controllers)
+0x029E0A,QS state-flag setter 0xFEBF5E6E bit2,Quickshifter,MEDIUM,decompile 0x29E0A
+0x029E26,QS state-flag setter 0xFEBF5E6E bit3,Quickshifter,MEDIUM,decompile 0x29E26
+0x029E42,QS state-flag setter 0xFEBF5E6E bit4,Quickshifter,MEDIUM,decompile 0x29E42
+0x029E5E,QS state-flag setter 0xFEBF5E6E bit5,Quickshifter,MEDIUM,decompile 0x29E5E
+0x029E7A,QS state-flag setter 0xFEBF5E6E bit6,Quickshifter,MEDIUM,decompile 0x29E7A
+0x029E96,QS state-flag setter 0xFEBF5E6E bit7,Quickshifter,MEDIUM,decompile 0x29E96
+0x029EB2,QS state-flag setter 0xFEBF5E6F bit0,Quickshifter,MEDIUM,decompile 0x29EB2
+0x029ECE,QS state-flag setter 0xFEBF5E6F bit1,Quickshifter,MEDIUM,decompile 0x29ECE
+0x029EEA,QS state-flag setter 0xFEBF5E6F bit2,Quickshifter,MEDIUM,decompile 0x29EEA
+0x029F06,QS state-flag setter 0xFEBF5E6F bit3,Quickshifter,MEDIUM,decompile 0x29F06
+0x029EFC,QS state-flag getter 0xFEBF5E6F bit3,Quickshifter,MEDIUM,decompile 0x29EFC
+0x029F18,QS state-flag getter 0xFEBF5E6F bit4,Quickshifter,MEDIUM,decompile 0x29F18
+0x029F34,QS: set state-flag 0xFEBF5E6F bit2 from enable const 0x154DFB,Quickshifter,MEDIUM,decompile 0x29F34
+0x029CE4,QS: arming condition check (gear flag 0xFEBF6499; speed 0xFEBF63F0),Quickshifter,MEDIUM,decompile 0x29CE4
+0x02A11C,QS: debounce gate -> fef005a2 bit0 (threshold 0x154C74),Quickshifter,MEDIUM,decompile 0x2A11C
+0x02A16A,QS: cut-arm combiner -> fef005a2 bit1,Quickshifter,MEDIUM,decompile 0x2A16A
+0x02A19A,QS: window/state update (fef00598),Quickshifter,LOW,decompile 0x2A19A
+0x02A220,QS: per-gear window-base select (gear -> febf5e78 from fef0260a..fef02616),Quickshifter,HIGH,decompile 0x2A220 (feeds window target FUN_0002A652)
+0x02A8F4,QS: downshift auto-blip pipeline runner (calls the downshift stage functions),Quickshifter,HIGH,decompile 0x2A8F4
+0x02AF60,QS: upshift pipeline runner (calls upshift detect 0x2A96E + stages),Quickshifter,HIGH,decompile 0x2AF60
+0x02AFA4,QS: upshift state update,Quickshifter,LOW,decompile 0x2AFA4
+0x02B160,QS: upshift stage-group runner,Quickshifter,MEDIUM,decompile 0x2B160
+0x02B180,QS: cut-phase reset (clears state flags when inactive),Quickshifter,MEDIUM,decompile 0x2B180
+0x02B1CC,QS: cut-phase computation,Quickshifter,LOW,decompile 0x2B1CC
+0x02B272,QS: arm-flag combiner -> 0xFEBF5E6F bit0,Quickshifter,MEDIUM,decompile 0x2B272
+0x02B2A0,QS: ETV-reset/output stage (0xFEBF5E76; const 0x154C8C),Quickshifter,MEDIUM,decompile 0x2B2A0
+0x02B40A,QS: upshift phase-4 output A (fef005f6==4),Quickshifter,MEDIUM,decompile 0x2B40A
+0x02B538,QS: upshift phase-4 output B (fef005f7==4),Quickshifter,MEDIUM,decompile 0x2B538
+0x02B63A,QS: cut-phase stage-group runner,Quickshifter,MEDIUM,decompile 0x2B63A
+0x02B666,QS: timing/debounce stage (threshold 0x154C9E),Quickshifter,MEDIUM,decompile 0x2B666
+0x02B6F8,QS: cut-duration counter (fef005f2),Quickshifter,MEDIUM,decompile 0x2B6F8
+0x02B8B6,QS: detection threshold compare (0x154CA0/0x154CA2 vs sensor 0xFEBF6378),Quickshifter,MEDIUM,decompile 0x2B8B6
+0x02F816,QS: per-channel cut output A (RPM gate fef02622; enable 0x154E2F),Quickshifter,LOW,decompile 0x2F816
+0x02F890,QS: multi-channel cut state machine,Quickshifter,LOW,decompile 0x2F890
+0x02F9F4,QS: per-channel cut output B (RPM gate fef02622; enable 0x154E2F),Quickshifter,LOW,decompile 0x2F9F4
+0x03AB44,QS: shift-sensor range monitor low (DTC 0x3B; window 0x1559BA),Quickshifter,MEDIUM,decompile 0x3AB44
+0x03AC6C,QS: shift-sensor range monitor high (DTC 0x3C; window 0x1559BC),Quickshifter,MEDIUM,decompile 0x3AC6C
+0x02C670,Rear-wheel-speed correction lookup (curve 0x151338 by rear speed 0xFEBF63F4),IMU / Wheel Speed,MEDIUM,decompile 0x2C670 + map 0x151338 = Wheel Speed Rear-Wheel Speed Correction
+0x02D384,Cruise: governor state handler (reads governor state fef005f8),Cruise Control,LOW,decompile 0x2D384 + tracing.md 3g fef005f8 governor state
+0x02EBAA,Cruise: governor enable stage (state fef005f8<10; flag 0x154E24 -> fef0065c bit6),Cruise Control,LOW,decompile 0x2EBAA + tracing.md 3g fef005f8
