@@ -16,11 +16,17 @@ CSV = os.path.join(ROOT, 'docs', 'function-names.csv')
 TOKEN = re.compile(r'(?<![A-Za-z0-9_])FUN_([0-9A-Fa-f]+)(?![0-9A-Fa-f])')
 
 
-def load():
+def load(subst_only=False):
+    """All names (addr -> name). With subst_only=True, drop LOW-confidence entries: those are kept in
+    function-names.csv and the registry for reference, but their FUN_<addr> handle stays in the XDF
+    descriptions rather than being replaced by a merely role-level guess."""
     names = {}
     with open(CSV, encoding='utf-8') as f:
         for row in csv.reader(f):
             if not row or row[0].startswith('#') or row[0] == 'address':
+                continue
+            conf = row[3].strip().upper() if len(row) > 3 else ''
+            if subst_only and conf == 'LOW':
                 continue
             names[int(row[0], 16)] = row[1]
     return names
@@ -47,7 +53,7 @@ def rename(text, names=None):
     word is already next to the handle (the text or the category prefix already says what it is, e.g.
     'Per-gear RPM limiter FUN_2C068' or 'Launch Control :: FUN_289C4 ...'), drop the handle instead of
     duplicating. Unknown handles are left as-is. Hyphens/underscores are ignored when checking for a duplicate."""
-    names = load() if names is None else names
+    names = load(subst_only=True) if names is None else names
 
     def process(body):
         def sub(t):
