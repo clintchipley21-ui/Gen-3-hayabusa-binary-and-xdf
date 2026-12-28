@@ -165,7 +165,11 @@ manual/SDS/pinout — see **[`docs/tracing.md`](docs/tracing.md)** for the full 
   hand-named); the remaining ~1,588 reference only the
   auto-discovered "unverified scalar" bins, so they are **characterised by their role mix and a
   representative code line rather than given a fabricated subsystem** (`basis =
-  reads-only-unverified-scalars`). This is the honest ceiling: `tracing.md` §3j showed sensor-domain
+  reads-only-unverified-scalars`; every such row now carries a concrete `example` statement pulled
+  from the decompile — a RAM write, a calibration read, or its first real statement — so it is
+  still described even without a subsystem). 36 functions that Ghidra could not decode (bad or
+  truncated instruction) are flagged `basis = decode-failed stub` so they are not mistaken for real
+  logic. This is the honest ceiling: `tracing.md` §3j showed sensor-domain
   guessing is only ~46 % precise, so it is not used to assign subsystems. `docs/function-attribution.csv`
   keeps the full per-source vote for auditing.
 - **Best-effort "probable" subsystem for the characterised functions** — the 1,588 above are not a

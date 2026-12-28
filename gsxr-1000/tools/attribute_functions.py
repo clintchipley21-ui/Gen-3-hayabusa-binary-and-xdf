@@ -81,6 +81,38 @@ def build_callgraph(bodies):
     return callees, callers
 
 
+_STUB_RE = re.compile(r'halt_baddata|Bad instruction|Truncating control flow')
+def is_stub(body):
+    """Ghidra could not decode the function (bad/truncated instruction) - not real logic."""
+    return bool(_STUB_RE.search(body or ''))
+
+
+def repr_line(body):
+    """A representative statement for a function with no autodef example: prefer a RAM write, then a
+    calibration/global read, then the first real statement. Gives every characterised function a
+    concrete 'what it does' hint even when no subsystem is proven."""
+    if not body:
+        return ''
+    stmts = []
+    for ln in body.splitlines():
+        s = ln.strip()
+        if (not s or s in '{}' or s.startswith(('//', '/*', '*', 'void ', 'int ', 'uint ', 'byte ',
+                'char ', 'short ', 'bool ', 'undefined', 'ushort ', 'long ', 'float ', 'double ',
+                'return;', 'return ', 'do {', '} while', 'else {', 'if (', 'for (', 'while ('))):
+            continue
+        stmts.append(s)
+    def pick(pred):
+        for s in stmts:
+            if pred(s):
+                return s
+        return None
+    cand = (pick(lambda s: re.match(r'_?DAT_fef[0-9a-f]+\s*=', s))            # RAM write
+            or pick(lambda s: re.search(r'\(unaff_gp \+ -0x[0-9a-f]+\)\s*=', s))  # gp-RAM write
+            or pick(lambda s: 'DAT_00' in s and '=' in s)                    # uses a calibration operand
+            or (stmts[0] if stmts else None))
+    return (cand or '')[:90]
+
+
 def probable_pass(rows, calx):
     """Best-effort *probable* subsystem for the characterised-only functions, from structural
     evidence that is independent of the unverified-scalar bins:
@@ -356,6 +388,7 @@ def main():
             tot.update(c)
         return tot.most_common(1)[0][0] if tot else None
 
+    bodies = load_bodies()
     rows = []
     tally = Counter()
     for a in sorted(universe):
@@ -379,13 +412,19 @@ def main():
             reads = '%d items: %s' % (adt_n[a], ', '.join('%d %s' % (n, r) for r, n in rc.most_common(4)))
         elif a in cx_any:
             reads = '%d calibration refs' % cx_any[a]
+        body = bodies.get(a, '')
         if not subsystem:
-            basis = 'reads-only-unverified-scalars' if a in cx_any else 'referenced; role unresolved'
+            if is_stub(body):
+                basis = 'decode-failed stub (Ghidra could not decode)'
+            else:
+                basis = 'reads-only-unverified-scalars' if a in cx_any else 'referenced; role unresolved'
             conf = ''
+        # example code line: autodef's if present, else a representative statement from the body
+        example = adt_code.get(a, '') or ('bad/truncated instruction' if is_stub(body) else repr_line(body))
         tally[basis or 'unidentified'] += 1
         rows.append({'address': '0x%06X' % a, 'name': name, 'subsystem': subsystem,
                      'basis': basis, 'confidence': conf, 'reads': reads,
-                     'example': adt_code.get(a, ''),
+                     'example': example,
                      'probable_subsystem': '', 'probable_confidence': '', 'probable_basis': ''})
 
     # best-effort probable subsystem for the characterised-only functions (separate columns)
