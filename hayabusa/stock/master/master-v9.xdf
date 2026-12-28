@@ -46980,7 +46980,7 @@ STOCK (5JCZSJ10): 16 raw (raw 16 / 0x10). ADDRESS 0x150264, 16-bit.</description
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x200F6" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Parameter parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_6DB2A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_6DB2A (ride-mode options). Field of the ride-mode option table (16 x 12-byte entries at 0x150264); the function matches mode code 0xFEF02664 and sets the matching option bits in 0xFEF02294. Leave stock unless remapping ride-mode options.
 
 STOCK (5JCZSJ10): -17816940 raw (raw -17816940 / 0xFEF02294). ADDRESS 0x150268, 32-bit.</description>
     <CATEGORYMEM index="0" category="68" />
@@ -47013,7 +47013,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x15026C, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x200F8" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Parameter parameter #4</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_6DB2A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_6DB2A (ride-mode options). Field of the ride-mode option table (16 x 12-byte entries at 0x150264); the function matches mode code 0xFEF02664 and sets the matching option bits in 0xFEF02294. Leave stock unless remapping ride-mode options.
 
 STOCK (5JCZSJ10): 4368 raw (raw 4368 / 0x1110). ADDRESS 0x150270, 16-bit.</description>
     <CATEGORYMEM index="0" category="68" />
@@ -47029,7 +47029,7 @@ STOCK (5JCZSJ10): 4368 raw (raw 4368 / 0x1110). ADDRESS 0x150270, 16-bit.</descr
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x200F9" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Parameter parameter #5</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_6DB2A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_6DB2A (ride-mode options). Field of the ride-mode option table (16 x 12-byte entries at 0x150264); the function matches mode code 0xFEF02664 and sets the matching option bits in 0xFEF02294. Leave stock unless remapping ride-mode options.
 
 STOCK (5JCZSJ10): -17816940 raw (raw -17816940 / 0xFEF02294). ADDRESS 0x150274, 32-bit.</description>
     <CATEGORYMEM index="0" category="68" />
@@ -47045,7 +47045,7 @@ STOCK (5JCZSJ10): -17816940 raw (raw -17816940 / 0xFEF02294). ADDRESS 0x150274, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x200FA" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Parameter parameter #6</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_6DB2A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_6DB2A (ride-mode options). Field of the ride-mode option table (16 x 12-byte entries at 0x150264); the function matches mode code 0xFEF02664 and sets the matching option bits in 0xFEF02294. Leave stock unless remapping ride-mode options.
 
 STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x150278, 8-bit.</description>
     <CATEGORYMEM index="0" category="68" />
@@ -48446,7 +48446,7 @@ STOCK (5JCZSJ10): 49151 raw (raw 49151 / 0xBFFF). ADDRESS 0x15438E, 16-bit.</des
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2014C" flags="0x0">
     <title>Cruise Control :: FUN_2D012 parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_2D012; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_2D012 (cruise control). Coefficient/offset in the cruise speed-term computation - scales 0xFEF0263E^2 and offsets the result into 0xFEF00A40/0A42. Leave stock.
 
 STOCK (5JCZSJ10): 637 raw (raw 637 / 0x27D). ADDRESS 0x154390, 16-bit.</description>
     <CATEGORYMEM index="0" category="77" />
@@ -48462,7 +48462,7 @@ STOCK (5JCZSJ10): 637 raw (raw 637 / 0x27D). ADDRESS 0x154390, 16-bit.</descript
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2014D" flags="0x0">
     <title>Cruise Control :: FUN_2D012 parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_2D012; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_2D012 (cruise control). Coefficient/offset in the cruise speed-term computation - scales 0xFEF0263E^2 and offsets the result into 0xFEF00A40/0A42. Leave stock.
 
 STOCK (5JCZSJ10): 26098 raw (raw 26098 / 0x65F2). ADDRESS 0x154392, 16-bit.</description>
     <CATEGORYMEM index="0" category="77" />
@@ -48478,7 +48478,7 @@ STOCK (5JCZSJ10): 26098 raw (raw 26098 / 0x65F2). ADDRESS 0x154392, 16-bit.</des
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2014E" flags="0x0">
     <title>Cruise Control :: FUN_2D012 parameter #3</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_2D012; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_2D012 (cruise control). Coefficient/offset in the cruise speed-term computation - scales 0xFEF0263E^2 and offsets the result into 0xFEF00A40/0A42. Leave stock.
 
 STOCK (5JCZSJ10): 13758 raw (raw 13758 / 0x35BE). ADDRESS 0x154394, 16-bit.</description>
     <CATEGORYMEM index="0" category="77" />
@@ -48653,7 +48653,7 @@ STOCK (5JCZSJ10): 1280 raw (raw 1280 / 0x500). ADDRESS 0x1543A6, 16-bit.</descri
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20158" flags="0x0">
     <title>Cruise Control :: FUN_2D96C parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_2D96C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_2D96C (cruise control). Coefficient in the cruise control-term computation (uses 0xFEF009F2 / 0xFEF00A58 / 0xFEF00A00). Leave stock.
 
 STOCK (5JCZSJ10): 1280 raw (raw 1280 / 0x500). ADDRESS 0x1543A8, 16-bit.</description>
     <CATEGORYMEM index="0" category="77" />
@@ -48669,7 +48669,7 @@ STOCK (5JCZSJ10): 1280 raw (raw 1280 / 0x500). ADDRESS 0x1543A8, 16-bit.</descri
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20159" flags="0x0">
     <title>Cruise Control :: FUN_2D96C parameter #3</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_2D96C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_2D96C (cruise control). Coefficient in the cruise control-term computation (uses 0xFEF009F2 / 0xFEF00A58 / 0xFEF00A00). Leave stock.
 
 STOCK (5JCZSJ10): 128 raw (raw 128 / 0x80). ADDRESS 0x1543AA, 16-bit.</description>
     <CATEGORYMEM index="0" category="77" />
@@ -48735,7 +48735,7 @@ STOCK (5JCZSJ10): 128 raw (raw 128 / 0x80). ADDRESS 0x1543B0, 16-bit.</descripti
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2015D" flags="0x0">
     <title>Cruise Control :: FUN_2D96C parameter #6</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_2D96C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_2D96C (cruise control). Coefficient in the cruise control-term computation (uses 0xFEF009F2 / 0xFEF00A58 / 0xFEF00A00). Leave stock.
 
 STOCK (5JCZSJ10): 1280 raw (raw 1280 / 0x500). ADDRESS 0x1543B2, 16-bit.</description>
     <CATEGORYMEM index="0" category="77" />
@@ -58547,7 +58547,7 @@ STOCK (5JCZSJ10): 35389 raw (raw 35389 / 0x8A3D). ADDRESS 0x18265C, 16-bit.</des
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203AA" flags="0x0">
     <title>EVAP Purge :: EVAP Purge Parameter parameter #4</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_422AE; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_422AE (EVAP purge). Constant in the purge-valve duty/flow computation (indexed purge state 0xFEF011A0/11A4/11BC). Leave stock.
 
 STOCK (5JCZSJ10): 32775 raw (raw 32775 / 0x8007). ADDRESS 0x18265E, 16-bit.</description>
     <CATEGORYMEM index="0" category="83" />
@@ -58563,7 +58563,7 @@ STOCK (5JCZSJ10): 32775 raw (raw 32775 / 0x8007). ADDRESS 0x18265E, 16-bit.</des
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203AB" flags="0x0">
     <title>EVAP Purge :: EVAP Purge Parameter parameter #5</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_422AE; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_422AE (EVAP purge). Constant in the purge-valve duty/flow computation (indexed purge state 0xFEF011A0/11A4/11BC). Leave stock.
 
 STOCK (5JCZSJ10): 32775 raw (raw 32775 / 0x8007). ADDRESS 0x182660, 16-bit.</description>
     <CATEGORYMEM index="0" category="83" />
@@ -58579,7 +58579,7 @@ STOCK (5JCZSJ10): 32775 raw (raw 32775 / 0x8007). ADDRESS 0x182660, 16-bit.</des
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203AC" flags="0x0">
     <title>EVAP Purge :: EVAP Purge Parameter parameter #6</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_422AE; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_422AE (EVAP purge). Constant in the purge-valve duty/flow computation (indexed purge state 0xFEF011A0/11A4/11BC). Leave stock.
 
 STOCK (5JCZSJ10): 32834 raw (raw 32834 / 0x8042). ADDRESS 0x182662, 16-bit.</description>
     <CATEGORYMEM index="0" category="83" />
@@ -62148,7 +62148,7 @@ STOCK (5JCZSJ10): 0 gear bit (raw 0 / 0x0). ADDRESS 0x18B738, 8-bit.</descriptio
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2047A" flags="0x0">
     <title>Ignition :: FUN_4F7A2 parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_4F7A2; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_4F7A2 (ignition per-cylinder enable). RPM-window threshold (raw x 256 = engine RPM) compared with 0xFEF0258E; together with the 0xFEF01585 gate bits it enables/cuts the per-cylinder ignition over this RPM band. Leave stock.
 
 STOCK (5JCZSJ10): 254 raw (raw 254 / 0xFE). ADDRESS 0x18B739, 8-bit.</description>
     <CATEGORYMEM index="0" category="66" />
@@ -62164,7 +62164,7 @@ STOCK (5JCZSJ10): 254 raw (raw 254 / 0xFE). ADDRESS 0x18B739, 8-bit.</descriptio
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2047B" flags="0x0">
     <title>Ignition :: FUN_4F7A2 parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_4F7A2; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_4F7A2 (ignition per-cylinder enable). RPM-window threshold (raw x 256 = engine RPM) compared with 0xFEF0258E; together with the 0xFEF01585 gate bits it enables/cuts the per-cylinder ignition over this RPM band. Leave stock.
 
 STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x18B73A, 8-bit.</description>
     <CATEGORYMEM index="0" category="66" />
@@ -62180,7 +62180,7 @@ STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x18B73A, 8-bit.</descriptio
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2047C" flags="0x0">
     <title>Ignition :: FUN_4F7A2 parameter #3</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_4F7A2; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_4F7A2 (ignition per-cylinder enable). RPM-window threshold (raw x 256 = engine RPM) compared with 0xFEF0258E; together with the 0xFEF01585 gate bits it enables/cuts the per-cylinder ignition over this RPM band. Leave stock.
 
 STOCK (5JCZSJ10): 252 raw (raw 252 / 0xFC). ADDRESS 0x18B73B, 8-bit.</description>
     <CATEGORYMEM index="0" category="66" />
@@ -62196,7 +62196,7 @@ STOCK (5JCZSJ10): 252 raw (raw 252 / 0xFC). ADDRESS 0x18B73B, 8-bit.</descriptio
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2047D" flags="0x0">
     <title>Ignition :: FUN_4F7A2 parameter #4</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_4F7A2; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_4F7A2 (ignition per-cylinder enable). RPM-window threshold (raw x 256 = engine RPM) compared with 0xFEF0258E; together with the 0xFEF01585 gate bits it enables/cuts the per-cylinder ignition over this RPM band. Leave stock.
 
 STOCK (5JCZSJ10): 253 raw (raw 253 / 0xFD). ADDRESS 0x18B73C, 8-bit.</description>
     <CATEGORYMEM index="0" category="66" />
@@ -79042,7 +79042,7 @@ STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x1AD902, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20858" flags="0x0">
     <title>Throttle By Wire :: ETV Position Monitor parameter #15</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_7AE64; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_7AE64 (ETV position monitor). Threshold/debounce byte in the throttle-position plausibility monitor (position signals 0xFEF02A1E / 0xFEF02A1A). Leave stock.
 
 STOCK (5JCZSJ10): 18 raw (raw 18 / 0x12). ADDRESS 0x1AD903, 8-bit.</description>
     <CATEGORYMEM index="0" category="94" />
@@ -79058,7 +79058,7 @@ STOCK (5JCZSJ10): 18 raw (raw 18 / 0x12). ADDRESS 0x1AD903, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20859" flags="0x0">
     <title>Throttle By Wire :: ETV Position Monitor parameter #16</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_7AE64; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_7AE64 (ETV position monitor). Threshold/debounce byte in the throttle-position plausibility monitor (position signals 0xFEF02A1E / 0xFEF02A1A). Leave stock.
 
 STOCK (5JCZSJ10): 18 raw (raw 18 / 0x12). ADDRESS 0x1AD904, 8-bit.</description>
     <CATEGORYMEM index="0" category="94" />
@@ -79074,7 +79074,7 @@ STOCK (5JCZSJ10): 18 raw (raw 18 / 0x12). ADDRESS 0x1AD904, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2085A" flags="0x0">
     <title>Throttle By Wire :: ETV Position Monitor parameter #17</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_7AE64; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_7AE64 (ETV position monitor). Threshold/debounce byte in the throttle-position plausibility monitor (position signals 0xFEF02A1E / 0xFEF02A1A). Leave stock.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x1AD905, 8-bit.</description>
     <CATEGORYMEM index="0" category="94" />
@@ -81018,7 +81018,7 @@ STOCK (5JCZSJ10): 400 raw (raw 400 / 0x190). ADDRESS 0x1B6F90, 32-bit.</descript
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CB" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: FUN_83F98 parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_83F98; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_83F98 (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
 
 STOCK (5JCZSJ10): -17846784 raw (raw -17846784 / 0xFEEFAE00). ADDRESS 0x1B6F94, 32-bit.</description>
     <CATEGORYMEM index="0" category="90" />
@@ -81034,7 +81034,7 @@ STOCK (5JCZSJ10): -17846784 raw (raw -17846784 / 0xFEEFAE00). ADDRESS 0x1B6F94, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CC" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: FUN_83F98 parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_83F98; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_83F98 (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
 
 STOCK (5JCZSJ10): -17844480 raw (raw -17844480 / 0xFEEFB700). ADDRESS 0x1B6F98, 32-bit.</description>
     <CATEGORYMEM index="0" category="90" />
@@ -81050,7 +81050,7 @@ STOCK (5JCZSJ10): -17844480 raw (raw -17844480 / 0xFEEFB700). ADDRESS 0x1B6F98, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CD" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: FUN_83F98 parameter #3</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_83F98; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_83F98 (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
 
 STOCK (5JCZSJ10): 67109120 raw (raw 67109120 / 0x4000100). ADDRESS 0x1B6F9C, 32-bit.</description>
     <CATEGORYMEM index="0" category="90" />
@@ -81066,7 +81066,7 @@ STOCK (5JCZSJ10): 67109120 raw (raw 67109120 / 0x4000100). ADDRESS 0x1B6F9C, 32-
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CE" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: FUN_83F98 parameter #4</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_83F98; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_83F98 (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
 
 STOCK (5JCZSJ10): -17845752 raw (raw -17845752 / 0xFEEFB208). ADDRESS 0x1B6FA0, 32-bit.</description>
     <CATEGORYMEM index="0" category="90" />
@@ -81082,7 +81082,7 @@ STOCK (5JCZSJ10): -17845752 raw (raw -17845752 / 0xFEEFB208). ADDRESS 0x1B6FA0, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CF" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: FUN_83F98 parameter #5</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_83F98; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_83F98 (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
 
 STOCK (5JCZSJ10): -17843456 raw (raw -17843456 / 0xFEEFBB00). ADDRESS 0x1B6FA4, 32-bit.</description>
     <CATEGORYMEM index="0" category="90" />
@@ -81098,7 +81098,7 @@ STOCK (5JCZSJ10): -17843456 raw (raw -17843456 / 0xFEEFBB00). ADDRESS 0x1B6FA4, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208D0" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: FUN_83F98 parameter #6</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_83F98; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_83F98 (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
 
 STOCK (5JCZSJ10): 67109120 raw (raw 67109120 / 0x4000100). ADDRESS 0x1B6FA8, 32-bit.</description>
     <CATEGORYMEM index="0" category="90" />
@@ -81114,7 +81114,7 @@ STOCK (5JCZSJ10): 67109120 raw (raw 67109120 / 0x4000100). ADDRESS 0x1B6FA8, 32-
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208D1" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #6</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A42FC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A42FC (OBD service handler). OBD service-configuration entry - the function walks this pointer table until null and sets OBD state 0xFEF07C66/77/78; gated by 0xFEF021C1. Leave stock.
 
 STOCK (5JCZSJ10): -17812343 raw (raw -17812343 / 0xFEF03489). ADDRESS 0x1B7790, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81130,7 +81130,7 @@ STOCK (5JCZSJ10): -17812343 raw (raw -17812343 / 0xFEF03489). ADDRESS 0x1B7790, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208D2" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #7</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A42FC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A42FC (OBD service handler). OBD service-configuration entry - the function walks this pointer table until null and sets OBD state 0xFEF07C66/77/78; gated by 0xFEF021C1. Leave stock.
 
 STOCK (5JCZSJ10): -17812344 raw (raw -17812344 / 0xFEF03488). ADDRESS 0x1B7794, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81146,7 +81146,7 @@ STOCK (5JCZSJ10): -17812344 raw (raw -17812344 / 0xFEF03488). ADDRESS 0x1B7794, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208D3" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #8</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A42FC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A42FC (OBD service handler). OBD service-configuration entry - the function walks this pointer table until null and sets OBD state 0xFEF07C66/77/78; gated by 0xFEF021C1. Leave stock.
 
 STOCK (5JCZSJ10): -17812031 raw (raw -17812031 / 0xFEF035C1). ADDRESS 0x1B7B2C, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81309,7 +81309,7 @@ STOCK (5JCZSJ10): 4096 raw (raw 4096 / 0x1000). ADDRESS 0x1B9070, 16-bit.</descr
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208DD" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_91320 parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_91320; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_91320 (OBD comms). Mask/enable byte for the comms bit computation written to 0xFEF0518C. Leave stock.
 
 STOCK (5JCZSJ10): -10420212 raw (raw -10420212 / 0xFF61000C). ADDRESS 0x1B9074, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81325,7 +81325,7 @@ STOCK (5JCZSJ10): -10420212 raw (raw -10420212 / 0xFF61000C). ADDRESS 0x1B9074, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208DE" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_91320 parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_91320; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_91320 (OBD comms). Mask/enable byte for the comms bit computation written to 0xFEF0518C. Leave stock.
 
 STOCK (5JCZSJ10): 4096 raw (raw 4096 / 0x1000). ADDRESS 0x1B9078, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81359,7 +81359,7 @@ STOCK (5JCZSJ10): 192 raw (raw 192 / 0xC0). ADDRESS 0x1B907C, 8-bit.</descriptio
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208E0" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_91320 parameter #3</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_91320; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_91320 (OBD comms). Mask/enable byte for the comms bit computation written to 0xFEF0518C. Leave stock.
 
 STOCK (5JCZSJ10): 192 raw (raw 192 / 0xC0). ADDRESS 0x1B907D, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81375,7 +81375,7 @@ STOCK (5JCZSJ10): 192 raw (raw 192 / 0xC0). ADDRESS 0x1B907D, 8-bit.</descriptio
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208E1" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8D37A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8D37A (diagnostic memory access). Base pointer for a memory region selected by region id param_1 (RAM / peripheral / flash). Leave stock.
 
 STOCK (5JCZSJ10): -21020672 raw (raw -21020672 / 0xFEBF4000). ADDRESS 0x1B9088, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81391,7 +81391,7 @@ STOCK (5JCZSJ10): -21020672 raw (raw -21020672 / 0xFEBF4000). ADDRESS 0x1B9088, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208E2" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8D37A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8D37A (diagnostic memory access). Base pointer for a memory region selected by region id param_1 (RAM / peripheral / flash). Leave stock.
 
 STOCK (5JCZSJ10): -20971520 raw (raw -20971520 / 0xFEC00000). ADDRESS 0x1B908C, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81407,7 +81407,7 @@ STOCK (5JCZSJ10): -20971520 raw (raw -20971520 / 0xFEC00000). ADDRESS 0x1B908C, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208E3" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #3</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8D37A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8D37A (diagnostic memory access). Base pointer for a memory region selected by region id param_1 (RAM / peripheral / flash). Leave stock.
 
 STOCK (5JCZSJ10): -17891328 raw (raw -17891328 / 0xFEEF0000). ADDRESS 0x1B9090, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81423,7 +81423,7 @@ STOCK (5JCZSJ10): -17891328 raw (raw -17891328 / 0xFEEF0000). ADDRESS 0x1B9090, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208E4" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #4</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8D37A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8D37A (diagnostic memory access). Base pointer for a memory region selected by region id param_1 (RAM / peripheral / flash). Leave stock.
 
 STOCK (5JCZSJ10): -17776640 raw (raw -17776640 / 0xFEF0C000). ADDRESS 0x1B9094, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -81623,7 +81623,7 @@ STOCK (5JCZSJ10): 15 raw (raw 15 / 0xF). ADDRESS 0x1B90BC, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208F0" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #7</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 1031952 raw (raw 1031952 / 0xFBF10). ADDRESS 0x1B9114, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -82675,7 +82675,7 @@ STOCK (5JCZSJ10): 14 raw (raw 14 / 0xE). ADDRESS 0x1B9238, 32-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2092E" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Timing Select A parameter #16</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9053A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9053A (OBD). Per-mode OBD configuration selected by 0xFEF05137 and passed to FUN_8D84E. Leave stock.
 
 STOCK (5JCZSJ10): 4096 raw (raw 4096 / 0x1000). ADDRESS 0x1B923C, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -82742,7 +82742,7 @@ STOCK (5JCZSJ10): 14 raw (raw 14 / 0xE). ADDRESS 0x1B9248, 32-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20932" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Timing Select A parameter #18</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9053A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9053A (OBD). Per-mode OBD configuration selected by 0xFEF05137 and passed to FUN_8D84E. Leave stock.
 
 STOCK (5JCZSJ10): 8192 raw (raw 8192 / 0x2000). ADDRESS 0x1B924C, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -82809,7 +82809,7 @@ STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1B9258, 32-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20936" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Timing Select A parameter #20</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9053A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9053A (OBD). Per-mode OBD configuration selected by 0xFEF05137 and passed to FUN_8D84E. Leave stock.
 
 STOCK (5JCZSJ10): 4096 raw (raw 4096 / 0x1000). ADDRESS 0x1B925C, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -83808,7 +83808,7 @@ STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1B93FC, 32-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20971" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #8</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9400, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -83824,7 +83824,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9400, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20972" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #9</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9402, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -83840,7 +83840,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9402, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20973" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #10</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9404, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -83856,7 +83856,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9404, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20974" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #11</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9406, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -83872,7 +83872,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9406, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20975" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #12</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9408, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -83888,7 +83888,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9408, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20976" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #13</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B940A, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -83904,7 +83904,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B940A, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20977" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #14</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9412, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -83920,7 +83920,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9412, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20978" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #15</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_8F9EE, FUN_8F7E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_8F9EE (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9416, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -85205,7 +85205,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9558, 32-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209C4" flags="0x0">
     <title>Diagnostics - DTC Lamp Control :: FUN_9393A parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9393A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9393A (DTC lamp control). Pointer-table entry (switch cases 0-4) selecting a lamp/indicator target. Leave stock.
 
 STOCK (5JCZSJ10): 2143191043 raw (raw 2143191043 / 0x7FBE8003). ADDRESS 0x1B9568, 32-bit.</description>
     <CATEGORYMEM index="0" category="70" />
@@ -85221,7 +85221,7 @@ STOCK (5JCZSJ10): 2143191043 raw (raw 2143191043 / 0x7FBE8003). ADDRESS 0x1B9568
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209C5" flags="0x0">
     <title>Diagnostics - DTC Lamp Control :: FUN_9393A parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9393A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9393A (DTC lamp control). Pointer-table entry (switch cases 0-4) selecting a lamp/indicator target. Leave stock.
 
 STOCK (5JCZSJ10): 8193 raw (raw 8193 / 0x2001). ADDRESS 0x1B956C, 32-bit.</description>
     <CATEGORYMEM index="0" category="70" />
@@ -85237,7 +85237,7 @@ STOCK (5JCZSJ10): 8193 raw (raw 8193 / 0x2001). ADDRESS 0x1B956C, 32-bit.</descr
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209C6" flags="0x0">
     <title>Diagnostics - DTC Lamp Control :: FUN_9393A parameter #3</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9393A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9393A (DTC lamp control). Pointer-table entry (switch cases 0-4) selecting a lamp/indicator target. Leave stock.
 
 STOCK (5JCZSJ10): 1241513985 raw (raw 1241513985 / 0x4A000001). ADDRESS 0x1B9570, 32-bit.</description>
     <CATEGORYMEM index="0" category="70" />
@@ -85253,7 +85253,7 @@ STOCK (5JCZSJ10): 1241513985 raw (raw 1241513985 / 0x4A000001). ADDRESS 0x1B9570
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209C7" flags="0x0">
     <title>Diagnostics - DTC Lamp Control :: FUN_9393A parameter #4</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9393A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9393A (DTC lamp control). Pointer-table entry (switch cases 0-4) selecting a lamp/indicator target. Leave stock.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1B9574, 32-bit.</description>
     <CATEGORYMEM index="0" category="70" />
@@ -85269,7 +85269,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1B9574, 32-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209C8" flags="0x0">
     <title>Diagnostics - DTC Lamp Control :: FUN_9393A parameter #5</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9393A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9393A (DTC lamp control). Pointer-table entry (switch cases 0-4) selecting a lamp/indicator target. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1B9578, 32-bit.</description>
     <CATEGORYMEM index="0" category="70" />
@@ -85416,7 +85416,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA0C8, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209D1" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Freeze-Frame / Readiness Config parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9BFD8; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9BFD8 (OBD freeze-frame / records). Pointer/count for the freeze-frame record table. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1BA180, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -85483,7 +85483,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA188, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209D5" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #9</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_99394, FUN_992E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_99394 (OBD service handler - clears fault buffer 0xFEF06BE8). OBD service configuration byte. Leave stock.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA1D0, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -85499,7 +85499,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA1D0, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209D6" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #10</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_99394, FUN_992E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_99394 (OBD service handler - clears fault buffer 0xFEF06BE8). OBD service configuration byte. Leave stock.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA1D1, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -85515,7 +85515,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA1D1, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209D7" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #11</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_99394, FUN_992E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_99394 (OBD service handler - clears fault buffer 0xFEF06BE8). OBD service configuration byte. Leave stock.
 
 STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1BA1D2, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -85531,7 +85531,7 @@ STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1BA1D2, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209D8" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #12</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_99394, FUN_992E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_99394 (OBD service handler - clears fault buffer 0xFEF06BE8). OBD service configuration byte. Leave stock.
 
 STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1BA1D3, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -85547,7 +85547,7 @@ STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1BA1D3, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209D9" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #13</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_99394, FUN_992E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_99394 (OBD service handler - clears fault buffer 0xFEF06BE8). OBD service configuration byte. Leave stock.
 
 STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1BA1D4, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -85563,7 +85563,7 @@ STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1BA1D4, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209DA" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #14</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_99394, FUN_992E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_99394 (OBD service handler - clears fault buffer 0xFEF06BE8). OBD service configuration byte. Leave stock.
 
 STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x1BA1D5, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -85746,7 +85746,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA1E2, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209E5" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Freeze-Frame / Readiness Config parameter #6</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9BFD8; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9BFD8 (OBD freeze-frame / records). Pointer/count for the freeze-frame record table. Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1BA1E3, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -86194,7 +86194,7 @@ STOCK (5JCZSJ10): 601224 raw (raw 601224 / 0x92C88). ADDRESS 0x1BA338, 32-bit.</
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A00" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #17</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9A65A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9A65A (OBD service lookup). Entry in the OBD service dispatch table (matched against a service id; table count 0x1BA1E1). Leave stock.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA378, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -86210,7 +86210,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BA378, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A01" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #18</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9A65A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9A65A (OBD service lookup). Entry in the OBD service dispatch table (matched against a service id; table count 0x1BA1E1). Leave stock.
 
 STOCK (5JCZSJ10): 5 raw (raw 5 / 0x5). ADDRESS 0x1BA379, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -86226,7 +86226,7 @@ STOCK (5JCZSJ10): 5 raw (raw 5 / 0x5). ADDRESS 0x1BA379, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A02" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #19</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9A65A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9A65A (OBD service lookup). Entry in the OBD service dispatch table (matched against a service id; table count 0x1BA1E1). Leave stock.
 
 STOCK (5JCZSJ10): 1811620 raw (raw 1811620 / 0x1BA4A4). ADDRESS 0x1BA37C, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -86258,7 +86258,7 @@ STOCK (5JCZSJ10): 1810902 raw (raw 1810902 / 0x1BA1D6). ADDRESS 0x1BA480, 32-bit
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A04" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Freeze-Frame / Readiness Config parameter #7</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9BFD8; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9BFD8 (OBD freeze-frame / records). Pointer/count for the freeze-frame record table. Leave stock.
 
 STOCK (5JCZSJ10): 1810915 raw (raw 1810915 / 0x1BA1E3). ADDRESS 0x1BA488, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -86274,7 +86274,7 @@ STOCK (5JCZSJ10): 1810915 raw (raw 1810915 / 0x1BA1E3). ADDRESS 0x1BA488, 32-bit
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A05" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Freeze-Frame / Readiness Config parameter #8</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9BFD8; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9BFD8 (OBD freeze-frame / records). Pointer/count for the freeze-frame record table. Leave stock.
 
 STOCK (5JCZSJ10): 1810906 raw (raw 1810906 / 0x1BA1DA). ADDRESS 0x1BA48C, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -86290,7 +86290,7 @@ STOCK (5JCZSJ10): 1810906 raw (raw 1810906 / 0x1BA1DA). ADDRESS 0x1BA48C, 32-bit
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A06" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Freeze-Frame / Readiness Config parameter #9</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9BFD8; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9BFD8 (OBD freeze-frame / records). Pointer/count for the freeze-frame record table. Leave stock.
 
 STOCK (5JCZSJ10): 1810904 raw (raw 1810904 / 0x1BA1D8). ADDRESS 0x1BA490, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -86306,7 +86306,7 @@ STOCK (5JCZSJ10): 1810904 raw (raw 1810904 / 0x1BA1D8). ADDRESS 0x1BA490, 32-bit
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A07" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Freeze-Frame / Readiness Config parameter #10</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9BFD8; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9BFD8 (OBD freeze-frame / records). Pointer/count for the freeze-frame record table. Leave stock.
 
 STOCK (5JCZSJ10): 1810816 raw (raw 1810816 / 0x1BA180). ADDRESS 0x1BA494, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -86354,7 +86354,7 @@ STOCK (5JCZSJ10): 10 raw (raw 10 / 0xA). ADDRESS 0x1BA4A5, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A0A" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #22</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_9A65A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_9A65A (OBD service lookup). Entry in the OBD service dispatch table (matched against a service id; table count 0x1BA1E1). Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1BA4A6, 16-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87335,7 +87335,7 @@ STOCK (5JCZSJ10): 1819372 raw (raw 1819372 / 0x1BC2EC). ADDRESS 0x1BC394, 32-bit
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A46" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_A2242 parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A2242; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A2242 (OBD data buffer). Buffer descriptor (base / count 0x1BC3BC / pointer) bounding an OBD data region. Leave stock.
 
 STOCK (5JCZSJ10): 1073741832 raw (raw 1073741832 / 0x40000008). ADDRESS 0x1BC3B0, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87351,7 +87351,7 @@ STOCK (5JCZSJ10): 1073741832 raw (raw 1073741832 / 0x40000008). ADDRESS 0x1BC3B0
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A47" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_A2242 parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A2242; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A2242 (OBD data buffer). Buffer descriptor (base / count 0x1BC3BC / pointer) bounding an OBD data region. Leave stock.
 
 STOCK (5JCZSJ10): 1073840127 raw (raw 1073840127 / 0x40017FFF). ADDRESS 0x1BC3B4, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87384,7 +87384,7 @@ STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BC3BC, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A49" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_A2242 parameter #4</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A2242; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A2242 (OBD data buffer). Buffer descriptor (base / count 0x1BC3BC / pointer) bounding an OBD data region. Leave stock.
 
 STOCK (5JCZSJ10): 1819568 raw (raw 1819568 / 0x1BC3B0). ADDRESS 0x1BC3C0, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87550,7 +87550,7 @@ STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x1BC6D8, 16-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A53" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_A441C parameter #1</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A441C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A441C (OBD response builder). Entry in a descriptor table (8 x [length byte + source pointer]) copied into the OBD response buffer. Leave stock.
 
 STOCK (5JCZSJ10): 15 raw (raw 15 / 0xF). ADDRESS 0x1BC770, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87566,7 +87566,7 @@ STOCK (5JCZSJ10): 15 raw (raw 15 / 0xF). ADDRESS 0x1BC770, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A54" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_A441C parameter #2</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A441C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A441C (OBD response builder). Entry in a descriptor table (8 x [length byte + source pointer]) copied into the OBD response buffer. Leave stock.
 
 STOCK (5JCZSJ10): 65488 raw (raw 65488 / 0xFFD0). ADDRESS 0x1BC774, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87582,7 +87582,7 @@ STOCK (5JCZSJ10): 65488 raw (raw 65488 / 0xFFD0). ADDRESS 0x1BC774, 32-bit.</des
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A55" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_A441C parameter #3</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A441C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A441C (OBD response builder). Entry in a descriptor table (8 x [length byte + source pointer]) copied into the OBD response buffer. Leave stock.
 
 STOCK (5JCZSJ10): 2 raw (raw 2 / 0x2). ADDRESS 0x1BC778, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87598,7 +87598,7 @@ STOCK (5JCZSJ10): 2 raw (raw 2 / 0x2). ADDRESS 0x1BC778, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A56" flags="0x0">
     <title>Diagnostics - OBD / Communication :: FUN_A441C parameter #4</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A441C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A441C (OBD response builder). Entry in a descriptor table (8 x [length byte + source pointer]) copied into the OBD response buffer. Leave stock.
 
 STOCK (5JCZSJ10): 1820458 raw (raw 1820458 / 0x1BC72A). ADDRESS 0x1BC77C, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87729,7 +87729,7 @@ STOCK (5JCZSJ10): 675936 raw (raw 675936 / 0xA5060). ADDRESS 0x1BC8CC, 32-bit.</
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A5E" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #39</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A42FC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A42FC (OBD service handler). OBD service-configuration entry - the function walks this pointer table until null and sets OBD state 0xFEF07C66/77/78; gated by 0xFEF021C1. Leave stock.
 
 STOCK (5JCZSJ10): -17812983 raw (raw -17812983 / 0xFEF03209). ADDRESS 0x1BCAC8, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87745,7 +87745,7 @@ STOCK (5JCZSJ10): -17812983 raw (raw -17812983 / 0xFEF03209). ADDRESS 0x1BCAC8, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A5F" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #40</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A42FC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A42FC (OBD service handler). OBD service-configuration entry - the function walks this pointer table until null and sets OBD state 0xFEF07C66/77/78; gated by 0xFEF021C1. Leave stock.
 
 STOCK (5JCZSJ10): 1800080 raw (raw 1800080 / 0x1B7790). ADDRESS 0x1BCACC, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87778,7 +87778,7 @@ STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1BCAD4, 8-bit.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A61" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #42</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A42FC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A42FC (OBD service handler). OBD service-configuration entry - the function walks this pointer table until null and sets OBD state 0xFEF07C66/77/78; gated by 0xFEF021C1. Leave stock.
 
 STOCK (5JCZSJ10): -17812968 raw (raw -17812968 / 0xFEF03218). ADDRESS 0x1BCAD8, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87794,7 +87794,7 @@ STOCK (5JCZSJ10): -17812968 raw (raw -17812968 / 0xFEF03218). ADDRESS 0x1BCAD8, 
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A62" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #43</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A42FC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A42FC (OBD service handler). OBD service-configuration entry - the function walks this pointer table until null and sets OBD state 0xFEF07C66/77/78; gated by 0xFEF021C1. Leave stock.
 
 STOCK (5JCZSJ10): 1801004 raw (raw 1801004 / 0x1B7B2C). ADDRESS 0x1BCADC, 32-bit.</description>
     <CATEGORYMEM index="0" category="69" />
@@ -87810,7 +87810,7 @@ STOCK (5JCZSJ10): 1801004 raw (raw 1801004 / 0x1B7B2C). ADDRESS 0x1BCADC, 32-bit
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A63" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #44</title>
-    <description>TRACED (v9.3, confidence LOW): Read by FUN_A42FC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>TRACED (v9.3, confidence MEDIUM): Read by FUN_A42FC (OBD service handler). OBD service-configuration entry - the function walks this pointer table until null and sets OBD state 0xFEF07C66/77/78; gated by 0xFEF021C1. Leave stock.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1BCAE4, 8-bit.</description>
     <CATEGORYMEM index="0" category="69" />

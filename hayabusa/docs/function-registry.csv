@@ -10,6 +10,7 @@ address,name,references_in_notes
 0x1B9FA,ECU Settings reader,6
 0x1BB2E,ECU Settings reader,8
 0x219F6,unidentified,4
+0x220A0,unidentified,9
 0x25710,unidentified,1
 0x26A5E,OBD/CAN diagnostics,4
 0x26A9E,OBD/CAN diagnostics,3
@@ -1460,6 +1461,7 @@ address,name,references_in_notes
 0x83166,ETV Monitor / Level-2 Safety reader,7
 0x83880,SWITCH ETV Monitor / Level-2 Safet reader,2
 0x83CEA,ETV Monitor / Level-2 Safety reader,2
+0x83E7A,unidentified,6
 0x83F98,ETV Monitor / Level-2 Safety reader,12
 0x85C44,ETV Monitor / Level-2 Safety reader,4
 0x85DB2,ETV Monitor / Level-2 Safety reader,2
@@ -1490,7 +1492,7 @@ address,name,references_in_notes
 0x8D5FC,OBD/CAN diagnostics,5
 0x8D652,OBD/CAN diagnostics,2
 0x8D7FA,OBD/CAN diagnostics,3
-0x8D84E,OBD/CAN diagnostics,168
+0x8D84E,OBD/CAN diagnostics,171
 0x8D8E4,ADC channel selector,66
 0x8E210,OBD/CAN diagnostics,4
 0x8E2D6,OBD/CAN diagnostics,4
@@ -1506,7 +1508,7 @@ address,name,references_in_notes
 0x8F0F0,OBD/CAN diagnostics,32
 0x8F3BA,OBD/CAN diagnostics,4
 0x8F632,OBD/CAN diagnostics,2
-0x8F7E4,OBD/CAN diagnostics,9
+0x8F7E4,OBD/CAN diagnostics,0
 0x8F9EE,OBD/CAN diagnostics,9
 0x8FE1A,OBD/CAN diagnostics,16
 0x8FEF6,OBD/CAN diagnostics,16
@@ -1582,7 +1584,7 @@ address,name,references_in_notes
 0x98D6C,OBD/CAN diagnostics,2
 0x9901A,OBD/CAN diagnostics,8
 0x991AE,unidentified,1
-0x992E4,OBD/CAN diagnostics,7
+0x992E4,OBD/CAN diagnostics,1
 0x99394,OBD/CAN diagnostics,6
 0x9951E,unidentified,1
 0x997F6,Diagnostics - DTC Lamp Control reader,1
