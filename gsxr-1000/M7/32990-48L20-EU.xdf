@@ -35829,7 +35829,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB2" flags="0x0">
     <title>Quickshifter :: Threshold @0x154D04</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe; subsystem Quickshifter. Stock 36409 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe (Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C)); subsystem Quickshifter. Stock 36409 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D04" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35841,7 +35841,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB3" flags="0x0">
     <title>Quickshifter :: lean/pitch/rate (signed) threshold @0x154D06</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on lean/pitch/rate (signed); reader 02c8fe; subsystem Quickshifter. Stock 384 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on lean/pitch/rate (signed); reader 02c8fe (Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C)); subsystem Quickshifter. Stock 384 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D06" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35853,7 +35853,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB4" flags="0x0">
     <title>Quickshifter :: Threshold @0x154D08</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe; subsystem Quickshifter. Stock 57671 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe (Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C)); subsystem Quickshifter. Stock 57671 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D08" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35865,7 +35865,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB5" flags="0x0">
     <title>Quickshifter :: Threshold @0x154D0A</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe; subsystem Quickshifter. Stock 33751 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe (Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C)); subsystem Quickshifter. Stock 33751 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D0A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35877,7 +35877,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB6" flags="0x0">
     <title>Quickshifter :: Threshold @0x154D0C</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe; subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe (Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C)); subsystem Quickshifter. Stock 32768 (u16 0..65535). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D0C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37766,7 +37766,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x138" flags="0x0">
     <title>Quickshifter :: Threshold @0x154E18</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe; subsystem Quickshifter. Stock 10 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe (Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C)); subsystem Quickshifter. Stock 10 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E18" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -37778,7 +37778,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x139" flags="0x0">
     <title>Quickshifter :: Threshold @0x154E19</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe; subsystem Quickshifter. Stock 4 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 02c8fe (Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C)); subsystem Quickshifter. Stock 4 (u8 0..255). Near maps: Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear.</description>
     <CATEGORYMEM index="0" category="45" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154E19" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -39060,7 +39060,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x19E" flags="0x0">
     <title>Threshold @0x155934</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 039f22. Stock 51 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 039f22 (Steering Damper: solenoid fault/status bit0 monitor (sets fef009c9 bit0; enable 0x172F28 + speed=0x155934 + DTC 0x5A clear)). Stock 51 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="56" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155934" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -43578,7 +43578,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xB5D">
     <title>Diagnostics - HO2 :: factor (inferred; subsystem by proximity) @0x155C1A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 039f22. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 039f22 (Steering Damper: solenoid fault/status bit0 monitor (sets fef009c9 bit0; enable 0x172F28 + speed=0x155934 + DTC 0x5A clear)). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155C1A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -55417,7 +55417,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x670" flags="0x0">
     <title>Speed/Wheel :: Threshold @0x172E68</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 077dc2; subsystem Speed/Wheel. Stock 3 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 077dc2 (Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C)); subsystem Speed/Wheel. Stock 3 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E68" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55429,7 +55429,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x671" flags="0x0">
     <title>Speed/Wheel :: engine RPM threshold @0x172E6A</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 17500.0 rpm; scale raw/2.56); reader 077dc2; subsystem Speed/Wheel. Stock 44800 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 17500.0 rpm; scale raw/2.56); reader 077dc2 (Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C)); subsystem Speed/Wheel. Stock 44800 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E6A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55441,7 +55441,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x672" flags="0x0">
     <title>Speed/Wheel :: Threshold @0x172E6C</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 077dc2; subsystem Speed/Wheel. Stock 3 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 077dc2 (Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C)); subsystem Speed/Wheel. Stock 3 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E6C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -55453,7 +55453,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x673" flags="0x0">
     <title>Speed/Wheel :: Threshold @0x172E6E</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 077dc2; subsystem Speed/Wheel. Stock 3 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 077dc2 (Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C)); subsystem Speed/Wheel. Stock 3 (u16 0..65535). Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E6E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -57051,21 +57051,21 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFFLAG>
   <XDFFLAG uniqueid="0xC34">
     <title>Steering Damper :: threshold (inferred) @0x172F2F</title>
-    <description>INFERRED by proximity (verify); role operand; reader 077dc2; subsystem Speed/Wheel. Stock bit7 off (0x00); 0x80=set. Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 077dc2 (Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C)); subsystem Speed/Wheel. Stock bit7 off (0x00); 0x80=set. Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedaddress="0x172F2F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xC35">
     <title>Steering Damper :: threshold (inferred) @0x172F30</title>
-    <description>INFERRED by proximity (verify); role operand; reader 077dc2; subsystem Speed/Wheel. Stock bit7 off (0x00); 0x80=set. Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 077dc2 (Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C)); subsystem Speed/Wheel. Stock bit7 off (0x00); 0x80=set. Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedaddress="0x172F30" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xC36">
     <title>Steering Damper :: threshold (inferred) @0x172F31</title>
-    <description>INFERRED by proximity (verify); role operand; reader 077dc2; subsystem Speed/Wheel. Stock bit7 off (0x00); 0x80=set. Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 077dc2 (Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C)); subsystem Speed/Wheel. Stock bit7 off (0x00); 0x80=set. Near maps: Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedaddress="0x172F31" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>

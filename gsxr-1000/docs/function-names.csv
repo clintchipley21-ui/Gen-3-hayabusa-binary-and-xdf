@@ -62,3 +62,20 @@ address,name,subsystem,confidence,evidence
 0x03A0BE,ESD solenoid diagnostic/monitor,Steering Damper,MEDIUM,tracing.md 3o
 0x03A1B6,ESD solenoid diagnostic/monitor,Steering Damper,MEDIUM,tracing.md 3o
 0x03A32E,ESD solenoid diagnostic/monitor,Steering Damper,MEDIUM,tracing.md 3o
+0x02862A,Launch Control: post-launch RPM-margin lookup (1D curve 0x1511C4 by RPM 0xFEBF63F8 -> 0xFEBF5E66),Launch Control,HIGH,decompile 0x2862A + map 0x1511C4 = Launch Control :: Post-Launch RPM Margin
+0x0286B6,Launch Control: release phase-out duration lookup (2D map 0x1511D8 -> 0xFEBF5E60; gated by arm flag 0xFEBF5E6A bit3),Launch Control,HIGH,decompile 0x286B6 + map 0x1511D8 = Launch Control :: Release Phase-Out Duration
+0x0286F4,Launch Control: release phase-out state machine (counter fef0030c vs 0xFEBF5E60; arm flag 0xFEBF5E6A bit1),Launch Control,MEDIUM,decompile 0x286F4
+0x02885E,Launch Control: arming/hold debounce timer (counter fef0031a vs threshold 0x154CF6),Launch Control,HIGH,decompile 0x2885E + const 0x154CF6 = Launch Control timer/debounce threshold
+0x0282B4,Launch Control: arm/active flag getter (0xFEBF5E58 bit0),Launch Control,MEDIUM,decompile 0x282B4
+0x028378,Launch Control: hold flag getter (0xFEBF5E59 bit0),Launch Control,MEDIUM,decompile 0x28378 (read by 0x2885E)
+0x028382,Launch Control: hold flag setter (0xFEBF5E59 bit0),Launch Control,MEDIUM,decompile 0x28382
+0x083236,Launch Control: enable-gate flag getter (0xFEBF635C bit0; gates the hold timer),Launch Control,MEDIUM,decompile 0x83236 (gates 0x2885E)
+0x02C8FE,Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C),Anti-Lift Control,HIGH,decompile 0x2C8FE + maps 0x1512E8/D4 = Pitch Control :: Lift-Detect Throttle Threshold
+0x02966C,Anti-Lift/Pitch: cut-output flag setter (0xFEBF5E6D bit0),Anti-Lift Control,MEDIUM,decompile 0x2966C (called by 0x2C8FE)
+0x029662,Anti-Lift/Pitch: cut-output flag getter (0xFEBF5E6D bit0),Anti-Lift Control,MEDIUM,decompile 0x29662
+0x03759E,Anti-Lift/Pitch: enable flag getter (0xFEBF5EE4 bit0; read by lift-detect controller),Anti-Lift Control,MEDIUM,decompile 0x3759E (read by 0x2C8FE)
+0x039F22,Steering Damper: solenoid fault/status bit0 monitor (sets fef009c9 bit0; enable 0x172F28 + speed>=0x155934 + DTC 0x5A clear),Steering Damper,MEDIUM,decompile 0x39F22 + tracing.md 3o fef009c9 ESD fault bits
+0x05E440,Steering Damper: DTC aggregator (fault-summary bit when DTC 0x44/45/46/7E/5A active and enabled),Steering Damper,MEDIUM,decompile 0x5E440
+0x077B20,Steering Damper: activation/ready flag (sets fef02243 bit6 when enabled + speed>=0x155934 + fault-free),Steering Damper,MEDIUM,decompile 0x77B20
+0x077DC2,Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C),Steering Damper,MEDIUM,decompile 0x77DC2 + tracing.md 3o mode byte 0xFEBF6480
+0x0BB688,Steering Damper: activation precondition check (enable 0x172F28 + speed>=0x172E38 + state fef01fd3==6),Steering Damper,MEDIUM,decompile 0xBB688 + tracing.md 3o threshold 0x172E38

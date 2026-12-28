@@ -41,22 +41,22 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x024CB4,PWM actuator driver (sets channel duty),,,{},{},{}
 0x0280A4,,,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x0281F4,,,,{},{},{}
-0x0282B4,,Launch Control,,{},{},{}
+0x0282B4,Launch Control: arm/active flag getter (0xFEBF5E58 bit0),Launch Control,,{},{},{}
 0x028340,,Traction Control,,{},{},{}
-0x028378,,Launch Control,,{},{},{}
-0x028382,,Launch Control,,{},{},{}
+0x028378,Launch Control: hold flag getter (0xFEBF5E59 bit0),Launch Control,,{},{},{}
+0x028382,Launch Control: hold flag setter (0xFEBF5E59 bit0),Launch Control,,{},{},{}
 0x02847C,,,,{},{},{}
 0x0284BE,,,,{},{},{}
 0x0285AC,,,,{},{},{}
 0x0285E6,,,,{},{},{}
-0x02862A,,Launch Control,,{},{},{}
+0x02862A,Launch Control: post-launch RPM-margin lookup (1D curve 0x1511C4 by RPM 0xFEBF63F8 -> 0xFEBF5E66),Launch Control,,{},{},{}
 0x02864E,,,,{},{},{}
-0x0286B6,,Launch Control,,{},{},{}
-0x0286F4,,Launch Control,,{},{},{}
+0x0286B6,Launch Control: release phase-out duration lookup (2D map 0x1511D8 -> 0xFEBF5E60; gated by arm flag 0xFEBF5E6A bit3),Launch Control,,{},{},{}
+0x0286F4,Launch Control: release phase-out state machine (counter fef0030c vs 0xFEBF5E60; arm flag 0xFEBF5E6A bit1),Launch Control,,{},{},{}
 0x02873E,,,,{},{},{}
 0x0287AA,,,,{},{},{}
 0x028816,,,,{},{},{}
-0x02885E,,Launch Control,,{},{},{}
+0x02885E,Launch Control: arming/hold debounce timer (counter fef0031a vs threshold 0x154CF6),Launch Control,,{},{},{}
 0x0288A4,,,,{},{},{}
 0x02890E,,,,{},{},{}
 0x028966,,,,{},{},{}
@@ -81,8 +81,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x029348,,,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x02940A,,,,{},{},{}
 0x02963C,,Engine Brake,,{},{},{}
-0x029662,,Traction Control,,{},{},{}
-0x02966C,,Launch Control,,{},{},{}
+0x029662,Anti-Lift/Pitch: cut-output flag getter (0xFEBF5E6D bit0),Traction Control,,{},{},{}
+0x02966C,Anti-Lift/Pitch: cut-output flag setter (0xFEBF5E6D bit0),Launch Control,,{},{},{}
 0x029760,,,,{},{},{}
 0x02978C,,,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
 0x0297E2,,,Anti-Lift Control,{},{'Quickshifter': 6},{'Quickshifter': 6}
@@ -169,7 +169,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02C670,,,Quickshifter,{},{'Quickshifter': 3},{'Quickshifter': 3}
 0x02C790,,Throttle By Wire,,{},{},{}
 0x02C840,,,,{},{},{}
-0x02C8FE,,Launch Control,Anti-Lift Control,{},{'Quickshifter': 7},{'Quickshifter': 7}
+0x02C8FE,Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C),Launch Control,Anti-Lift Control,{},{'Quickshifter': 7},{'Quickshifter': 7}
 0x02CB26,,,,{},{},{'Sensor Scaling': 1}
 0x02CC0A,,,Cruise Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x02CC6C,,,,{},{},{}
@@ -394,7 +394,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x036D6E,,Throttle By Wire,,{},{},{}
 0x037106,,Engine Brake,,{},{},{}
 0x037122,,Engine Brake,,{},{},{}
-0x03759E,,Launch Control,,{},{},{}
+0x03759E,Anti-Lift/Pitch: enable flag getter (0xFEBF5EE4 bit0; read by lift-detect controller),Launch Control,,{},{},{}
 0x037CB0,,,,{},{},{}
 0x037D1E,,,,{},{},{}
 0x037FA8,,,,{},{},{}
@@ -452,7 +452,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x039D32,,,,{},{},{}
 0x039D74,,,,{},{},{}
 0x039DB0,,,,{},{},{}
-0x039F22,,,,{},{},{'Steering Damper': 1}
+0x039F22,Steering Damper: solenoid fault/status bit0 monitor (sets fef009c9 bit0; enable 0x172F28 + speed>=0x155934 + DTC 0x5A clear),,,{},{},{'Steering Damper': 1}
 0x039FB8,,,,{},{},{}
 0x03A062,ESD solenoid diagnostic/monitor,,,{},{},{}
 0x03A0BE,ESD solenoid diagnostic/monitor,,Steering Damper,{},{'Speed/Wheel': 1},{'IMU / Wheel Speed': 1}
@@ -1182,7 +1182,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05E05E,,,,{},{},{}
 0x05E0E0,,,,{},{},{}
 0x05E204,,,,{},{},{}
-0x05E440,,,,{},{},{'Steering Damper': 1}
+0x05E440,Steering Damper: DTC aggregator (fault-summary bit when DTC 0x44/45/46/7E/5A active and enabled),,,{},{},{'Steering Damper': 1}
 0x06206A,,,,{},{},{'Fuel': 1}
 0x0620D0,,,,{},{},{'Fuel': 1}
 0x062136,,,,{},{},{'Fuel': 1}
@@ -1363,11 +1363,11 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0779AE,,,,{},{},{}
 0x0779D6,,,,{},{},{}
 0x077A8C,ESD activation gate (speed vs threshold 0x172E3A),,,{},{},{'Steering Damper': 1}
-0x077B20,,,,{},{},{'Steering Damper': 1}
+0x077B20,Steering Damper: activation/ready flag (sets fef02243 bit6 when enabled + speed>=0x155934 + fault-free),,,{},{},{'Steering Damper': 1}
 0x077C18,,,,{},{},{}
 0x077CC0,,,,{},{},{}
 0x077D50,,,,{},{},{}
-0x077DC2,,,Steering Damper,{},{'Speed/Wheel': 7},{'IMU / Wheel Speed': 7}
+0x077DC2,Steering Damper: ride-mode secondary correction stage (mode byte 0xFEBF6480 1/2/3; per-mode enables 0x172F2F/30/31; curves 0x171738/0x17174C),,Steering Damper,{},{'Speed/Wheel': 7},{'IMU / Wheel Speed': 7}
 0x077F14,,,,{},{},{}
 0x077F88,ESD curve combine/mix,Misc (traced),,{},{},{}
 0x077FD2,ESD curve combine/mix,,,{},{},{}
@@ -1544,7 +1544,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x083184,,HO2 / Closed Loop,,{},{},{}
 0x0831B8,,,,{},{},{}
 0x0831E8,,,,{},{},{}
-0x083236,,Launch Control,,{},{},{}
+0x083236,Launch Control: enable-gate flag getter (0xFEBF635C bit0; gates the hold timer),Launch Control,,{},{},{}
 0x0832AA,,,,{},{},{}
 0x0836C6,,,,{},{},{}
 0x08377C,,,,{},{},{}
@@ -2106,7 +2106,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0BB40E,,,,{},{},{}
 0x0BB4F8,,,,{},{},{'IMU / Wheel Speed': 1}
 0x0BB620,,,,{},{},{}
-0x0BB688,,,,{},{},{'Steering Damper': 1}
+0x0BB688,Steering Damper: activation precondition check (enable 0x172F28 + speed>=0x172E38 + state fef01fd3==6),,,{},{},{'Steering Damper': 1}
 0x0BB864,,,,{},{},{}
 0x0BB928,,,,{},{},{}
 0x0BB9D4,,,,{},{},{}
