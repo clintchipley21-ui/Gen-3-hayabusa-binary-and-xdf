@@ -35889,7 +35889,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB7" flags="0x0">
     <title>Rider Aids - Anti-Lift :: gain (inferred; subsystem by proximity) @0x154D0E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02cb26. Stock 381 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02cb26 (Sensor: gear-ratio-squared scaling (fef026262 x consts 0x154D0E/10/12/18)). Stock 381 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D0E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35901,7 +35901,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB8" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred; subsystem by proximity) @0x154D10</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02cb26. Stock 26098 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02cb26 (Sensor: gear-ratio-squared scaling (fef026262 x consts 0x154D0E/10/12/18)). Stock 26098 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D10" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -35913,7 +35913,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB9" flags="0x0">
     <title>Rider Aids - Anti-Lift :: factor (inferred; subsystem by proximity) @0x154D12</title>
-    <description>INFERRED by proximity (verify); role operand; reader 02cb26. Stock 13758 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 02cb26 (Sensor: gear-ratio-squared scaling (fef026262 x consts 0x154D0E/10/12/18)). Stock 13758 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="53" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154D12" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46345,7 +46345,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3BA" flags="0x0">
     <title>Fuel :: Threshold @0x166FC2</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 052a78; subsystem Fuel. Stock 375 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 052a78 (Ignition: RPM-threshold check (map 0x157CAC Correction-14 vs RPM)); subsystem Fuel. Stock 375 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FC2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46597,7 +46597,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3CF" flags="0x0">
     <title>Ignition :: factor (inferred) @0x167008</title>
-    <description>INFERRED by proximity (verify); role operand; reader 053822; subsystem Fuel. Stock 32768 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 053822 (Ignition Transient: decay/ECT-factor stage (maps 0x15783C decay + 0x1577F8 ECT factor)); subsystem Fuel. Stock 32768 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167008" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46657,7 +46657,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3D4" flags="0x0">
     <title>Fuel :: throttle (TP/APS) threshold @0x167012</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 053792; subsystem Fuel. Stock 24275 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 053792 (Ignition Transient: counter-limit lookup (map 0x1578AC Correction-3 vs RPM)); subsystem Fuel. Stock 24275 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167012" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46669,7 +46669,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3D5" flags="0x0">
     <title>Fuel :: Threshold @0x167014</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 053792; subsystem Fuel. Stock 0 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 053792 (Ignition Transient: counter-limit lookup (map 0x1578AC Correction-3 vs RPM)); subsystem Fuel. Stock 0 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167014" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46681,7 +46681,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3D6" flags="0x0">
     <title>Ignition :: factor (inferred) @0x167016</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0538fa; subsystem Fuel. Stock 15 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0538fa (Ignition Transient: one-shot correction (target map 0x157850 TP x RPM; rate curves 0x157C90/0x157AD4)); subsystem Fuel. Stock 15 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167016" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48423,7 +48423,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x451" flags="0x0">
     <title>Fuel :: Threshold @0x167108</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 053822; subsystem Fuel. Stock 1 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 053822 (Ignition Transient: decay/ECT-factor stage (maps 0x15783C decay + 0x1577F8 ECT factor)); subsystem Fuel. Stock 1 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167108" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48758,7 +48758,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x46A" flags="0x0">
     <title>Ignition :: Table/array base @0x167458</title>
-    <description>code-traced (conf LOW); role map; reader 05803a; subsystem Ignition. Stock 1472992 (u32 0..4294967295). Near maps: Ignition :: Transient One-Shot Correction (Correction-22).</description>
+    <description>code-traced (conf LOW); role map; reader 05803a (Ignition: per-cylinder output (by channel)); subsystem Ignition. Stock 1472992 (u32 0..4294967295). Near maps: Ignition :: Transient One-Shot Correction (Correction-22).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167458" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48770,7 +48770,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x46B" flags="0x0">
     <title>Ignition :: Table/array base @0x1674F8</title>
-    <description>code-traced (conf LOW); role map; reader 05976e; subsystem Ignition. Stock 1473512 (u32 0..4294967295). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0); Ignition :: Transient One-Shot Correction (Correction-22).</description>
+    <description>code-traced (conf LOW); role map; reader 05976e (Ignition: advance-timing per-cylinder (map 0x167BE8 Advance Timing Cyl 1; mode 0x17022C)); subsystem Ignition. Stock 1473512 (u32 0..4294967295). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0); Ignition :: Transient One-Shot Correction (Correction-22).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1674F8" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48782,7 +48782,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x46C" flags="0x0">
     <title>Ignition :: Table/array base @0x167758</title>
-    <description>code-traced (conf LOW); role map; reader 0557ba; subsystem Ignition. Stock 1477860 (u32 0..4294967295). Near maps: Ignition :: Transient One-Shot Correction (Correction-22).</description>
+    <description>code-traced (conf LOW); role map; reader 0557ba (Ignition: per-cylinder dwell/output select (by channel)); subsystem Ignition. Stock 1477860 (u32 0..4294967295). Near maps: Ignition :: Transient One-Shot Correction (Correction-22).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167758" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48794,7 +48794,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x46D" flags="0x0">
     <title>Ignition :: Table/array base @0x168D84</title>
-    <description>code-traced (conf LOW); role map; reader 0561d6; subsystem Ignition. Stock 4277152642 (u32 0..4294967295). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf LOW); role map; reader 0561d6 (Ignition: gear-mode branch selector); subsystem Ignition. Stock 4277152642 (u32 0..4294967295). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x168D84" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48806,7 +48806,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x46E" flags="0x0">
     <title>Ignition :: unreferenced data (inferred) @0x168D90</title>
-    <description>INFERRED by proximity (verify); role unref; reader 0561D6; subsystem Ignition. Stock 1477996 (u32 0..4294967295). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role unref; reader 0561D6 (Ignition: gear-mode branch selector); subsystem Ignition. Stock 1477996 (u32 0..4294967295). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x168D90" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48938,7 +48938,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x479" flags="0x0">
     <title>Ignition :: threshold (inferred; subsystem by proximity) @0x170144</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057036. Stock 33292 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057036 (Ignition: RPM-window flag (thresholds 0x17013E/0x170144 vs RPM; flags fef010f1)). Stock 33292 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170144" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49094,7 +49094,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x486" flags="0x0">
     <title>Ignition :: factor (inferred) @0x17015E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05803a; subsystem Ignition. Stock 144 (u16 0..65535). Near maps: Ignition :: Transient One-Shot Correction (Correction-22).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05803a (Ignition: per-cylinder output (by channel)); subsystem Ignition. Stock 144 (u16 0..65535). Near maps: Ignition :: Transient One-Shot Correction (Correction-22).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17015E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49178,7 +49178,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x48D" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x17016C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057ab2. Stock 11392 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057ab2 (Ignition: gear trim stage). Stock 11392 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17016C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49190,7 +49190,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x48E" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x17016E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057ab2. Stock 15104 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057ab2 (Ignition: gear trim stage). Stock 15104 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17016E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49202,7 +49202,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x48F" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x170170</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057ab2. Stock 11392 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057ab2 (Ignition: gear trim stage). Stock 11392 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170170" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49214,7 +49214,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x490" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x170172</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057ab2. Stock 13952 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057ab2 (Ignition: gear trim stage). Stock 13952 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170172" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49226,7 +49226,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x491" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x170174</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057ab2. Stock 11392 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057ab2 (Ignition: gear trim stage). Stock 11392 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170174" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -49238,7 +49238,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x492" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x170176</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057ab2. Stock 13952 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057ab2 (Ignition: gear trim stage). Stock 13952 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170176" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50090,7 +50090,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4D9" flags="0x0">
     <title>Ignition :: factor (inferred) @0x170204</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054792; subsystem Ignition. Stock 4480 (u16 0..65535). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054792 (Ignition: curve reader (map 0x167D94; gear)); subsystem Ignition. Stock 4480 (u16 0..65535). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170204" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50102,7 +50102,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4DA" flags="0x0">
     <title>Ignition :: factor (inferred) @0x170206</title>
-    <description>INFERRED by proximity (verify); role operand; reader 054792; subsystem Ignition. Stock 4992 (u16 0..65535). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 054792 (Ignition: curve reader (map 0x167D94; gear)); subsystem Ignition. Stock 4992 (u16 0..65535). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170206" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50283,7 +50283,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBD6">
     <title>Ignition :: factor (inferred) @0x170223</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05657e; subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05657e (Ignition: dwell lookup (maps 0x167A44 main / 0x167A60 alt - Dwell vs Battery x RPM)); subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x170223" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -50357,7 +50357,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4EA" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x17022A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 058a4c. Stock 26 (u8 0..255).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 058a4c (Ignition: per-cylinder computation (by channel)). Stock 26 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17022A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50369,7 +50369,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4EB" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x17022B</title>
-    <description>INFERRED by proximity (verify); role operand; reader 058a4c. Stock 255 (u8 0..255).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 058a4c (Ignition: per-cylinder computation (by channel)). Stock 255 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17022B" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50381,14 +50381,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBD8">
     <title>Ignition :: threshold (inferred) @0x17022C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0588f6; subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0); Ignition :: Transient One-Shot Correction (Correction-22).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0588f6 (Ignition: per-cylinder computation (by channel)); subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0); Ignition :: Transient One-Shot Correction (Correction-22).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x17022C" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x4EC" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x17022D</title>
-    <description>INFERRED by proximity (verify); role operand; reader 058a4c. Stock 64 (u8 0..255).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 058a4c (Ignition: per-cylinder computation (by channel)). Stock 64 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17022D" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50400,7 +50400,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBD9">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x17022E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0588f6. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0588f6 (Ignition: per-cylinder computation (by channel)). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="59" />
     <EMBEDDEDDATA mmedaddress="0x17022E" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -50414,7 +50414,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBDB">
     <title>Ignition :: Gain/Factor @0x170230</title>
-    <description>code-traced (conf MED); role gain: multiplier - higher raises the result, lower reduces it; reader 0585fe; subsystem Ignition. Stock bit7 off (0x00); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role gain: multiplier - higher raises the result, lower reduces it; reader 0585fe (Ignition: ride-mode ECT-retard select (maps 0x167794/7A8/7BC/7D0 Mode A-D by gear)); subsystem Ignition. Stock bit7 off (0x00); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x170230" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -50639,7 +50639,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x4FE" flags="0x0">
     <title>Ignition :: Threshold @0x170244</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 05920c; subsystem Ignition. Stock 10 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 05920c (Ignition: Trim-B enable-weight lookup (map 0x167884 by ECT)); subsystem Ignition. Stock 10 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170244" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50651,14 +50651,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBDE">
     <title>Ignition :: factor (inferred) @0x170245</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05920c; subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05920c (Ignition: Trim-B enable-weight lookup (map 0x167884 by ECT)); subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x170245" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBDF">
     <title>Ignition :: factor (inferred) @0x170246</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05920c; subsystem Ignition. Stock bit7 off (0x00); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05920c (Ignition: Trim-B enable-weight lookup (map 0x167884 by ECT)); subsystem Ignition. Stock bit7 off (0x00); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x170246" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -50689,7 +50689,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x501" flags="0x0">
     <title>Ignition :: Threshold @0x170249</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 05903a; subsystem Ignition. Stock 10 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 05903a (Ignition: ECT ramp-target lookup (map 0x167988 Correction-38 by ECT)); subsystem Ignition. Stock 10 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170249" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50701,14 +50701,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBE0">
     <title>Ignition :: factor (inferred) @0x17024A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05903a; subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05903a (Ignition: ECT ramp-target lookup (map 0x167988 Correction-38 by ECT)); subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x17024A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBE1">
     <title>Ignition :: factor (inferred) @0x17024B</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05903a; subsystem Ignition. Stock bit7 off (0x00); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05903a (Ignition: ECT ramp-target lookup (map 0x167988 Correction-38 by ECT)); subsystem Ignition. Stock bit7 off (0x00); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x17024B" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -50799,7 +50799,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x509" flags="0x0">
     <title>Ignition :: Threshold @0x170253</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 0593a6; subsystem Ignition. Stock 20 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 0593a6 (Ignition: afterstart correction lookup (maps 0x1679CC correction + 0x1679B8 hold-time by ECT)); subsystem Ignition. Stock 20 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170253" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50811,7 +50811,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x50A" flags="0x0">
     <title>Ignition :: factor (inferred) @0x170254</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0593a6; subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0593a6 (Ignition: afterstart correction lookup (maps 0x1679CC correction + 0x1679B8 hold-time by ECT)); subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170254" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -50938,7 +50938,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBE3">
     <title>Ignition :: factor (inferred) @0x17025F</title>
-    <description>INFERRED by proximity (verify); role operand; reader 059634; subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 059634 (Ignition: Trim-A map select (maps 0x167A7C/AB4/AD0 by gear)); subsystem Ignition. Stock bit7 on (0x80); 0x80=set. Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedaddress="0x17025F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -51186,7 +51186,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x524" flags="0x0">
     <title>Ignition :: Threshold @0x170277</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 057ab2; subsystem Ignition. Stock 2 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 057ab2 (Ignition: gear trim stage); subsystem Ignition. Stock 2 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170277" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51198,7 +51198,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x525" flags="0x0">
     <title>Ignition :: factor (inferred) @0x170278</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057744; subsystem Ignition. Stock 28 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057744 (Ignition: gear/RPM trim stage); subsystem Ignition. Stock 28 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170278" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51210,7 +51210,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x526" flags="0x0">
     <title>Ignition :: gear threshold @0x170279</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on gear; reader 057744; subsystem Ignition. Stock 4 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on gear; reader 057744 (Ignition: gear/RPM trim stage); subsystem Ignition. Stock 4 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170279" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51222,7 +51222,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x527" flags="0x0">
     <title>Ignition :: gear threshold @0x17027A</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on gear; reader 057744; subsystem Ignition. Stock 8 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on gear; reader 057744 (Ignition: gear/RPM trim stage); subsystem Ignition. Stock 8 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17027A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51234,7 +51234,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x528" flags="0x0">
     <title>Ignition :: gear threshold @0x17027B</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on gear; reader 057744; subsystem Ignition. Stock 16 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on gear; reader 057744 (Ignition: gear/RPM trim stage); subsystem Ignition. Stock 16 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17027B" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51341,7 +51341,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x52E" flags="0x0">
     <title>Ignition :: factor (inferred) @0x170286</title>
-    <description>INFERRED by proximity (verify); role operand; reader 057710; subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 057710 (Ignition: IAT-weight lookup (map 0x167A30 Correction-44 by IAT - fef0110e)); subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x170286" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51727,7 +51727,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x54D" flags="0x0">
     <title>Ignition :: Threshold @0x1702AF</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 056264; subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 056264 (Ignition: ECT-factor stage); subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702AF" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51739,7 +51739,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x54E" flags="0x0">
     <title>Ignition :: Offset @0x1702B0</title>
-    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 056264; subsystem Ignition. Stock 255 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 056264 (Ignition: ECT-factor stage); subsystem Ignition. Stock 255 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702B0" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51823,7 +51823,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x555" flags="0x0">
     <title>Ignition :: Threshold @0x1702B7</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 056264; subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 056264 (Ignition: ECT-factor stage); subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702B7" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51835,7 +51835,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x556" flags="0x0">
     <title>Ignition :: Offset @0x1702B8</title>
-    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 056264; subsystem Ignition. Stock 255 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 056264 (Ignition: ECT-factor stage); subsystem Ignition. Stock 255 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702B8" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51847,7 +51847,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x557" flags="0x0">
     <title>Ignition :: factor (inferred) @0x1702B9</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0561d6; subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0561d6 (Ignition: gear-mode branch selector); subsystem Ignition. Stock 1 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702B9" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51859,7 +51859,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x558" flags="0x0">
     <title>Ignition :: factor (inferred) @0x1702BA</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0561d6; subsystem Ignition. Stock 2 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0561d6 (Ignition: gear-mode branch selector); subsystem Ignition. Stock 2 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702BA" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51871,7 +51871,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x559" flags="0x0">
     <title>Ignition :: factor (inferred) @0x1702BB</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0561d6; subsystem Ignition. Stock 2 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0561d6 (Ignition: gear-mode branch selector); subsystem Ignition. Stock 2 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702BB" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51883,7 +51883,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x55A" flags="0x0">
     <title>Ignition :: factor (inferred) @0x1702BC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0561d6; subsystem Ignition. Stock 3 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0561d6 (Ignition: gear-mode branch selector); subsystem Ignition. Stock 3 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702BC" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51895,7 +51895,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x55B" flags="0x0">
     <title>Ignition :: factor (inferred) @0x1702BD</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0561d6; subsystem Ignition. Stock 3 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0561d6 (Ignition: gear-mode branch selector); subsystem Ignition. Stock 3 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702BD" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -51907,7 +51907,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x55C" flags="0x0">
     <title>Ignition :: factor (inferred) @0x1702BE</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0561d6; subsystem Ignition. Stock 3 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0561d6 (Ignition: gear-mode branch selector); subsystem Ignition. Stock 3 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702BE" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -52031,7 +52031,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x564" flags="0x0">
     <title>Ignition :: Threshold @0x1702CA</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 054792; subsystem Ignition. Stock 3 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 054792 (Ignition: curve reader (map 0x167D94; gear)); subsystem Ignition. Stock 3 (u8 0..255). Near maps: Ignition :: Ride-Mode Retard vs ECT | Mode A (flat 0).</description>
     <CATEGORYMEM index="0" category="44" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1702CA" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54042,7 +54042,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x5FD" flags="0x0">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x172D84</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150. Stock 15283 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage). Stock 15283 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172D84" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54054,7 +54054,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x5FE" flags="0x0">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x172D86</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150. Stock 8192 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage). Stock 8192 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172D86" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54066,7 +54066,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x5FF" flags="0x0">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x172D88</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150. Stock 22374 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage). Stock 22374 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172D88" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54078,7 +54078,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x600" flags="0x0">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x172D8A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150. Stock 31116 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage). Stock 31116 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172D8A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54090,7 +54090,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x601" flags="0x0">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x172D8C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150. Stock 39859 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage). Stock 39859 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172D8C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54102,7 +54102,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x602" flags="0x0">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x172D8E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150. Stock 48601 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage). Stock 48601 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172D8E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54114,7 +54114,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x603" flags="0x0">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x172D90</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150. Stock 57344 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage). Stock 57344 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172D90" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58047,7 +58047,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x72F" flags="0x0">
     <title>Sensor :: factor (inferred; subsystem by proximity) @0x1742F6</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05a7a8. Stock 47688 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05a7a8 (Sensor: fixed-ECT substitution init (consts 0x1742F6/0x174476 - fef011ce/d0/d9)). Stock 47688 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="61" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1742F6" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58323,7 +58323,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x746" flags="0x0">
     <title>Sensors :: Gain/Factor @0x174324</title>
-    <description>code-traced (conf MED); role gain: multiplier - higher raises the result, lower reduces it; reader 084dc0; subsystem Sensors. Stock 13107 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>code-traced (conf MED); role gain: multiplier - higher raises the result, lower reduces it; reader 084dc0 (Sensor: gear-position decode/scaling); subsystem Sensors. Stock 13107 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174324" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58335,7 +58335,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x747" flags="0x0">
     <title>Sensors :: Gain/Factor @0x174326</title>
-    <description>code-traced (conf MED); role gain: multiplier - higher raises the result, lower reduces it; reader 084dc0; subsystem Sensors. Stock 13107 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>code-traced (conf MED); role gain: multiplier - higher raises the result, lower reduces it; reader 084dc0 (Sensor: gear-position decode/scaling); subsystem Sensors. Stock 13107 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174326" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58347,7 +58347,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x748" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174328</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 13894 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 13894 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174328" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58359,7 +58359,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x749" flags="0x0">
     <title>Sensor :: factor (inferred) @0x17432A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 16646 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 16646 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17432A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58371,7 +58371,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x74A" flags="0x0">
     <title>Sensor :: factor (inferred) @0x17432C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 5243 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 5243 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17432C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58383,7 +58383,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x74B" flags="0x0">
     <title>Sensor :: factor (inferred) @0x17432E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 11141 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 11141 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17432E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58395,7 +58395,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x74C" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174330</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 19399 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 19399 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174330" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58407,7 +58407,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x74D" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174332</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 25297 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 25297 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174332" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58419,7 +58419,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x74E" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174334</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 28180 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 28180 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174334" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58431,7 +58431,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x74F" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174336</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 34079 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 34079 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174336" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58443,7 +58443,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x750" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174338</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 36831 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 36831 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174338" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58455,7 +58455,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x751" flags="0x0">
     <title>Sensor :: factor (inferred) @0x17433A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 42861 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 42861 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17433A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58467,7 +58467,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x752" flags="0x0">
     <title>Sensor :: factor (inferred) @0x17433C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 45613 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 45613 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17433C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58479,7 +58479,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x753" flags="0x0">
     <title>Sensor :: factor (inferred) @0x17433E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 51642 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 51642 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17433E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58491,7 +58491,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x754" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174340</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 54395 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 54395 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174340" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58503,7 +58503,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x755" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174342</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06e150; subsystem Sensors. Stock 60293 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06e150 (Sensor: scaling computation stage); subsystem Sensors. Stock 60293 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174342" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58815,7 +58815,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x76F" flags="0x0">
     <title>Threshold @0x174376</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 086b4e. Stock 64 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 086b4e (Sensor: vehicle-speed scaling (speed 0xFEBF63F0 - fef02624; const 0x17437A)). Stock 64 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="61" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174376" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58827,7 +58827,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x770" flags="0x0">
     <title>Sensor :: factor (inferred) @0x174378</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0869c8; subsystem Sensors. Stock 44800 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0869c8 (Sensor: speed computation (RPM fef02622; by channel)); subsystem Sensors. Stock 44800 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174378" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58839,7 +58839,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x771" flags="0x0">
     <title>Sensor :: factor (inferred; subsystem by proximity) @0x17437A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0869c8. Stock 128 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0869c8 (Sensor: speed computation (RPM fef02622; by channel)). Stock 128 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="61" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17437A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58851,7 +58851,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x772" flags="0x0">
     <title>Rider Aids - Traction Control :: gain (inferred) @0x17437C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086cf0 (Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; - fef02724); subsystem Sensors. Stock 1692 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086cf0 (Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; - fef02724 and fef02626)); subsystem Sensors. Stock 1692 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17437C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58863,7 +58863,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x773" flags="0x0">
     <title>Rider Aids - Traction Control :: gain (inferred) @0x17437E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086cf0 (Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; - fef02724); subsystem Sensors. Stock 2711 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086cf0 (Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; - fef02724 and fef02626)); subsystem Sensors. Stock 2711 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17437E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -58935,7 +58935,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x779" flags="0x0">
     <title>Sensor :: factor (inferred) @0x17438A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 086ffa; subsystem Sensors. Stock 128 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 086ffa (Sensor: scaling computation (const 0x17438A; input 0xFEBF63FC; fef02728)); subsystem Sensors. Stock 128 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x17438A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -59919,7 +59919,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7CB" flags="0x0">
     <title>Sensors :: Threshold @0x174430</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 08a118; subsystem Sensors. Stock 640 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 08a118 (IMU: lean x wheel-speed map lookup (map 0x1731BC Helper 1)); subsystem Sensors. Stock 640 (u16 0..65535). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174430" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -60322,14 +60322,14 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xC3F">
     <title>Sensor Scaling :: factor (inferred) @0x174475</title>
-    <description>INFERRED by proximity (verify); role operand; reader 082dbe; subsystem Sensors. Stock bit7 on (0x80); 0x80=set. Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 082dbe (Sensor: ECT ADC-degC conversion (maps 0x172FA4 main / 0x172FB8 alt)); subsystem Sensors. Stock bit7 on (0x80); 0x80=set. Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedaddress="0x174475" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x7EC" flags="0x0">
     <title>Idle Control :: factor (inferred) @0x174476</title>
-    <description>INFERRED by proximity (verify); role operand; reader 053224; subsystem Sensors. Stock 117 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 053224 (Sensor: ECT source select (fixed 0x174476 or live ECT 0xFEBF6440 - 0xFEBF60C0)); subsystem Sensors. Stock 117 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174476" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -60341,7 +60341,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7ED" flags="0x0">
     <title>Sensor Scaling :: factor (inferred) @0x174477</title>
-    <description>INFERRED by proximity (verify); role operand; reader 082e1c; subsystem Sensors. Stock 5 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 082e1c (Sensor: ECT conversion stage); subsystem Sensors. Stock 5 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174477" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -60584,14 +60584,14 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFFLAG>
   <XDFFLAG uniqueid="0xC49">
     <title>Sensor Scaling :: factor (inferred) @0x17448F</title>
-    <description>INFERRED by proximity (verify); role operand; reader 083094; subsystem Sensor Scaling. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 083094 (Sensor: IAT conversion dispatch (input fef025d0; gate 0x17448F)); subsystem Sensor Scaling. Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="61" />
     <EMBEDDEDDATA mmedaddress="0x17448F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x7FC" flags="0x0">
     <title>Sensor Scaling :: factor (inferred) @0x174490</title>
-    <description>INFERRED by proximity (verify); role operand; reader 083014; subsystem Sensors. Stock 88 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 083014 (Sensor: IAT ADC-degC conversion (map 0x173094)); subsystem Sensors. Stock 88 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174490" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -60603,7 +60603,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x7FD" flags="0x0">
     <title>Sensor Scaling :: factor (inferred) @0x174491</title>
-    <description>INFERRED by proximity (verify); role operand; reader 083014; subsystem Sensors. Stock 5 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 083014 (Sensor: IAT ADC-degC conversion (map 0x173094)); subsystem Sensors. Stock 5 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174491" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -60834,7 +60834,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x80B" flags="0x0">
     <title>Sensors :: Threshold @0x1744A8</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 0869c8; subsystem Sensors. Stock 48 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 0869c8 (Sensor: speed computation (RPM fef02622; by channel)); subsystem Sensors. Stock 48 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1744A8" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -60846,7 +60846,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x80C" flags="0x0">
     <title>Threshold @0x1744A9</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 086b4e. Stock 50 (u8 0..255).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 086b4e (Sensor: vehicle-speed scaling (speed 0xFEBF63F0 - fef02624; const 0x17437A)). Stock 50 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="62" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1744A9" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -62827,14 +62827,14 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xC8A">
     <title>Sensor Scaling :: factor (inferred) @0x174565</title>
-    <description>INFERRED by proximity (verify); role operand; reader 07afb4; subsystem Sensor Scaling. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 07afb4 (Sensor: conversion A (gated by 0x174565; fixed 0x174566 - fef02676)); subsystem Sensor Scaling. Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="62" />
     <EMBEDDEDDATA mmedaddress="0x174565" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x891" flags="0x0">
     <title>Sensor Scaling :: factor (inferred) @0x174566</title>
-    <description>INFERRED by proximity (verify); role operand; reader 07af2c; subsystem Sensors. Stock 255 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 07af2c (Sensor: ADC conversion fef0257C - fef026C0 (map 0x173008)); subsystem Sensors. Stock 255 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174566" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -62846,7 +62846,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x892" flags="0x0">
     <title>Sensor Scaling :: factor (inferred) @0x174567</title>
-    <description>INFERRED by proximity (verify); role operand; reader 07af2c; subsystem Sensors. Stock 5 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 07af2c (Sensor: ADC conversion fef0257C - fef026C0 (map 0x173008)); subsystem Sensors. Stock 5 (u8 0..255). Near maps: Sensor :: ECT Conversion (ADC -andamp;gt; deg C) | Main.</description>
     <CATEGORYMEM index="0" category="50" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x174567" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>

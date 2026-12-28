@@ -87,7 +87,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02978C,ETV: demand stage (curve 0x173194 by fef00544; torque fef02620; -> fef00546),,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
 0x0297E2,Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; -> fef00548),,Anti-Lift Control,{},{'Quickshifter': 6},{'Quickshifter': 6}
 0x02987A,ETV: pitch correction (by IMU pitch 0xFEBF642E; const 0x154D18),,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
-0x029934,,,,{},{},{'Sensor Scaling': 1}
+0x029934,IMU pitch-rate gain lookup (curve 0x1731A8 by fef0094E),,,{},{},{'Sensor Scaling': 1}
 0x029986,,,,{},{},{}
 0x029A56,,Misc (traced),,{},{},{}
 0x029A94,Anti-Lift: pitch-angle correction stage 2 (curve 0x150D20 by fef0055a; -> fef0055c),,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
@@ -170,7 +170,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02C790,flag getter 0xFEBF5EA3 bit4,Throttle By Wire,,{},{},{}
 0x02C840,,,,{},{},{}
 0x02C8FE,Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C),Launch Control,Anti-Lift Control,{},{'Quickshifter': 7},{'Quickshifter': 7}
-0x02CB26,,,,{},{},{'Sensor Scaling': 1}
+0x02CB26,Sensor: gear-ratio-squared scaling (fef02626^2 x consts 0x154D0E/10/12/18),,,{},{},{'Sensor Scaling': 1}
 0x02CC0A,,,Cruise Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x02CC6C,,,,{},{},{}
 0x02CCD8,,,,{},{},{}
@@ -939,22 +939,22 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0527BA,,,,{},{},{}
 0x052866,,Fuel,,{},{},{}
 0x05294E,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
-0x052A78,,,Ignition,{},{'Fuel': 1},{'Fuel': 1}
+0x052A78,Ignition: RPM-threshold check (map 0x157CAC Correction-14 vs RPM),,Ignition,{},{'Fuel': 1},{'Fuel': 1}
 0x052ABA,,,,{},{},{}
 0x052B48,,,,{},{},{}
 0x052C00,,,,{},{},{}
 0x052F26,,,,{},{},{}
 0x0530A4,,,,{},{},{'Fuel': 1}
 0x0531EE,Idle: controller reset (clears idle state 0xFEBF60A8/60AA; FUN_00052a66),,,{'Idle Control': 1},{},{}
-0x053224,,,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
+0x053224,Sensor: ECT source select (fixed 0x174476 or live ECT 0xFEBF6440 -> 0xFEBF60C0),,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
 0x0532A4,Idle: ISC step computation (const 0x167093; IAT 0xFEBF6443; clamp),,Idle Control,{},{'Fuel': 1},{'Fuel': 1}
 0x05337C,,,,{},{},{}
 0x0534B6,,,,{},{},{}
 0x0534EE,,,,{},{},{}
 0x053564,,,,{},{},{'Fuel': 1}
-0x053792,,,Ignition,{},{'Fuel': 2},{'Fuel': 2}
-0x053822,,,Ignition,{},{'Fuel': 2},{'Fuel': 2}
-0x0538FA,,Ignition,Ignition,{},{'Fuel': 1},{'Fuel': 1}
+0x053792,Ignition Transient: counter-limit lookup (map 0x1578AC Correction-3 vs RPM),,Ignition,{},{'Fuel': 2},{'Fuel': 2}
+0x053822,Ignition Transient: decay/ECT-factor stage (maps 0x15783C decay + 0x1577F8 ECT factor),,Ignition,{},{'Fuel': 2},{'Fuel': 2}
+0x0538FA,Ignition Transient: one-shot correction (target map 0x157850 TP x RPM; rate curves 0x157C90/0x157AD4),Ignition,Ignition,{},{'Fuel': 1},{'Fuel': 1}
 0x053B4A,flag getter 0xFEBF60E0 bit5 (TC),Traction Control,,{},{},{}
 0x053BC8,,,,{},{},{}
 0x053BF0,,,,{},{},{}
@@ -979,7 +979,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0546A0,,,,{},{},{}
 0x0546EA,,,,{},{},{}
 0x054766,,,,{},{},{}
-0x054792,,,Ignition,{},{'Ignition': 3},{'Ignition': 3}
+0x054792,Ignition: curve reader (map 0x167D94; gear),,Ignition,{},{'Ignition': 3},{'Ignition': 3}
 0x05484E,,,,{},{},{}
 0x054C3C,TC: lean-slip-offset per-level map selector (0x168394.. by TC level 0xFEBF6459),Traction Control,,{},{},{}
 0x054D80,TC: slip engage/disengage window state machine (thresholds 0x1701C8/CA/CC),,,{},{'Traction Control': 1},{}
@@ -991,7 +991,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0554AA,TC: ignition-retard band selector (TC Ignition Retard table 0x168DF0 banded by 0xFEBF6116),Traction Control,,{},{},{}
 0x055706,,,,{},{},{}
 0x055796,,,,{},{},{}
-0x0557BA,,,Ignition,{},{'Ignition': 1},{'Ignition': 1}
+0x0557BA,Ignition: per-cylinder dwell/output select (by channel),,Ignition,{},{'Ignition': 1},{'Ignition': 1}
 0x0558BE,,,,{},{},{}
 0x05595C,,,,{},{},{}
 0x055A7A,,,,{},{},{}
@@ -1008,13 +1008,13 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x055E6A,,,,{},{},{}
 0x055EF8,,,,{},{},{}
 0x05614E,,,,{},{},{}
-0x0561D6,,Ignition,Ignition,{},{'Ignition': 8},{'Ignition': 8}
-0x056264,,,Ignition,{},{'Ignition': 4},{'Ignition': 5}
+0x0561D6,Ignition: gear-mode branch selector,Ignition,Ignition,{},{'Ignition': 8},{'Ignition': 8}
+0x056264,Ignition: ECT-factor stage,,Ignition,{},{'Ignition': 4},{'Ignition': 5}
 0x05636C,,,,{},{},{}
 0x05637A,,,,{},{},{}
 0x0564AC,,,,{},{},{}
 0x056546,,,,{},{},{}
-0x05657E,,Ignition,Ignition,{},{'Ignition': 1},{'Ignition': 1}
+0x05657E,Ignition: dwell lookup (maps 0x167A44 main / 0x167A60 alt - Dwell vs Battery x RPM),Ignition,Ignition,{},{'Ignition': 1},{'Ignition': 1}
 0x0565D8,,,,{},{},{}
 0x05682C,,,,{},{},{}
 0x056954,,,,{},{},{}
@@ -1024,7 +1024,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x056EC4,ignition correction enable gate (map 0x167834 vs IAT),,Ignition,{},{'Ignition': 5},{'Ignition': 5}
 0x056F60,,,,{},{},{}
 0x056F9E,ignition correction enable gate (map 0x167848),Ignition,Ignition,{},{'Ignition': 6},{'Ignition': 6}
-0x057036,,,,{},{},{'Ignition': 1}
+0x057036,Ignition: RPM-window flag (thresholds 0x17013E/0x170144 vs RPM; flags fef010f1),,,{},{},{'Ignition': 1}
 0x057082,ignition timing-correction ramp rate,,,{},{},{}
 0x05716E,,,,{},{},{}
 0x05721A,HO2 baro-correction enable-window monitor,Ignition,Ignition,{},{'Ignition': 3},{}
@@ -1036,13 +1036,13 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05744C,,,,{},{},{}
 0x05753C,,,,{},{},{}
 0x057626,,,,{},{},{}
-0x057710,,,Ignition,{},{'Ignition': 1},{'Ignition': 1}
-0x057744,,Ignition,Ignition,{},{'Ignition': 4},{'Ignition': 5}
+0x057710,Ignition: IAT-weight lookup (map 0x167A30 Correction-44 by IAT -> fef0110e),,Ignition,{},{'Ignition': 1},{'Ignition': 1}
+0x057744,Ignition: gear/RPM trim stage,Ignition,Ignition,{},{'Ignition': 4},{'Ignition': 5}
 0x057884,,,,{},{},{}
 0x0578FC,,,,{},{},{}
 0x057996,,,,{},{},{}
 0x057A42,,,,{},{},{}
-0x057AB2,,,,{},{'Ignition': 1},{'Ignition': 5}
+0x057AB2,Ignition: gear trim stage,,,{},{'Ignition': 1},{'Ignition': 5}
 0x057B7E,,,,{},{},{}
 0x057BD2,,,,{},{},{}
 0x057CA2,,,,{},{},{}
@@ -1050,7 +1050,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x057DE0,,,,{},{},{}
 0x057EC4,,,,{},{},{}
 0x057F24,,,,{},{},{}
-0x05803A,,,Ignition,{},{'Ignition': 2},{'Ignition': 2}
+0x05803A,Ignition: per-cylinder output (by channel),,Ignition,{},{'Ignition': 2},{'Ignition': 2}
 0x058200,,,,{},{},{}
 0x058226,,,,{},{},{}
 0x0582D2,,,,{},{},{}
@@ -1058,35 +1058,35 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05831E,,,,{},{},{}
 0x05836A,,,,{},{},{}
 0x0585B6,,,,{},{},{}
-0x0585FE,,,Ignition,{},{'Ignition': 1},{'Ignition': 1}
+0x0585FE,Ignition: ride-mode ECT-retard select (maps 0x167794/7A8/7BC/7D0 Mode A-D by gear),,Ignition,{},{'Ignition': 1},{'Ignition': 1}
 0x05869E,,,,{},{},{}
 0x058784,,,,{},{},{}
 0x0587F8,,,,{},{},{}
-0x0588F6,,,Ignition,{},{'Ignition': 1},{'Ignition': 1}
-0x058A4C,,,,{},{},{'Ignition': 1}
+0x0588F6,Ignition: per-cylinder computation (by channel),,Ignition,{},{'Ignition': 1},{'Ignition': 1}
+0x058A4C,Ignition: per-cylinder computation (by channel),,,{},{},{'Ignition': 1}
 0x058BFE,,,,{},{},{}
 0x058CF8,,,,{},{},{}
 0x058D36,,,,{},{},{}
 0x058DD8,,,,{},{},{}
 0x058DF4,,,,{},{},{}
-0x058E68,,Ignition,,{},{},{}
-0x058ECA,,Ignition,,{},{},{}
+0x058E68,Ignition: throttle-threshold select (maps 0x167898/8C0/8E8/910 Mode A-D by gear),Ignition,,{},{},{}
+0x058ECA,Ignition: second-threshold select (maps 0x1678AC/8D4/8FC/924 Mode A-D by gear),Ignition,,{},{},{}
 0x058F2C,,,,{},{},{}
 0x058FB0,,,,{},{},{}
-0x05903A,,,Ignition,{},{'Ignition': 3},{'Ignition': 3}
+0x05903A,Ignition: ECT ramp-target lookup (map 0x167988 Correction-38 by ECT),,Ignition,{},{'Ignition': 3},{'Ignition': 3}
 0x0590B0,,,,{},{},{}
-0x05920C,,,Ignition,{},{'Ignition': 3},{'Ignition': 3}
+0x05920C,Ignition: Trim-B enable-weight lookup (map 0x167884 by ECT),,Ignition,{},{'Ignition': 3},{'Ignition': 3}
 0x059294,,,,{},{},{}
 0x059344,,,,{},{},{}
-0x0593A6,,,Ignition,{},{'Ignition': 2},{'Ignition': 2}
+0x0593A6,Ignition: afterstart correction lookup (maps 0x1679CC correction + 0x1679B8 hold-time by ECT),,Ignition,{},{'Ignition': 2},{'Ignition': 2}
 0x0594CA,,,,{},{},{}
 0x05952A,,,,{},{},{}
 0x059586,,,,{},{},{}
-0x059634,,Ignition,Ignition,{},{'Ignition': 1},{'Ignition': 1}
-0x0596A6,,Ignition,,{},{},{}
-0x0596E6,,Ignition,,{},{},{}
-0x05971A,,Ignition,,{},{},{}
-0x05976E,,,Ignition,{},{'Ignition': 1},{'Ignition': 2}
+0x059634,Ignition: Trim-A map select (maps 0x167A7C/AB4/AD0 by gear),Ignition,Ignition,{},{'Ignition': 1},{'Ignition': 1}
+0x0596A6,Ignition: Trim-C map select (maps 0x167B24/B40/B5C by gear),Ignition,,{},{},{}
+0x0596E6,Ignition: Trim-B map select (maps 0x167AEC/B08; gated by FUN_00083AE4),Ignition,,{},{},{}
+0x05971A,Ignition: Trim-D map select (maps 0x167B78/B94/BB0/BCC by gear),Ignition,,{},{},{}
+0x05976E,Ignition: advance-timing per-cylinder (map 0x167BE8 Advance Timing Cyl 1; mode 0x17022C),,Ignition,{},{'Ignition': 1},{'Ignition': 2}
 0x0599D8,,Misc (traced),Idle Control,{},{'Idle/Fan': 2},{'Idle Control': 2}
 0x059C0E,Idle: target-airflow sum (fef0120c + fef01212 + 0x1710E8 -> fef011a6),,,{},{'Idle Control': 1},{}
 0x059C7E,Idle: target selection/hold (fef011a8/aa/ab; target 0xFEBF61BC),,,{},{'Idle Control': 1},{}
@@ -1104,8 +1104,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05A620,,,,{},{},{}
 0x05A720,,Misc (traced),,{},{},{}
 0x05A76C,,,,{},{},{}
-0x05A7A8,,,,{},{},{'Sensor Scaling': 1}
-0x05A7F8,,,,{},{},{'Sensor Scaling': 1}
+0x05A7A8,Sensor: fixed-ECT substitution init (consts 0x1742F6/0x174476 -> fef011ce/d0/d9),,,{},{},{'Sensor Scaling': 1}
+0x05A7F8,Sensor: fixed-ECT substitution variant,,,{},{},{'Sensor Scaling': 1}
 0x05A908,,,,{},{},{}
 0x05A982,,,,{},{},{}
 0x05AB6E,,,,{},{},{}
@@ -1332,7 +1332,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x06DE1E,,,,{},{},{'Fuel': 1}
 0x06DFCC,,,,{},{},{}
 0x06E02C,,,,{},{},{}
-0x06E150,,,Sensor Scaling,{},{'Sensors': 14},{'Sensor Scaling': 14}
+0x06E150,Sensor: scaling computation stage,,Sensor Scaling,{},{'Sensors': 14},{'Sensor Scaling': 14}
 0x06E2DE,,,,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x06E36C,,,,{},{},{}
 0x06F708,,,,{},{},{'Fuel': 1}
@@ -1428,9 +1428,9 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x07ADC4,,,,{},{},{}
 0x07ADF0,,,,{},{},{}
 0x07AE92,,,,{},{},{}
-0x07AF2C,,,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 2}
-0x07AFB4,,,,{},{'Sensor Scaling': 1},{'Sensor Scaling': 1}
-0x07AFEA,,,,{},{},{'Sensor Scaling': 1}
+0x07AF2C,Sensor: ADC conversion fef0257C -> fef026C0 (map 0x173008),,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 2}
+0x07AFB4,Sensor: conversion A (gated by 0x174565; fixed 0x174566 -> fef02676),,,{},{'Sensor Scaling': 1},{'Sensor Scaling': 1}
+0x07AFEA,Sensor: conversion B (gated by 0x174565; fixed 0x174566 -> fef02676),,,{},{},{'Sensor Scaling': 1}
 0x07B020,,,,{},{},{}
 0x07B378,,,,{},{},{}
 0x07B8CE,,,,{},{},{}
@@ -1532,14 +1532,14 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x082B86,,,,{},{},{}
 0x082CBA,,,,{},{},{}
 0x082D40,,,,{},{},{}
-0x082DBE,,,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
-0x082E1C,,,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 3}
-0x082F20,,,,{},{},{'Sensor Scaling': 1}
+0x082DBE,Sensor: ECT ADC->degC conversion (maps 0x172FA4 main / 0x172FB8 alt),,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
+0x082E1C,Sensor: ECT conversion stage,,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 3}
+0x082F20,Sensor: ECT fixed-value substitution (0x174476 -> 0xFEBF6441 when FUN_00036C34),,,{},{},{'Sensor Scaling': 1}
 0x082F5A,,,,{},{},{}
-0x083014,,,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 2}
-0x083094,,,,{},{'Sensor Scaling': 1},{'Sensor Scaling': 1}
-0x0830DE,,,,{},{},{'Sensor Scaling': 1}
-0x0830FE,,,,{},{},{'Sensor Scaling': 1}
+0x083014,Sensor: IAT ADC->degC conversion (map 0x173094),,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 2}
+0x083094,Sensor: IAT conversion dispatch (input fef025d0; gate 0x17448F),,,{},{'Sensor Scaling': 1},{'Sensor Scaling': 1}
+0x0830DE,Sensor: IAT fixed-value substitution (0x174490 -> fef02678 when FUN_00036C50),,,{},{},{'Sensor Scaling': 1}
+0x0830FE,Sensor: IAT conversion dispatch variant,,,{},{},{'Sensor Scaling': 1}
 0x083140,,,,{},{},{}
 0x083184,flag getter 0xFEBF6358 bit0 (HO2),HO2 / Closed Loop,,{},{},{}
 0x0831B8,,,,{},{},{}
@@ -1571,7 +1571,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x084A6C,,,,{},{},{}
 0x084C06,,,,{},{},{}
 0x084CD0,,,,{},{},{}
-0x084DC0,,,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 16}
+0x084DC0,Sensor: gear-position decode/scaling,,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 16}
 0x0850B6,,,,{},{},{'Fuel': 1}
 0x0850E0,,,,{},{},{'Fuel': 1}
 0x0851FA,,,,{},{},{'Fuel': 1}
@@ -1605,16 +1605,16 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x08680C,,,,{},{},{}
 0x086872,Wheel-speed lean correction front (curves 0x1730D0/0x1730E4 by lean 0xFEBF6430; -> fef0271a/c),,Traction Control,{},{'Sensors': 3},{'Sensor Scaling': 3}
 0x086928,Wheel-speed lean correction rear (curve 0x1730F8 by lean 0xFEBF6430; -> fef0261c/a),,Traction Control,{},{'Sensors': 1},{'Sensor Scaling': 2}
-0x0869C8,,,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 2}
+0x0869C8,Sensor: speed computation (RPM fef02622; by channel),,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 2}
 0x086AAC,,,,{},{},{}
-0x086B4E,,,,{},{},{'Sensor Scaling': 1}
+0x086B4E,Sensor: vehicle-speed scaling (speed 0xFEBF63F0 -> fef02624; const 0x17437A),,,{},{},{'Sensor Scaling': 1}
 0x086C52,,,,{},{},{}
-0x086CF0,Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; -> fef02724,,Traction Control,{},{'Sensors': 2},{'Sensor Scaling': 2}
+0x086CF0,Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; -> fef02724 and fef02626),,Traction Control,{},{'Sensors': 2},{'Sensor Scaling': 2}
 0x086DE0,,,,{},{},{}
 0x086E94,,,,{},{},{}
 0x086F14,,,,{},{},{}
-0x086F80,,,,{},{},{'Sensor Scaling': 2}
-0x086FFA,,,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 3}
+0x086F80,Sensor: gear-ratio-from-speed computation (speed 0xFEBF63F0 x RPM; consts 0x17437C/7E),,,{},{},{'Sensor Scaling': 2}
+0x086FFA,Sensor: scaling computation (const 0x17438A; input 0xFEBF63FC; fef02728),,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 3}
 0x0870C8,,,,{},{},{}
 0x0871B0,,,,{},{},{}
 0x08725A,,,,{},{},{}
@@ -1660,7 +1660,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x089F1C,,,,{},{},{'Quickshifter': 1}
 0x089F88,,,,{},{},{}
 0x08A08A,,,,{},{},{}
-0x08A118,,,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
+0x08A118,IMU: lean x wheel-speed map lookup (map 0x1731BC Helper 1),,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
 0x08A1B2,rider-aids/TC master enable flag getter (0xFEBF6526 bit0),Traction Control,,{},{},{}
 0x08A240,,,,{},{},{}
 0x08A298,,,,{},{},{}

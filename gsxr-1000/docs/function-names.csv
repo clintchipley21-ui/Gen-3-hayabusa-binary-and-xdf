@@ -98,7 +98,7 @@ address,name,subsystem,confidence,evidence
 0x0554AA,TC: ignition-retard band selector (TC Ignition Retard table 0x168DF0 banded by 0xFEBF6116),Traction Control,MEDIUM,decompile 0x554AA + map 0x168DF0 = TC Ignition Retard Band 1
 0x086872,Wheel-speed lean correction front (curves 0x1730D0/0x1730E4 by lean 0xFEBF6430; -> fef0271a/c),IMU / Wheel Speed,MEDIUM,decompile 0x86872 + maps 0x1730D0 Wheel Speed Lean Correction B / 0x1730E4 IMU Lean Angle Cal A
 0x086928,Wheel-speed lean correction rear (curve 0x1730F8 by lean 0xFEBF6430; -> fef0261c/a),IMU / Wheel Speed,MEDIUM,decompile 0x86928 + map 0x1730F8 = Wheel Speed Lean Correction A
-0x086CF0,Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; -> fef02724, fef02626),IMU / Wheel Speed,MEDIUM,decompile 0x86CF0 + map 0x17310C = Gear Ratio Table
+0x086CF0,Gear-ratio lookup (Gear Ratio Table 0x17310C by gear; -> fef02724 and fef02626),IMU / Wheel Speed,MEDIUM,decompile 0x86CF0 + map 0x17310C = Gear Ratio Table
 0x08A1B2,rider-aids/TC master enable flag getter (0xFEBF6526 bit0),Traction Control,MEDIUM,decompile 0x8A1B2 (queried by anti-lift/TC/launch controllers)
 0x029E0A,QS state-flag setter 0xFEBF5E6E bit2,Quickshifter,MEDIUM,decompile 0x29E0A
 0x029E26,QS state-flag setter 0xFEBF5E6E bit3,Quickshifter,MEDIUM,decompile 0x29E26
@@ -240,3 +240,52 @@ address,name,subsystem,confidence,evidence
 0x08F678,ETV monitor: computation stage,Throttle By Wire,LOW,decompile 0x8F678
 0x095892,ETV monitor: fault-flag combiner B (sensor vs 0x19EBAE),Throttle By Wire,MEDIUM,decompile 0x95892
 0x095AA6,ETV monitor: fault-flag combiner A (sensor vs 0x19EBAC),Throttle By Wire,MEDIUM,decompile 0x95AA6
+0x052A78,Ignition: RPM-threshold check (map 0x157CAC Correction-14 vs RPM),Ignition,MEDIUM,decompile 0x52A78
+0x053792,Ignition Transient: counter-limit lookup (map 0x1578AC Correction-3 vs RPM),Ignition,MEDIUM,decompile 0x53792
+0x053822,Ignition Transient: decay/ECT-factor stage (maps 0x15783C decay + 0x1577F8 ECT factor),Ignition,MEDIUM,decompile 0x53822
+0x0538FA,Ignition Transient: one-shot correction (target map 0x157850 TP x RPM; rate curves 0x157C90/0x157AD4),Ignition,HIGH,decompile 0x538FA
+0x054792,Ignition: curve reader (map 0x167D94; gear),Ignition,LOW,decompile 0x54792
+0x0557BA,Ignition: per-cylinder dwell/output select (by channel),Ignition,LOW,decompile 0x557BA
+0x0561D6,Ignition: gear-mode branch selector,Ignition,LOW,decompile 0x561D6
+0x056264,Ignition: ECT-factor stage,Ignition,LOW,decompile 0x56264
+0x05657E,Ignition: dwell lookup (maps 0x167A44 main / 0x167A60 alt - Dwell vs Battery x RPM),Ignition,HIGH,decompile 0x5657E
+0x057036,Ignition: RPM-window flag (thresholds 0x17013E/0x170144 vs RPM; flags fef010f1),Ignition,MEDIUM,decompile 0x57036
+0x057710,Ignition: IAT-weight lookup (map 0x167A30 Correction-44 by IAT -> fef0110e),Ignition,HIGH,decompile 0x57710
+0x057744,Ignition: gear/RPM trim stage,Ignition,LOW,decompile 0x57744
+0x057AB2,Ignition: gear trim stage,Ignition,LOW,decompile 0x57AB2
+0x05803A,Ignition: per-cylinder output (by channel),Ignition,LOW,decompile 0x5803A
+0x0585FE,Ignition: ride-mode ECT-retard select (maps 0x167794/7A8/7BC/7D0 Mode A-D by gear),Ignition,HIGH,decompile 0x585FE
+0x0588F6,Ignition: per-cylinder computation (by channel),Ignition,LOW,decompile 0x588F6
+0x058A4C,Ignition: per-cylinder computation (by channel),Ignition,LOW,decompile 0x58A4C
+0x058E68,Ignition: throttle-threshold select (maps 0x167898/8C0/8E8/910 Mode A-D by gear),Ignition,HIGH,decompile 0x58E68
+0x058ECA,Ignition: second-threshold select (maps 0x1678AC/8D4/8FC/924 Mode A-D by gear),Ignition,HIGH,decompile 0x58ECA
+0x05903A,Ignition: ECT ramp-target lookup (map 0x167988 Correction-38 by ECT),Ignition,HIGH,decompile 0x5903A
+0x05920C,Ignition: Trim-B enable-weight lookup (map 0x167884 by ECT),Ignition,HIGH,decompile 0x5920C
+0x0593A6,Ignition: afterstart correction lookup (maps 0x1679CC correction + 0x1679B8 hold-time by ECT),Ignition,HIGH,decompile 0x593A6
+0x059634,Ignition: Trim-A map select (maps 0x167A7C/AB4/AD0 by gear),Ignition,HIGH,decompile 0x59634
+0x0596A6,Ignition: Trim-C map select (maps 0x167B24/B40/B5C by gear),Ignition,HIGH,decompile 0x596A6
+0x0596E6,Ignition: Trim-B map select (maps 0x167AEC/B08; gated by FUN_00083AE4),Ignition,HIGH,decompile 0x596E6
+0x05971A,Ignition: Trim-D map select (maps 0x167B78/B94/BB0/BCC by gear),Ignition,HIGH,decompile 0x5971A
+0x05976E,Ignition: advance-timing per-cylinder (map 0x167BE8 Advance Timing Cyl 1; mode 0x17022C),Ignition,HIGH,decompile 0x5976E
+0x029934,IMU pitch-rate gain lookup (curve 0x1731A8 by fef0094E),Sensor Scaling,MEDIUM,decompile 0x29934
+0x02CB26,Sensor: gear-ratio-squared scaling (fef02626^2 x consts 0x154D0E/10/12/18),Sensor Scaling,MEDIUM,decompile 0x2CB26
+0x053224,Sensor: ECT source select (fixed 0x174476 or live ECT 0xFEBF6440 -> 0xFEBF60C0),Sensor Scaling,MEDIUM,decompile 0x53224
+0x05A7A8,Sensor: fixed-ECT substitution init (consts 0x1742F6/0x174476 -> fef011ce/d0/d9),Sensor Scaling,LOW,decompile 0x5A7A8
+0x05A7F8,Sensor: fixed-ECT substitution variant,Sensor Scaling,LOW,decompile 0x5A7F8
+0x06E150,Sensor: scaling computation stage,Sensor Scaling,LOW,decompile 0x6E150
+0x07AF2C,Sensor: ADC conversion fef0257C -> fef026C0 (map 0x173008),Sensor Scaling,HIGH,decompile 0x7AF2C
+0x07AFB4,Sensor: conversion A (gated by 0x174565; fixed 0x174566 -> fef02676),Sensor Scaling,MEDIUM,decompile 0x7AFB4
+0x07AFEA,Sensor: conversion B (gated by 0x174565; fixed 0x174566 -> fef02676),Sensor Scaling,MEDIUM,decompile 0x7AFEA
+0x082DBE,Sensor: ECT ADC->degC conversion (maps 0x172FA4 main / 0x172FB8 alt),Sensor Scaling,HIGH,decompile 0x82DBE
+0x082E1C,Sensor: ECT conversion stage,Sensor Scaling,MEDIUM,decompile 0x82E1C
+0x082F20,Sensor: ECT fixed-value substitution (0x174476 -> 0xFEBF6441 when FUN_00036C34),Sensor Scaling,MEDIUM,decompile 0x82F20
+0x083014,Sensor: IAT ADC->degC conversion (map 0x173094),Sensor Scaling,HIGH,decompile 0x83014
+0x083094,Sensor: IAT conversion dispatch (input fef025d0; gate 0x17448F),Sensor Scaling,MEDIUM,decompile 0x83094
+0x0830DE,Sensor: IAT fixed-value substitution (0x174490 -> fef02678 when FUN_00036C50),Sensor Scaling,MEDIUM,decompile 0x830DE
+0x0830FE,Sensor: IAT conversion dispatch variant,Sensor Scaling,MEDIUM,decompile 0x830FE
+0x084DC0,Sensor: gear-position decode/scaling,Sensor Scaling,LOW,decompile 0x84DC0
+0x0869C8,Sensor: speed computation (RPM fef02622; by channel),Sensor Scaling,LOW,decompile 0x869C8
+0x086B4E,Sensor: vehicle-speed scaling (speed 0xFEBF63F0 -> fef02624; const 0x17437A),Sensor Scaling,MEDIUM,decompile 0x86B4E
+0x086F80,Sensor: gear-ratio-from-speed computation (speed 0xFEBF63F0 x RPM; consts 0x17437C/7E),Sensor Scaling,MEDIUM,decompile 0x86F80
+0x086FFA,Sensor: scaling computation (const 0x17438A; input 0xFEBF63FC; fef02728),Sensor Scaling,LOW,decompile 0x86FFA
+0x08A118,IMU: lean x wheel-speed map lookup (map 0x1731BC Helper 1),Sensor Scaling,MEDIUM,decompile 0x8A118
