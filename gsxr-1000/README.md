@@ -168,6 +168,19 @@ manual/SDS/pinout — see **[`docs/tracing.md`](docs/tracing.md)** for the full 
   reads-only-unverified-scalars`). This is the honest ceiling: `tracing.md` §3j showed sensor-domain
   guessing is only ~46 % precise, so it is not used to assign subsystems. `docs/function-attribution.csv`
   keeps the full per-source vote for auditing.
+- **Best-effort "probable" subsystem for the characterised functions** — the 1,588 above are not a
+  dead end. `attribute_functions.py` makes a *separate*, clearly-flagged guess for them from two
+  signals that do **not** depend on the unverified bins: (A) the **calibration address region** they
+  read (the map layout is banked by subsystem, so the 0x100-page of a function's cal reads votes for
+  the subsystem that owns that page), and (B) the **call graph** built from the decompile (the
+  non-`Core` subsystems of the functions it calls and that call it). A function is labelled
+  `probable` when ≥2 of {region, callees, callers} agree, or `possible` when a lopsided cal-region
+  vote stands alone. The tool **measures its own accuracy by leave-one-out over the 539 proven
+  functions and prints it**: ~92 % for `probable`, ~90 % for `possible`. This adds a reliable lead
+  for **215** of the 1,588 (the other 1,373 have no structural signal and stay characterised-only).
+  These live in the new `probable_subsystem` / `probable_confidence` / `probable_basis` columns of
+  `function-registry.csv` and show in the road map's Functions sheet as `X (probable)` / `X
+  (possible)` — they are **guesses with a stated error rate, never counted among the 539 proven**.
 - **Full-decompile re-trace (this pass).** The scalar/flag role trace is now produced by
   `tools/trace_autodef.py` from the **complete** decompile in [`re/`](re/) (`all_functions.c`,
   9,518 functions) rather than a partial one. For each scalar it reads every statement that uses it

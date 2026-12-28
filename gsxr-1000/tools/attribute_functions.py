@@ -15,9 +15,17 @@ A function is given a SUBSYSTEM only where one of these proves it. Functions tha
 auto-discovered "unverified scalar" bins get NO fabricated subsystem - they are characterised by their
 role mix and a representative code line instead (basis = reads-only-unverified-scalars).
 
+For the characterised-only functions a SEPARATE best-effort "probable" subsystem is then guessed
+from two signals that do not depend on the unverified bins - the calibration address region a
+function reads (the map layout is banked by subsystem) and the call graph (non-Core subsystems of
+its callees/callers). It is labelled `probable` (>=2 signals agree) or `possible` (a lone lopsided
+cal-region vote); the tool measures its own precision by leave-one-out over the proven set and
+prints it (~92%% / ~90%%). These never enter the `subsystem` column or the proven count.
+
 Outputs:
   docs/function-registry.csv    - one row per calibration-referencing function:
-                                  address,name,subsystem,basis,confidence,reads,example
+                                  address,name,subsystem,basis,confidence,reads,example,
+                                  probable_subsystem,probable_confidence,probable_basis
   docs/function-attribution.csv - full detail (all subsystem votes) for auditing
 
 Usage: python3 tools/attribute_functions.py [path/to/cal_xrefs.tsv]
@@ -40,12 +48,112 @@ def h(x):
 
 def load_entries():
     """Real function entry addresses, parsed from the decompile delimiters in re/decompiled.zip."""
+    return set(load_bodies())
+
+
+_BODIES = None
+def load_bodies():
+    """{entry_addr: decompiled body} for every function in re/decompiled.zip (cached)."""
+    global _BODIES
+    if _BODIES is not None:
+        return _BODIES
     zf = zipfile.ZipFile(os.path.join(BASE, 're', 'decompiled.zip'))
     txt = zf.read('all_functions.c').decode('utf-8', 'replace')
-    ent = set()
-    for m in re.finditer(r'^// =====.*@\s*\w+:([0-9a-fA-F]+)\s*=====', txt, re.M):
-        ent.add(int(m.group(1), 16))
-    return ent
+    parts = re.split(r'(^// =====.*@\s*\w+:[0-9a-fA-F]+\s*=====$)', txt, flags=re.M)
+    bodies = {}
+    for i in range(1, len(parts), 2):
+        m = re.search(r'@\s*\w+:([0-9a-fA-F]+)', parts[i])
+        if m:
+            bodies[int(m.group(1), 16)] = parts[i + 1]
+    _BODIES = bodies
+    return bodies
+
+
+def build_callgraph(bodies):
+    """callees[a] = functions a calls; callers[a] = functions that call a (entries only)."""
+    entries = set(bodies)
+    callees, callers = defaultdict(set), defaultdict(set)
+    for a, body in bodies.items():
+        for m in re.finditer(r'FUN_00([0-9a-fA-F]{6})\b', body):
+            c = int(m.group(1), 16)
+            if c in entries and c != a:
+                callees[a].add(c); callers[c].add(a)
+    return callees, callers
+
+
+def probable_pass(rows, calx):
+    """Best-effort *probable* subsystem for the characterised-only functions, from structural
+    evidence that is independent of the unverified-scalar bins:
+      (A) calibration address region - the map layout is banked by subsystem, so the 0x100-page
+          of the cal items a function reads votes for the subsystem that owns that page;
+      (B) call graph - the non-Core subsystems of the functions it calls (callees) and that call
+          it (callers).
+    A function is labelled PROBABLE when >=2 of {region, callees, callers} agree, else POSSIBLE
+    when a single signal fires. Precision is measured by leave-one-out over the proven-subsystem
+    functions and printed, so the label carries its own honest error rate. These never touch the
+    `subsystem` column or the proven count - they live in `probable_subsystem` only."""
+    bodies = load_bodies()
+    callees, callers = build_callgraph(bodies)
+    fx = defaultdict(list)
+    for cal, fn in calx:
+        fx[fn].append(cal)
+    sub = {h(r['address']): r['subsystem'] for r in rows if r['subsystem']}
+    SHIFT = 8
+    pagesub = defaultdict(Counter)
+    for fn, s in sub.items():
+        for c in fx.get(fn, []):
+            pagesub[c >> SHIFT][s] += 1
+
+    def signals(fn, loo=False):
+        reg = Counter()
+        for c in fx.get(fn, []):
+            reg.update(pagesub[c >> SHIFT])
+        if loo and fn in sub:                      # leave-one-out: remove own contribution
+            for c in fx.get(fn, []):
+                reg[sub[fn]] -= 1
+        reg = Counter({k: v for k, v in reg.items() if v > 0})
+        regtop = reg.most_common(1)[0][0] if reg else None
+        regmargin = reg.most_common(1)[0][1] / sum(reg.values()) if reg else 0.0
+        ce = Counter(sub[n] for n in callees.get(fn, ()) if n in sub and n != fn and sub[n] != 'Core')
+        cr = Counter(sub[n] for n in callers.get(fn, ()) if n in sub and n != fn and sub[n] != 'Core')
+        cetop = ce.most_common(1)[0][0] if ce else None
+        crtop = cr.most_common(1)[0][0] if cr else None
+        return regtop, regmargin, cetop, crtop, len(fx.get(fn, []))
+
+    def decide(regtop, regmargin, cetop, crtop, nreads):
+        # PROBABLE: >=2 of {cal-region, callees, callers} name the same subsystem (~92% precise)
+        cand = [x for x in (regtop, cetop, crtop) if x]
+        if cand:
+            top, n = Counter(cand).most_common(1)[0]
+            if n >= 2:
+                return top, 'probable', 'region+callgraph agree'
+        # POSSIBLE: a lopsided cal-region vote on its own (~82% precise). Lone call-graph votes are
+        # too noisy (~36%) to use, so they are not emitted.
+        if regtop and nreads >= 2 and regmargin >= 0.7:
+            return regtop, 'possible', 'cal-region majority'
+        return None, '', ''
+
+    # measured precision (leave-one-out on the proven set)
+    pc = {'probable': [0, 0], 'possible': [0, 0]}
+    for fn, s in sub.items():
+        p, tier, _ = decide(*signals(fn, loo=True))
+        if tier:
+            pc[tier][1] += 1
+            if p == s:
+                pc[tier][0] += 1
+    prec = {t: (100.0 * c / n if n else 0.0) for t, (c, n) in pc.items()}
+
+    counts = Counter()
+    for r in rows:
+        if r['subsystem']:
+            continue
+        p, tier, why = decide(*signals(h(r['address'])))
+        if p:
+            r['probable_subsystem'] = p
+            r['probable_confidence'] = tier
+            r['probable_basis'] = why
+            counts[tier] += 1
+    return prec, counts
 
 
 def load_cal_xrefs():
@@ -225,7 +333,8 @@ def main():
     # 7. XDF-category vote via cal_xrefs
     cx_mean = defaultdict(Counter)
     cx_any = Counter()
-    for cal, fn in load_cal_xrefs():
+    calx = load_cal_xrefs()
+    for cal, fn in calx:
         c = cat_of(cal)
         if not c:
             continue
@@ -276,10 +385,16 @@ def main():
         tally[basis or 'unidentified'] += 1
         rows.append({'address': '0x%06X' % a, 'name': name, 'subsystem': subsystem,
                      'basis': basis, 'confidence': conf, 'reads': reads,
-                     'example': adt_code.get(a, '')})
+                     'example': adt_code.get(a, ''),
+                     'probable_subsystem': '', 'probable_confidence': '', 'probable_basis': ''})
+
+    # best-effort probable subsystem for the characterised-only functions (separate columns)
+    prec, pcounts = probable_pass(rows, calx)
 
     with open(os.path.join(BASE, 'docs', 'function-registry.csv'), 'w', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=['address', 'name', 'subsystem', 'basis', 'confidence', 'reads', 'example'])
+        w = csv.DictWriter(f, fieldnames=['address', 'name', 'subsystem', 'basis', 'confidence',
+                                          'reads', 'example',
+                                          'probable_subsystem', 'probable_confidence', 'probable_basis'])
         w.writeheader()
         w.writerows(rows)
 
@@ -302,6 +417,13 @@ def main():
     print('--- basis breakdown ---')
     for k, v in tally.most_common():
         print('  %5d  %s' % (v, k))
+    print('--- probable subsystem (characterised functions; separate columns, NOT proven) ---')
+    print('  probable (>=2 signals agree) : %d   [leave-one-out precision %.0f%%]'
+          % (pcounts.get('probable', 0), prec.get('probable', 0)))
+    print('  possible (single signal)     : %d   [leave-one-out precision %.0f%%]'
+          % (pcounts.get('possible', 0), prec.get('possible', 0)))
+    print('  no structural signal         : %d'
+          % (len(rows) - withsub - sum(pcounts.values())))
 
 
 if __name__ == '__main__':

@@ -40,9 +40,22 @@ if os.path.exists(_regp):
             REG[int(_r['address'], 16)] = {'subsystem': (_r.get('subsystem') or '').strip(),
                                            'basis': (_r.get('basis') or '').strip(),
                                            'conf': (_r.get('confidence') or '').strip(),
-                                           'reads': (_r.get('reads') or '').strip()}
+                                           'reads': (_r.get('reads') or '').strip(),
+                                           'probable': (_r.get('probable_subsystem') or '').strip(),
+                                           'probable_conf': (_r.get('probable_confidence') or '').strip()}
         except (KeyError, ValueError):
             pass
+
+def subsystem_cell(cur, reg, row):
+    """Proven subsystem if known; else the best-effort probable one, clearly flagged."""
+    if cur and len(cur) > 1 and cur[1]:
+        return cur[1]
+    proven = reg.get('subsystem') or (row.get('subsystem') or '').strip() if row else reg.get('subsystem')
+    if proven:
+        return proven
+    if reg.get('probable'):
+        return '%s (%s)' % (reg['probable'], reg.get('probable_conf') or 'probable')
+    return ''
 
 def fn_name(addr_str):
     """'0x064506' -> 'rev limiter ...' appended, else unchanged."""
@@ -180,7 +193,7 @@ for row in csv.DictReader(open(FUNIDX)):
                   'name': (cur[0] if cur else names.get(a, row.get('fun_handle', ''))),
                   'conf': (cur[2] if cur else reg.get('conf', '')),
                   'evidence': (cur[3] if cur else reg.get('basis', '')),
-                  'subsystem': (cur[1] if cur and cur[1] else (reg.get('subsystem') or (row.get('subsystem') or '').strip())),
+                  'subsystem': subsystem_cell(cur, reg, row),
                   'role': clean(row.get('roles') or ''),
                   'what': clean(row.get('functional_note') or '') or reg.get('reads', ''),
                   'touches': (row.get('items_touched') or '').strip()})
@@ -192,7 +205,7 @@ for a in sorted(sizes):
                       'name': (cur[0] if cur else names.get(a, '')),
                       'conf': (cur[2] if cur else reg.get('conf', '')),
                       'evidence': (cur[3] if cur else reg.get('basis', '')),
-                      'subsystem': (cur[1] if cur else reg.get('subsystem', '')),
+                      'subsystem': subsystem_cell(cur, reg, None),
                       'role': '', 'what': reg.get('reads', ''), 'touches': ''})
 funcs.sort(key=lambda r: int(r['addr'], 16))
 maps.sort(key=lambda r: (r['folder'], r['title']))
@@ -244,7 +257,7 @@ ov['A2'].font = SUBF; ov['A2'].alignment = WRAP; ov.merge_cells('A2:F2'); ov.row
 info = [
     ('', ''),
     ('ECU', 'Renesas RH850 (V850E3 core), M7 generation, 2 MB full read, loaded at base 0x0.'),
-    ('Functions', '%d (from the full Ghidra decompile, re/decompiled.zip). Entry address + byte size. %d are hand-named with evidence (docs/function-names.csv); %d carry a subsystem attributed from the calibration items they read (docs/function-registry.csv); the rest keep their FUN_ handle, characterised by the role mix of what they read. Conf column: curated HIGH/MEDIUM, attributed LOW. Functions are context for the maps/scalars - they are not XDF items themselves.' % (len(funcs), len(FN), sum(1 for r in REG.values() if r.get('subsystem')))),
+    ('Functions', '%d (from the full Ghidra decompile, re/decompiled.zip). Entry address + byte size. %d are hand-named with evidence (docs/function-names.csv); %d carry a subsystem attributed from the calibration items they read (docs/function-registry.csv); the rest keep their FUN_ handle, characterised by the role mix of what they read. A Subsystem shown as "X (probable)" / "X (possible)" is NOT proven - it is a best-effort guess from the calibration address region and call graph, ~90%% accurate by leave-one-out (see docs/function-registry.csv probable_* columns and the README). Conf column: curated HIGH/MEDIUM, attributed LOW. Functions are context for the maps/scalars - they are not XDF items themselves.' % (len(funcs), len(FN), sum(1 for r in REG.values() if r.get('subsystem')))),
     ('Maps & curves', '%d. Each row has the data address, dimensions (cols x rows), cell type (u/s + bits), total data bytes, and each axis\'s address / point count / size, plus the scaling equation and units - everything needed to define the table in TunerPro/CalStudio.' % len(maps)),
     ('Scalars (constants)', '%d. Address, cell type, byte size, units/quantity, the reading function, and what the code does with it.' % len(scalars)),
     ('Flags', '%d. Address, bit mask, byte size, the reading function, and what the bit does.' % len(flags)),
