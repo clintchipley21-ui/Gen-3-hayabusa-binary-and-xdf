@@ -52096,12 +52096,11 @@ Confidence MEDIUM. @0x1825F0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20393" flags="0x0">
     <title>Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #1</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 STOCK (SD-v4.1): 33345 raw (raw 33345 / 0x8241).
-Confidence LOW. @0x1825F2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1825F2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1825F2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -52114,12 +52113,11 @@ Confidence LOW. @0x1825F2 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20394" flags="0x0">
     <title>Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #2</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 STOCK (SD-v4.1): 16912 raw (raw 16912 / 0x4210).
-Confidence LOW. @0x1825F4 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1825F4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1825F4" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -52132,12 +52130,11 @@ Confidence LOW. @0x1825F4 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20395" flags="0x0">
     <title>Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #3</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 STOCK (SD-v4.1): 8456 raw (raw 8456 / 0x2108).
-Confidence LOW. @0x1825F6 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1825F6 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1825F6" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -52150,12 +52147,11 @@ Confidence LOW. @0x1825F6 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20396" flags="0x0">
     <title>Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #4</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 STOCK (SD-v4.1): 4228 raw (raw 4228 / 0x1084).
-Confidence LOW. @0x1825F8 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1825F8 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1825F8" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -53577,12 +53573,11 @@ Confidence HIGH. @0x1826E1 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203E8" flags="0x0">
     <title>Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #13</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 STOCK (SD-v4.1): 10 raw (raw 10 / 0xA).
-Confidence LOW. @0x1826E2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1826E2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826E2" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -53595,12 +53590,11 @@ Confidence LOW. @0x1826E2 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203E9" flags="0x0">
     <title>Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #14</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 STOCK (SD-v4.1): 10 raw (raw 10 / 0xA).
-Confidence LOW. @0x1826E3 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1826E3 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826E3" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -53613,12 +53607,11 @@ Confidence LOW. @0x1826E3 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203EA" flags="0x0">
     <title>Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #15</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 STOCK (SD-v4.1): 10 raw (raw 10 / 0xA).
-Confidence LOW. @0x1826E4 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1826E4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826E4" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -53631,12 +53624,11 @@ Confidence LOW. @0x1826E4 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203EB" flags="0x0">
     <title>Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #16</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 STOCK (SD-v4.1): 10 raw (raw 10 / 0xA).
-Confidence LOW. @0x1826E5 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1826E5 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826E5" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57331,12 +57323,11 @@ Confidence LOW. @0x18B789 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204C2" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #1</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B78A - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B78A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B78A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57349,12 +57340,11 @@ Confidence LOW. @0x18B78A - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204C3" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #2</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B78B - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B78B - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B78B" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57367,12 +57357,11 @@ Confidence LOW. @0x18B78B - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204C4" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #3</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B78C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B78C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B78C" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57385,12 +57374,11 @@ Confidence LOW. @0x18B78C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204C5" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #4</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B78D - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B78D - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B78D" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57403,12 +57391,11 @@ Confidence LOW. @0x18B78D - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204C6" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #5</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B78E - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B78E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B78E" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57421,12 +57408,11 @@ Confidence LOW. @0x18B78E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204C7" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #6</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B78F - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B78F - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B78F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57439,12 +57425,11 @@ Confidence LOW. @0x18B78F - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204C8" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #7</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B790 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B790 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B790" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57457,12 +57442,11 @@ Confidence LOW. @0x18B790 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204C9" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #8</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B791 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B791 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B791" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57475,12 +57459,11 @@ Confidence LOW. @0x18B791 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204CA" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #9</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B792 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B792 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B792" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57493,12 +57476,11 @@ Confidence LOW. @0x18B792 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204CB" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #10</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B793 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B793 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B793" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57511,12 +57493,11 @@ Confidence LOW. @0x18B793 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204CC" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #11</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B794 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B794 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B794" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57529,12 +57510,11 @@ Confidence LOW. @0x18B794 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204CD" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #12</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B795 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B795 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B795" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57547,12 +57527,11 @@ Confidence LOW. @0x18B795 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204CE" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #13</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B796 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B796 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B796" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57565,12 +57544,11 @@ Confidence LOW. @0x18B796 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204CF" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #14</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B797 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B797 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B797" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57583,12 +57561,11 @@ Confidence LOW. @0x18B797 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D0" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #15</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B798 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B798 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B798" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57601,12 +57578,11 @@ Confidence LOW. @0x18B798 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D1" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #16</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B799 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B799 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B799" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57619,12 +57595,11 @@ Confidence LOW. @0x18B799 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D2" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #17</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B79A - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B79A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B79A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57637,12 +57612,11 @@ Confidence LOW. @0x18B79A - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D3" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #18</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B79B - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B79B - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B79B" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57655,12 +57629,11 @@ Confidence LOW. @0x18B79B - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D4" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #19</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B79C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B79C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B79C" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57673,12 +57646,11 @@ Confidence LOW. @0x18B79C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D5" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #20</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B79D - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B79D - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B79D" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57691,12 +57663,11 @@ Confidence LOW. @0x18B79D - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D6" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #21</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B79E - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B79E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B79E" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57709,12 +57680,11 @@ Confidence LOW. @0x18B79E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D7" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #22</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B79F - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B79F - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B79F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57727,12 +57697,11 @@ Confidence LOW. @0x18B79F - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D8" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #23</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B7A0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A0" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57745,12 +57714,11 @@ Confidence LOW. @0x18B7A0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204D9" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #24</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B7A1 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A1 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A1" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57763,12 +57731,11 @@ Confidence LOW. @0x18B7A1 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204DA" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #25</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B7A2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A2" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57781,12 +57748,11 @@ Confidence LOW. @0x18B7A2 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204DB" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #26</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B7A3 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A3 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A3" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57799,12 +57765,11 @@ Confidence LOW. @0x18B7A3 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204DC" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #27</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B7A4 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A4" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57817,12 +57782,11 @@ Confidence LOW. @0x18B7A4 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204DD" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #28</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B7A5 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A5 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A5" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57835,12 +57799,11 @@ Confidence LOW. @0x18B7A5 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204DE" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #29</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B7A6 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A6 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A6" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57853,12 +57816,11 @@ Confidence LOW. @0x18B7A6 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204DF" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #30</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B7A7 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A7 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A7" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57871,12 +57833,11 @@ Confidence LOW. @0x18B7A7 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204E0" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #31</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18B7A8 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A8 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A8" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -57889,12 +57850,11 @@ Confidence LOW. @0x18B7A8 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x204E1" flags="0x0">
     <title>Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #32</title>
-    <description>Read by ignition-output per-cylinder; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ignition-output per-cylinder (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3.
 STOCK (SD-v4.1): 3 raw (raw 3 / 0x3).
-Confidence LOW. @0x18B7A9 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B7A9 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7A9" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60711,12 +60671,11 @@ Confidence HIGH. @0x18C531 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20583" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Option Table parameter #1</title>
-    <description>Read by Ride Mode reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -&gt; index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM.
 STOCK (SD-v4.1): 1624728 raw (raw 1624728 / 0x18CA98).
-Confidence LOW. @0x18CBA4 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18CBA4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18CBA4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60729,12 +60688,11 @@ Confidence LOW. @0x18CBA4 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20584" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Option Table parameter #2</title>
-    <description>Read by Ride Mode reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -&gt; index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM.
 STOCK (SD-v4.1): 1624768 raw (raw 1624768 / 0x18CAC0).
-Confidence LOW. @0x18CBA8 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18CBA8 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18CBA8" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60747,12 +60705,11 @@ Confidence LOW. @0x18CBA8 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20585" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Option Table parameter #3</title>
-    <description>Read by Ride Mode reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -&gt; index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM.
 STOCK (SD-v4.1): 1624808 raw (raw 1624808 / 0x18CAE8).
-Confidence LOW. @0x18CBAC - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18CBAC - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18CBAC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60765,12 +60722,11 @@ Confidence LOW. @0x18CBAC - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20586" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Option Table parameter #4</title>
-    <description>Read by Ride Mode reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -&gt; index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM.
 STOCK (SD-v4.1): 1624848 raw (raw 1624848 / 0x18CB10).
-Confidence LOW. @0x18CBB0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18CBB0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18CBB0" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60783,12 +60739,11 @@ Confidence LOW. @0x18CBB0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20587" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Option Table parameter #5</title>
-    <description>Read by Ride Mode reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -&gt; index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM.
 STOCK (SD-v4.1): 1624888 raw (raw 1624888 / 0x18CB38).
-Confidence LOW. @0x18CBB4 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18CBB4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18CBB4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60801,12 +60756,11 @@ Confidence LOW. @0x18CBB4 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20588" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Option Table parameter #6</title>
-    <description>Read by Ride Mode reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -&gt; index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM.
 STOCK (SD-v4.1): 1624928 raw (raw 1624928 / 0x18CB60).
-Confidence LOW. @0x18CBB8 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18CBB8 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18CBB8" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60819,12 +60773,11 @@ Confidence LOW. @0x18CBB8 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20589" flags="0x0">
     <title>Ride Mode Presets :: Ride-Mode Option Table parameter #7</title>
-    <description>Read by Ride Mode reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -&gt; index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM.
 STOCK (SD-v4.1): 1624968 raw (raw 1624968 / 0x18CB88).
-Confidence LOW. @0x18CBBC - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18CBBC - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="19" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18CBBC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66719,12 +66672,11 @@ Confidence MEDIUM. @0x18EF88 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206DE" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #1</title>
-    <description>Read by Sensors / Ride Mode / Comms reader, Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 STOCK (SD-v4.1): 13894 raw (raw 13894 / 0x3646).
-Confidence LOW. @0x18EF8A - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EF8A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF8A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66737,12 +66689,11 @@ Confidence LOW. @0x18EF8A - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206DF" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #2</title>
-    <description>Read by Sensors / Ride Mode / Comms reader, Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 STOCK (SD-v4.1): 16646 raw (raw 16646 / 0x4106).
-Confidence LOW. @0x18EF8C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EF8C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF8C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66840,12 +66791,11 @@ Confidence HIGH. @0x18EF96 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206E5" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #8</title>
-    <description>Read by Sensors / Ride Mode / Comms reader, Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 STOCK (SD-v4.1): 34079 raw (raw 34079 / 0x851F).
-Confidence LOW. @0x18EF98 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EF98 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF98" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66858,12 +66808,11 @@ Confidence LOW. @0x18EF98 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206E6" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #9</title>
-    <description>Read by Sensors / Ride Mode / Comms reader, Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 STOCK (SD-v4.1): 36831 raw (raw 36831 / 0x8FDF).
-Confidence LOW. @0x18EF9A - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EF9A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF9A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66876,12 +66825,11 @@ Confidence LOW. @0x18EF9A - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206E7" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #10</title>
-    <description>Read by Sensors / Ride Mode / Comms reader, Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 STOCK (SD-v4.1): 42861 raw (raw 42861 / 0xA76D).
-Confidence LOW. @0x18EF9C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EF9C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF9C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66894,12 +66842,11 @@ Confidence LOW. @0x18EF9C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206E8" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #11</title>
-    <description>Read by Sensors / Ride Mode / Comms reader, Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 STOCK (SD-v4.1): 45613 raw (raw 45613 / 0xB22D).
-Confidence LOW. @0x18EF9E - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EF9E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF9E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66912,12 +66859,11 @@ Confidence LOW. @0x18EF9E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206E9" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #12</title>
-    <description>Read by Sensors / Ride Mode / Comms reader, Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 STOCK (SD-v4.1): 51642 raw (raw 51642 / 0xC9BA).
-Confidence LOW. @0x18EFA0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EFA0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="36" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EFA0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>

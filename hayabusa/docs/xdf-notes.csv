@@ -11218,28 +11218,28 @@ stock (5JCZSJ10 values),0x18B65C,constant,Limiters :: FUN_50E38 RPM threshold #1
 CODE FUN_50E38: if (uVar2 < uVar3) { puVar8 = &DAT_ram_00150048
 
 STOCK (5JCZSJ10): 400 RPM (raw 1024 / 0x400). ADDRESS 0x18B65C, 16-bit."
-stock (5JCZSJ10 values),0x1825F2,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4BC76; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1825F2,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4BC76 (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 33345 raw (raw 33345 / 0x8241). ADDRESS 0x1825F2, 16-bit."
-stock (5JCZSJ10 values),0x1826E2,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #13,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4BC76; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826E2,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #13,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4BC76 (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 10 raw (raw 10 / 0xA). ADDRESS 0x1826E2, 8-bit."
-stock (5JCZSJ10 values),0x1826E3,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #14,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4BC76; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826E3,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #14,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4BC76 (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 10 raw (raw 10 / 0xA). ADDRESS 0x1826E3, 8-bit."
-stock (5JCZSJ10 values),0x1826E4,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #15,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4BC76; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826E4,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #15,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4BC76 (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 10 raw (raw 10 / 0xA). ADDRESS 0x1826E4, 8-bit."
-stock (5JCZSJ10 values),0x1826E5,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #16,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4BC76; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826E5,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #16,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4BC76 (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 10 raw (raw 10 / 0xA). ADDRESS 0x1826E5, 8-bit."
-stock (5JCZSJ10 values),0x1825F4,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #2,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4BC76; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1825F4,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #2,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4BC76 (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 16912 raw (raw 16912 / 0x4210). ADDRESS 0x1825F4, 16-bit."
-stock (5JCZSJ10 values),0x1825F6,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #3,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4BC76; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1825F6,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #3,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4BC76 (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 8456 raw (raw 8456 / 0x2108). ADDRESS 0x1825F6, 16-bit."
-stock (5JCZSJ10 values),0x1825F8,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #4,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4BC76; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1825F8,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage parameter #4,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4BC76 (limiter fuel-cut). Fuel-cut pattern bytes selected per cylinder / limiter stage alongside the cut-mode bytes at 0x1826D9-0x1826E1. Leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 4228 raw (raw 4228 / 0x1084). ADDRESS 0x1825F8, 16-bit."
 stock (5JCZSJ10 values),0x1826D9,constant,Limiters :: Fuel-Cut Pattern per Cyl / Limiter Stage value written to fef012fc #5,"Limiters, Launch & Shift","TRACED (v9.3, confidence HIGH): Written directly into RAM fef012fc (initial, fallback or target value). Writer of fef012fc: FUN_4BC76 (expr).
@@ -11286,100 +11286,100 @@ stock (5JCZSJ10 values),0x154444,constant,Limiters :: Gear-Position Voltage Wind
 CODE FUN_2C8E2: LAB_ram_0002c9d6: if ((((uVar1 < uVar11) && (uVar11 < uVar2)) || ((uVar3 < uVar11 && (uVar11 < uVar4)))) || (((uVar5 < uVar11 && (uVar11 < u
 
 STOCK (5JCZSJ10): 5 raw (raw 5 / 0x5). ADDRESS 0x154444, 8-bit."
-stock (5JCZSJ10 values),0x18B78A,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B78A,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B78A, 8-bit."
-stock (5JCZSJ10 values),0x18B793,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #10,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B793,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #10,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B793, 8-bit."
-stock (5JCZSJ10 values),0x18B794,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #11,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B794,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #11,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B794, 8-bit."
-stock (5JCZSJ10 values),0x18B795,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #12,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B795,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #12,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B795, 8-bit."
-stock (5JCZSJ10 values),0x18B796,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #13,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B796,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #13,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B796, 8-bit."
-stock (5JCZSJ10 values),0x18B797,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #14,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B797,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #14,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B797, 8-bit."
-stock (5JCZSJ10 values),0x18B798,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #15,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B798,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #15,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B798, 8-bit."
-stock (5JCZSJ10 values),0x18B799,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #16,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B799,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #16,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B799, 8-bit."
-stock (5JCZSJ10 values),0x18B79A,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #17,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B79A,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #17,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B79A, 8-bit."
-stock (5JCZSJ10 values),0x18B79B,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #18,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B79B,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #18,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B79B, 8-bit."
-stock (5JCZSJ10 values),0x18B79C,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #19,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B79C,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #19,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B79C, 8-bit."
-stock (5JCZSJ10 values),0x18B78B,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #2,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B78B,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #2,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B78B, 8-bit."
-stock (5JCZSJ10 values),0x18B79D,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #20,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B79D,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #20,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B79D, 8-bit."
-stock (5JCZSJ10 values),0x18B79E,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #21,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B79E,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #21,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B79E, 8-bit."
-stock (5JCZSJ10 values),0x18B79F,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #22,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B79F,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #22,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B79F, 8-bit."
-stock (5JCZSJ10 values),0x18B7A0,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #23,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A0,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #23,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B7A0, 8-bit."
-stock (5JCZSJ10 values),0x18B7A1,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #24,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A1,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #24,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B7A1, 8-bit."
-stock (5JCZSJ10 values),0x18B7A2,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #25,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A2,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #25,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B7A2, 8-bit."
-stock (5JCZSJ10 values),0x18B7A3,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #26,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A3,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #26,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B7A3, 8-bit."
-stock (5JCZSJ10 values),0x18B7A4,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #27,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A4,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #27,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B7A4, 8-bit."
-stock (5JCZSJ10 values),0x18B7A5,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #28,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A5,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #28,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B7A5, 8-bit."
-stock (5JCZSJ10 values),0x18B7A6,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #29,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A6,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #29,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B7A6, 8-bit."
-stock (5JCZSJ10 values),0x18B78C,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #3,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B78C,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #3,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B78C, 8-bit."
-stock (5JCZSJ10 values),0x18B7A7,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #30,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A7,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #30,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B7A7, 8-bit."
-stock (5JCZSJ10 values),0x18B7A8,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #31,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A8,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #31,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B7A8, 8-bit."
-stock (5JCZSJ10 values),0x18B7A9,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #32,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7A9,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #32,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B7A9, 8-bit."
-stock (5JCZSJ10 values),0x18B78D,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #4,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B78D,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #4,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B78D, 8-bit."
-stock (5JCZSJ10 values),0x18B78E,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #5,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B78E,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #5,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B78E, 8-bit."
-stock (5JCZSJ10 values),0x18B78F,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #6,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B78F,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #6,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B78F, 8-bit."
-stock (5JCZSJ10 values),0x18B790,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #7,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B790,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #7,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B790, 8-bit."
-stock (5JCZSJ10 values),0x18B791,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #8,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B791,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #8,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B791, 8-bit."
-stock (5JCZSJ10 values),0x18B792,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #9,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4FA02; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B792,constant,Limiters :: Ignition-Cut Pattern (mode 3) per Gear x Cyl parameter #9,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4FA02 (limiter ignition-cut). Supplies the ignition-cut pattern pair selected by the cut-mode byte 0xFEF026C2 (8/16/32) and the gear/level index (0-3) when the active limiter stage 0xFEF01554[idx]==3. Pattern bytes - leave stock unless changing limiter cut behaviour.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18B792, 8-bit."
 stock (5JCZSJ10 values),0x154446,constant,Limiters :: Limiter Wheel-Speed / Grip Conditions debounce/timer count #5,"Limiters, Launch & Shift","TRACED (v9.3, confidence HIGH): Compared with fef00a2e, a counter the code steps by 1 each cycle, so this is a cycle count (debounce/delay), not a sensor value.
@@ -15409,25 +15409,25 @@ stock (5JCZSJ10 values),0x18EFA4,constant,Sensors / Ride Mode / Comms :: Sensor 
 CODE FUN_63BDA: DAT_ram_fef01e86 = FUN_ram_00091a30(uVar14,uVar7,uVar6)
 
 STOCK (5JCZSJ10): 60293 raw (raw 60293 / 0xEB85). ADDRESS 0x18EFA4, 16-bit."
-stock (5JCZSJ10 values),0x18EF8A,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #1,"Sensors, ECU & IDs","TRACED (v9.3, confidence LOW): Read by FUN_63BDA, FUN_756EC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EF8A,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #1,"Sensors, ECU & IDs","TRACED (v9.3, confidence MEDIUM): Read by FUN_63BDA (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 
 STOCK (5JCZSJ10): 13894 raw (raw 13894 / 0x3646). ADDRESS 0x18EF8A, 16-bit."
-stock (5JCZSJ10 values),0x18EF9C,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #10,"Sensors, ECU & IDs","TRACED (v9.3, confidence LOW): Read by FUN_63BDA, FUN_756EC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EF9C,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #10,"Sensors, ECU & IDs","TRACED (v9.3, confidence MEDIUM): Read by FUN_63BDA (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 
 STOCK (5JCZSJ10): 42861 raw (raw 42861 / 0xA76D). ADDRESS 0x18EF9C, 16-bit."
-stock (5JCZSJ10 values),0x18EF9E,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #11,"Sensors, ECU & IDs","TRACED (v9.3, confidence LOW): Read by FUN_63BDA, FUN_756EC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EF9E,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #11,"Sensors, ECU & IDs","TRACED (v9.3, confidence MEDIUM): Read by FUN_63BDA (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 
 STOCK (5JCZSJ10): 45613 raw (raw 45613 / 0xB22D). ADDRESS 0x18EF9E, 16-bit."
-stock (5JCZSJ10 values),0x18EFA0,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #12,"Sensors, ECU & IDs","TRACED (v9.3, confidence LOW): Read by FUN_63BDA, FUN_756EC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EFA0,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #12,"Sensors, ECU & IDs","TRACED (v9.3, confidence MEDIUM): Read by FUN_63BDA (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 
 STOCK (5JCZSJ10): 51642 raw (raw 51642 / 0xC9BA). ADDRESS 0x18EFA0, 16-bit."
-stock (5JCZSJ10 values),0x18EF8C,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #2,"Sensors, ECU & IDs","TRACED (v9.3, confidence LOW): Read by FUN_63BDA, FUN_756EC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EF8C,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #2,"Sensors, ECU & IDs","TRACED (v9.3, confidence MEDIUM): Read by FUN_63BDA (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 
 STOCK (5JCZSJ10): 16646 raw (raw 16646 / 0x4106). ADDRESS 0x18EF8C, 16-bit."
-stock (5JCZSJ10 values),0x18EF98,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #8,"Sensors, ECU & IDs","TRACED (v9.3, confidence LOW): Read by FUN_63BDA, FUN_756EC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EF98,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #8,"Sensors, ECU & IDs","TRACED (v9.3, confidence MEDIUM): Read by FUN_63BDA (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 
 STOCK (5JCZSJ10): 34079 raw (raw 34079 / 0x851F). ADDRESS 0x18EF98, 16-bit."
-stock (5JCZSJ10 values),0x18EF9A,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #9,"Sensors, ECU & IDs","TRACED (v9.3, confidence LOW): Read by FUN_63BDA, FUN_756EC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EF9A,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits parameter #9,"Sensors, ECU & IDs","TRACED (v9.3, confidence MEDIUM): Read by FUN_63BDA (sensor plausibility check). Plausibility limit constant for the sensor-range block. Leave stock.
 
 STOCK (5JCZSJ10): 36831 raw (raw 36831 / 0x8FDF). ADDRESS 0x18EF9A, 16-bit."
 stock (5JCZSJ10 values),0x18EF8E,constant,Sensors / Ride Mode / Comms :: Sensor Plausibility Clamp Limits value written to fef01e7c #3,"Sensors, ECU & IDs","TRACED (v9.3, confidence HIGH): Written directly into RAM fef01e7c (initial, fallback or target value). Writer of fef01e7c: FUN_5EFFE (alias of fef08470).
@@ -17038,25 +17038,25 @@ stock (5JCZSJ10 values),0x18F106,constant,Ride Mode Presets :: FUN_6FA8A filter 
 CODE FUN_6FA8A: FUN_ram_00091826(&DAT_ram_fef0266e,(-DAT_ram_0018f106 & 0xff) << 8,DAT_ram_fef0266c
 
 STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x18F106, 8-bit."
-stock (5JCZSJ10 values),0x18CBA4,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B18E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18CBA4,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B18E (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -> index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM. Leave stock unless remapping ride modes.
 
 STOCK (5JCZSJ10): 1624728 raw (raw 1624728 / 0x18CA98). ADDRESS 0x18CBA4, 32-bit."
-stock (5JCZSJ10 values),0x18CBA8,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #2,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B18E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18CBA8,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #2,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B18E (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -> index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM. Leave stock unless remapping ride modes.
 
 STOCK (5JCZSJ10): 1624768 raw (raw 1624768 / 0x18CAC0). ADDRESS 0x18CBA8, 32-bit."
-stock (5JCZSJ10 values),0x18CBAC,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #3,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B18E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18CBAC,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #3,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B18E (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -> index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM. Leave stock unless remapping ride modes.
 
 STOCK (5JCZSJ10): 1624808 raw (raw 1624808 / 0x18CAE8). ADDRESS 0x18CBAC, 32-bit."
-stock (5JCZSJ10 values),0x18CBB0,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #4,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B18E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18CBB0,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #4,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B18E (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -> index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM. Leave stock unless remapping ride modes.
 
 STOCK (5JCZSJ10): 1624848 raw (raw 1624848 / 0x18CB10). ADDRESS 0x18CBB0, 32-bit."
-stock (5JCZSJ10 values),0x18CBB4,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #5,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B18E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18CBB4,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #5,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B18E (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -> index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM. Leave stock unless remapping ride modes.
 
 STOCK (5JCZSJ10): 1624888 raw (raw 1624888 / 0x18CB38). ADDRESS 0x18CBB4, 32-bit."
-stock (5JCZSJ10 values),0x18CBB8,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #6,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B18E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18CBB8,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #6,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B18E (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -> index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM. Leave stock unless remapping ride modes.
 
 STOCK (5JCZSJ10): 1624928 raw (raw 1624928 / 0x18CB60). ADDRESS 0x18CBB8, 32-bit."
-stock (5JCZSJ10 values),0x18CBBC,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #7,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B18E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18CBBC,constant,Ride Mode Presets :: Ride-Mode Option Table parameter #7,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B18E (ride-mode selector). Pointer table with one entry per ride mode (mode bitmask 1/2/4/8/0x10/0x20 -> index 0..5; else default 6); the selected entry is a map interpolated by 0xFEF02602 x engine RPM. Leave stock unless remapping ride modes.
 
 STOCK (5JCZSJ10): 1624968 raw (raw 1624968 / 0x18CB88). ADDRESS 0x18CBBC, 32-bit."
 stock (5JCZSJ10 values),0x18DB0C,constant,Ride Mode Presets :: Ride-Mode Parameter clamp/limit value #9,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Used as a limit or operand inside a saturating calculation.

@@ -1234,7 +1234,7 @@ address,name,references_in_notes
 0x75262,Gear Position Sensor reader,21
 0x75570,SWITCH IMU / Wheel Speed reader,6
 0x75644,IMU / Wheel Speed reader,5
-0x756EC,Sensors / Ride Mode / Comms reader,16
+0x756EC,Sensors / Ride Mode / Comms reader,9
 0x759CA,O2 closed-loop reader,1
 0x759F4,O2 closed-loop reader,1
 0x75B32,O2 closed-loop reader,1
