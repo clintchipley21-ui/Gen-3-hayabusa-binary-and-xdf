@@ -141,7 +141,61 @@ manual/SDS/pinout — see **[`docs/tracing.md`](docs/tracing.md)** for the full 
 - **Rev-limit cut `FUN_00064506`** reads engine RPM and gates on constants `0x172EA6` (~13,155 rpm),
   `0x172EA8` (**~14,933 rpm hard cut** — matches the GSX-R1000) and `0x172EAA` (~1,500 rpm running
   gate). These are named in the XDF and listed in `docs/scalar-index.csv`.
-- **Every constant, flag and map is role-traced from the decompiled code** — no item is left "Scalar @0x.."/"Flag @0x.."/"Unknown". See `docs/autodef-trace.csv` (4,078 items: role, reader fn, confidence, code line). Applied by `tools/apply_autodef.py` (build order: `make_gsxr_xdf.py` then `apply_autodef.py`). Specific names only where the code proves them; bare operands are labelled by role + code line, not guessed.
+- **Every constant, flag and map is role-traced from the decompiled code** — no item is left "Scalar @0x.."/"Flag @0x.."/"Unknown". See `docs/autodef-trace.csv` (role, quantity, unit, converted value, reader fn, confidence, code line). Applied by `tools/apply_autodef.py` (build order: `make_gsxr_xdf.py` then `apply_autodef.py`). Specific names only where the code proves them; bare operands are labelled by role + code line, not guessed.
+- **Key functions are hand-named** — `docs/function-names.csv` assigns readable names to 536 decompiled
+  functions, covering the headline logic of every subsystem: rev/launch limiters, launch control,
+  steering damper, anti-lift, traction control, quickshifter, throttle-by-wire/ETV, fuel (injection
+  timing, air-charge, enrichment, decel fuel-cut, baro/ECT corrections), ignition (dwell, transient,
+  ride-mode retard, per-gear trims), HO2 closed loop, EXCV, idle, cruise, engine brake, EVAP,
+  sensor scaling (ECT/IAT/speed conversions), IMU/wheel-speed, and the core map interpolators and
+  clamp/saturate helpers. Each row carries a confidence (HIGH/MEDIUM/LOW) and an evidence citation
+  (a `tracing.md` section, `curated-names.json`, or the decompile address). Names are precise where
+  the decompile proves a role (usually by the calibration map the function reads); the repetitive
+  per-cylinder sequencing/arithmetic plumbing gets an honest behavioural name at LOW rather than a
+  fabricated precise one. The names flow into the XDF reader citations
+  (`reader 055016 (traction-control per-level block selector …)`), the catalogue, and the road map's
+  Functions sheet. Named only where the trace proves a role; the rest keep their `FUN_` handle.
+- **Every calibration-referencing function is attributed to a subsystem where the code proves one** —
+  `tools/attribute_functions.py` merges all the evidence (curated names, the `trace-*.c` files,
+  `tracing.md`, the `function-index` subsystem column, `autodef-trace.csv` reader→subsystem, map
+  readers, and a majority vote of the XDF **category** of every calibration item each function
+  references via `re/` `cal_xrefs.tsv`). Result in `docs/function-registry.csv` (address, name,
+  subsystem, basis, confidence, reads, example): of 2,127 functions that touch calibration, 536 carry a
+  precise hand name and **539 carry a proven subsystem** (nearly all of the subsystem functions are now
+  hand-named); the remaining ~1,588 reference only the
+  auto-discovered "unverified scalar" bins, so they are **characterised by their role mix and a
+  representative code line rather than given a fabricated subsystem** (`basis =
+  reads-only-unverified-scalars`; every such row now carries a concrete `example` statement pulled
+  from the decompile — a RAM write, a calibration read, or its first real statement — so it is
+  still described even without a subsystem). 36 functions that Ghidra could not decode (bad or
+  truncated instruction) are flagged `basis = decode-failed stub` so they are not mistaken for real
+  logic. This is the honest ceiling: `tracing.md` §3j showed sensor-domain
+  guessing is only ~46 % precise, so it is not used to assign subsystems. `docs/function-attribution.csv`
+  keeps the full per-source vote for auditing.
+- **Best-effort "probable" subsystem for the characterised functions** — the 1,588 above are not a
+  dead end. `attribute_functions.py` makes a *separate*, clearly-flagged guess for them from two
+  signals that do **not** depend on the unverified bins: (A) the **calibration address region** they
+  read (the map layout is banked by subsystem, so the 0x100-page of a function's cal reads votes for
+  the subsystem that owns that page), and (B) the **call graph** built from the decompile (the
+  non-`Core` subsystems of the functions it calls and that call it). A function is labelled
+  `probable` when ≥2 of {region, callees, callers} agree, or `possible` when a lopsided cal-region
+  vote stands alone. The tool **measures its own accuracy by leave-one-out over the 539 proven
+  functions and prints it**: ~92 % for `probable`, ~90 % for `possible`. This adds a reliable lead
+  for **215** of the 1,588 (the other 1,373 have no structural signal and stay characterised-only).
+  These live in the new `probable_subsystem` / `probable_confidence` / `probable_basis` columns of
+  `function-registry.csv` and show in the road map's Functions sheet as `X (probable)` / `X
+  (possible)` — they are **guesses with a stated error rate, never counted among the 539 proven**.
+- **Full-decompile re-trace (this pass).** The scalar/flag role trace is now produced by
+  `tools/trace_autodef.py` from the **complete** decompile in [`re/`](re/) (`all_functions.c`,
+  9,518 functions) rather than a partial one. For each scalar it reads every statement that uses it
+  — including the common idiom of hoisting the constant and a sensor into locals before comparing —
+  and classifies the role; where the code compares it **directly against a known sensor variable**
+  (`docs/variables.csv`, gp-relative accesses resolved via `gp=0xFEBFC000`) it labels the physical
+  quantity and, for quantities with an established scale, the converted value. Result: **187 scalars
+  HIGH (quantity proven by the code; 151 with a converted RPM / °C / kPa value), 1,150 thresholds,
+  and 1,594 code-proven titles**, the rest kept honest (typed role, or address-proximity guess
+  marked "INFERRED by proximity"). Confidence: HIGH = compared against a known sensor;
+  MEDIUM = typed role, operand unidentified; LOW = bare operand / proximity guess.
 - **Generic (no-Hayabusa-match) maps are traced from their own readers** — see `docs/generic-map-trace.csv` (137 maps: 48 air/torque IAP×RPM, ESD diagnostic, warmup, baro, gear-indexed, etc.; 15 are unreferenced data-only).
 - **659 of the 791 maps** carry a **“GSX-R TRACED INPUTS”** line naming the actual X/Y variable from the code (raised from 378 by per-subsystem reader decompiles — fuel, ignition, traction control, ETV)
   (`docs/map-inputs.csv`); a 78-entry **variable dictionary** (`docs/variables.csv`) classifies each
@@ -156,12 +210,20 @@ limiter. Still, verify the exact cut rpm on a bench before trusting it to the di
 ## Regenerating
 
 ```
+# 0. (once) full decompile -> re/decompiled.zip  (see re/README.md)
+# 1. re-trace scalars/flags from the full decompile
+python3 gsxr-1000/tools/trace_autodef.py all_functions.c          # -> docs/autodef-{roles.json,trace.csv}
+# 2. build + enrich each read's XDF
 python3 gsxr-1000/tools/make_gsxr_xdf.py M7/32990-48L00.bin M7/32990-48L00.xdf 32990-48L00 32990-48L00
+python3 gsxr-1000/tools/apply_autodef.py M7/32990-48L00.xdf
+# 3. rebuild the Excel catalogue
+python3 gsxr-1000/tools/make_catalogue.py                          # -> docs/xdf-catalogue.xlsx
 ```
 
-The tool reads the Hayabusa master (`../hayabusa/stock/master/master-v9.xdf`) and reference read
-(`../hayabusa/stock/5JCZSJ10/5JCZSJ10.bin`) from the sibling `hayabusa/` folder to source the
-map definitions; the scalars come from `docs/scalars.json`.
+`make_gsxr_xdf.py` reads the Hayabusa master (`../hayabusa/stock/master/master-v9.xdf`) and reference
+read (`../hayabusa/stock/5JCZSJ10/5JCZSJ10.bin`) from the sibling `hayabusa/` folder to source the map
+definitions; the scalars come from `docs/scalars.json`. `trace_autodef.py` reads the decompile's
+`all_functions.c` plus `docs/scalar-index.csv` and `docs/variables.csv`.
 
 ## Checksums
 
