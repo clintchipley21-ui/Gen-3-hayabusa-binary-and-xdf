@@ -142,11 +142,17 @@ manual/SDS/pinout — see **[`docs/tracing.md`](docs/tracing.md)** for the full 
   `0x172EA8` (**~14,933 rpm hard cut** — matches the GSX-R1000) and `0x172EAA` (~1,500 rpm running
   gate). These are named in the XDF and listed in `docs/scalar-index.csv`.
 - **Every constant, flag and map is role-traced from the decompiled code** — no item is left "Scalar @0x.."/"Flag @0x.."/"Unknown". See `docs/autodef-trace.csv` (role, quantity, unit, converted value, reader fn, confidence, code line). Applied by `tools/apply_autodef.py` (build order: `make_gsxr_xdf.py` then `apply_autodef.py`). Specific names only where the code proves them; bare operands are labelled by role + code line, not guessed.
-- **Key functions are hand-named** — `docs/function-names.csv` assigns readable names to 63 decompiled
-  functions (rev limiter, quickshifter dispatcher/detect/sequencer, SDMS power-mode scaler, ETV
-  clamp/dispatch, traction-control selector, idle air-control loop, steering-damper controller, PWM
-  driver, map interpolators, O2/sensor monitors, …), each with a confidence and an evidence citation
-  (`tracing.md` section or `curated-names.json`). The names flow into the XDF reader citations
+- **Key functions are hand-named** — `docs/function-names.csv` assigns readable names to 536 decompiled
+  functions, covering the headline logic of every subsystem: rev/launch limiters, launch control,
+  steering damper, anti-lift, traction control, quickshifter, throttle-by-wire/ETV, fuel (injection
+  timing, air-charge, enrichment, decel fuel-cut, baro/ECT corrections), ignition (dwell, transient,
+  ride-mode retard, per-gear trims), HO2 closed loop, EXCV, idle, cruise, engine brake, EVAP,
+  sensor scaling (ECT/IAT/speed conversions), IMU/wheel-speed, and the core map interpolators and
+  clamp/saturate helpers. Each row carries a confidence (HIGH/MEDIUM/LOW) and an evidence citation
+  (a `tracing.md` section, `curated-names.json`, or the decompile address). Names are precise where
+  the decompile proves a role (usually by the calibration map the function reads); the repetitive
+  per-cylinder sequencing/arithmetic plumbing gets an honest behavioural name at LOW rather than a
+  fabricated precise one. The names flow into the XDF reader citations
   (`reader 055016 (traction-control per-level block selector …)`), the catalogue, and the road map's
   Functions sheet. Named only where the trace proves a role; the rest keep their `FUN_` handle.
 - **Every calibration-referencing function is attributed to a subsystem where the code proves one** —
@@ -154,8 +160,9 @@ manual/SDS/pinout — see **[`docs/tracing.md`](docs/tracing.md)** for the full 
   `tracing.md`, the `function-index` subsystem column, `autodef-trace.csv` reader→subsystem, map
   readers, and a majority vote of the XDF **category** of every calibration item each function
   references via `re/` `cal_xrefs.tsv`). Result in `docs/function-registry.csv` (address, name,
-  subsystem, basis, confidence, reads, example): of 2,127 functions that touch calibration, 63 carry a
-  precise hand name and **539 carry a proven subsystem**; the remaining ~1,588 reference only the
+  subsystem, basis, confidence, reads, example): of 2,127 functions that touch calibration, 536 carry a
+  precise hand name and **539 carry a proven subsystem** (nearly all of the subsystem functions are now
+  hand-named); the remaining ~1,588 reference only the
   auto-discovered "unverified scalar" bins, so they are **characterised by their role mix and a
   representative code line rather than given a fabricated subsystem** (`basis =
   reads-only-unverified-scalars`). This is the honest ceiling: `tracing.md` §3j showed sensor-domain

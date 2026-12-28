@@ -38172,7 +38172,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x154" flags="0x0">
     <title>Table/array base @0x155898</title>
-    <description>code-traced (conf LOW); role map; reader 0437dc. Stock 125 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 0437dc (Fuel: per-cylinder sequencing/dispatch stage). Stock 125 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="56" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155898" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -40135,7 +40135,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB32">
     <title>Rider Aids - Quickshifter :: factor (inferred; subsystem by proximity) @0x1559E7</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05c2ce. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05c2ce (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="56" />
     <EMBEDDEDDATA mmedaddress="0x1559E7" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -42851,7 +42851,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB36">
     <title>Diagnostics - HO2 :: factor (inferred; subsystem by proximity) @0x155BBD</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05c2ce. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05c2ce (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155BBD" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -43158,7 +43158,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB43">
     <title>Diagnostics - HO2 :: factor (inferred; subsystem by proximity) @0x155BEB</title>
-    <description>INFERRED by proximity (verify); role operand; reader 031142. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 031142 (Fuel: injector-timing/fuel-calc stage). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155BEB" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -44536,7 +44536,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xB95">
     <title>Rider Aids - Ride Modes :: factor (inferred; subsystem by proximity) @0x155C82</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0430ac. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0430ac (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="57" />
     <EMBEDDEDDATA mmedaddress="0x155C82" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -44699,7 +44699,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x332" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CAC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a6a8; subsystem Fuel. Stock 1402472 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a6a8 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402472 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CAC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44711,7 +44711,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x333" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CB4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a6a8; subsystem Fuel. Stock 1402512 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a6a8 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402512 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CB4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44723,7 +44723,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x334" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CBC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a6ea; subsystem Fuel. Stock 1402552 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a6ea (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402552 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CBC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44735,7 +44735,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x335" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CC4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a6ea; subsystem Fuel. Stock 1402592 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a6ea (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402592 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CC4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44747,7 +44747,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x336" flags="0x0">
     <title>Fuel :: Table/array base @0x155CCC</title>
-    <description>code-traced (conf LOW); role map; reader 04a8e2; subsystem Fuel. Stock 1402712 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>code-traced (conf LOW); role map; reader 04a8e2 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402712 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CCC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44759,7 +44759,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x337" flags="0x0">
     <title>Fuel :: Table/array base @0x155CD4</title>
-    <description>code-traced (conf LOW); role map; reader 04aa24; subsystem Fuel. Stock 1402752 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>code-traced (conf LOW); role map; reader 04aa24 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402752 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CD4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44771,7 +44771,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x338" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CDC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a7f0; subsystem Fuel. Stock 1402792 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a7f0 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402792 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CDC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44783,7 +44783,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x339" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CE4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a7f0; subsystem Fuel. Stock 1402832 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a7f0 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402832 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CE4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44795,7 +44795,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x33A" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CEC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a72c; subsystem Fuel. Stock 1402872 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a72c (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402872 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CEC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44807,7 +44807,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x33B" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CF4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a72c; subsystem Fuel. Stock 1402912 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a72c (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402912 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CF4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44819,7 +44819,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x33C" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155CFC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a72c; subsystem Fuel. Stock 1402952 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a72c (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402952 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155CFC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44831,7 +44831,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x33D" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x155D04</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a7f0; subsystem Fuel. Stock 1402992 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a7f0 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1402992 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155D04" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44843,7 +44843,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x33E" flags="0x0">
     <title>Fuel :: Table/array base @0x155D44</title>
-    <description>code-traced (conf LOW); role map; reader 04fc24; subsystem Fuel. Stock 1403428 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>code-traced (conf LOW); role map; reader 04fc24 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1403428 (u32 0..4294967295). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x155D44" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44951,7 +44951,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x347" flags="0x0">
     <title>Fuel :: Table/array base @0x1560E4</title>
-    <description>code-traced (conf LOW); role map; reader 04cac2; subsystem Fuel. Stock 1405060 (u32 0..4294967295). Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>code-traced (conf LOW); role map; reader 04cac2 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1405060 (u32 0..4294967295). Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1560E4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44963,7 +44963,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x348" flags="0x0">
     <title>Fuel :: Offset @0x1560F4</title>
-    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 04cac2; subsystem Fuel. Stock 1405412 (u32 0..4294967295). Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 04cac2 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1405412 (u32 0..4294967295). Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1560F4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44975,7 +44975,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x349" flags="0x0">
     <title>Fuel :: Table/array base @0x156104</title>
-    <description>code-traced (conf LOW); role map; reader 04cb50; subsystem Fuel. Stock 1405756 (u32 0..4294967295). Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>code-traced (conf LOW); role map; reader 04cb50 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1405756 (u32 0..4294967295). Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x156104" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44987,7 +44987,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x34A" flags="0x0">
     <title>Fuel :: Offset @0x156114</title>
-    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 04cb50; subsystem Fuel. Stock 1406076 (u32 0..4294967295). Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 04cb50 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1406076 (u32 0..4294967295). Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x156114" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -44999,7 +44999,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x34B" flags="0x0">
     <title>Fuel :: Table/array base @0x156924</title>
-    <description>code-traced (conf LOW); role map; reader 04db8e; subsystem Fuel. Stock 1403032 (u32 0..4294967295). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>code-traced (conf LOW); role map; reader 04db8e (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1403032 (u32 0..4294967295). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x156924" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45191,7 +45191,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x35B" flags="0x0">
     <title>Table/array base @0x166E78</title>
-    <description>code-traced (conf LOW); role map; reader 04f9da. Stock 16384 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04f9da (Fuel: per-cylinder sequencing/dispatch stage). Stock 16384 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166E78" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45203,7 +45203,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x35C" flags="0x0">
     <title>Table/array base @0x166E7C</title>
-    <description>code-traced (conf LOW); role map; reader 04f9da. Stock 65535 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04f9da (Fuel: per-cylinder sequencing/dispatch stage). Stock 65535 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166E7C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45227,7 +45227,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x35E" flags="0x0">
     <title>Fuel :: Table/array base @0x166E84</title>
-    <description>code-traced (conf LOW); role map; reader 04a72c; subsystem Fuel. Stock 7 (u16 0..65535). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>code-traced (conf LOW); role map; reader 04a72c (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 7 (u16 0..65535). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166E84" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45251,7 +45251,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x360" flags="0x0">
     <title>Fuel :: factor (inferred) @0x166E8A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05059a; subsystem Fuel. Stock 33282 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05059a (Fuel: Unknown Curve 16 lookup (map 0x1562A0)); subsystem Fuel. Stock 33282 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166E8A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -45565,7 +45565,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x379" flags="0x0">
     <title>Table/array base @0x166EC0</title>
-    <description>code-traced (conf LOW); role map; reader 04f9da. Stock 255 (u8 0..255).</description>
+    <description>code-traced (conf LOW); role map; reader 04f9da (Fuel: per-cylinder sequencing/dispatch stage). Stock 255 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166EC0" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46225,7 +46225,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3B0" flags="0x0">
     <title>Table/array base @0x166FAE</title>
-    <description>code-traced (conf LOW); role map; reader 04b382. Stock 4 (u8 0..255).</description>
+    <description>code-traced (conf LOW); role map; reader 04b382 (Fuel: per-cylinder sequencing/dispatch stage). Stock 4 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FAE" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46237,7 +46237,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3B1" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x166FB0</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a72c; subsystem Fuel. Stock 13 (u16 0..65535). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a72c (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 13 (u16 0..65535). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FB0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46249,7 +46249,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3B2" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x166FB2</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a7f0; subsystem Fuel. Stock 13 (u16 0..65535). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a7f0 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 13 (u16 0..65535). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FB2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46381,7 +46381,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3BD" flags="0x0">
     <title>Offset @0x166FC8</title>
-    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 04d43e. Stock 32768 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock 32768 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FC8" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46393,7 +46393,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3BE" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x166FCA</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock 32768 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock 32768 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FCA" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46405,7 +46405,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3BF" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x166FCC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock 32768 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock 32768 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FCC" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46417,7 +46417,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3C0" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x166FCE</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock 32768 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock 32768 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FCE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46429,7 +46429,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3C1" flags="0x0">
     <title>Fuel :: lean/pitch/rate (signed) threshold @0x166FEC</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on lean/pitch/rate (signed); reader 04cac2; subsystem Fuel. Stock 65280 (u16 0..65535). Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on lean/pitch/rate (signed); reader 04cac2 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 65280 (u16 0..65535). Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FEC" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46441,7 +46441,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3C2" flags="0x0">
     <title>Fuel :: Threshold @0x166FEE</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 04cac2; subsystem Fuel. Stock 5897 (u16 0..65535). Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 04cac2 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 5897 (u16 0..65535). Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FEE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46453,7 +46453,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3C3" flags="0x0">
     <title>Fuel :: throttle (TP/APS) threshold @0x166FF0</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 04cb50; subsystem Fuel. Stock 65012 (u16 0..65535). Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 04cb50 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 65012 (u16 0..65535). Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FF0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46513,7 +46513,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3C8" flags="0x0">
     <title>throttle (TP/APS) threshold @0x166FFA</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 053564. Stock 34079 (u16 0..65535).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 053564 (Fuel: sensor-indexed correction stage). Stock 34079 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FFA" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46525,7 +46525,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3C9" flags="0x0">
     <title>engine RPM threshold @0x166FFC</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 12599.22 rpm; scale raw/2.56); reader 053564. Stock 32254 (u16 0..65535).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 12599.22 rpm; scale raw/2.56); reader 053564 (Fuel: sensor-indexed correction stage). Stock 32254 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FFC" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46537,7 +46537,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3CA" flags="0x0">
     <title>engine RPM threshold @0x166FFE</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 4000.0 rpm; scale raw/2.56); reader 053564. Stock 10240 (u16 0..65535).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 4000.0 rpm; scale raw/2.56); reader 053564 (Fuel: sensor-indexed correction stage). Stock 10240 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x166FFE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46549,7 +46549,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3CB" flags="0x0">
     <title>throttle (TP/APS) threshold @0x167000</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 053564. Stock 7864 (u16 0..65535).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 053564 (Fuel: sensor-indexed correction stage). Stock 7864 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167000" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46609,7 +46609,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3D0" flags="0x0">
     <title>throttle (TP/APS) threshold @0x16700A</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 053564. Stock 11796 (u16 0..65535).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on throttle (TP/APS); reader 053564 (Fuel: sensor-indexed correction stage). Stock 11796 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16700A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46621,7 +46621,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3D1" flags="0x0">
     <title>engine RPM threshold @0x16700C</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 12900.0 rpm; scale raw/2.56); reader 053564. Stock 33024 (u16 0..65535).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 12900.0 rpm; scale raw/2.56); reader 053564 (Fuel: sensor-indexed correction stage). Stock 33024 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16700C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46633,7 +46633,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3D2" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x16700E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 053564. Stock 31130 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 053564 (Fuel: sensor-indexed correction stage). Stock 31130 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16700E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46645,7 +46645,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3D3" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x167010</title>
-    <description>INFERRED by proximity (verify); role operand; reader 053564. Stock 34406 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 053564 (Fuel: sensor-indexed correction stage). Stock 34406 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167010" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -46921,7 +46921,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3EA" flags="0x0">
     <title>Fuel :: factor (inferred) @0x16703E</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04bb92; subsystem Fuel. Stock 3 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04bb92 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 3 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16703E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47101,7 +47101,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3F9" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167060</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04c29e; subsystem Fuel. Stock 0 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04c29e (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 0 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167060" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47113,7 +47113,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3FA" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167062</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04c34e; subsystem Fuel. Stock 0 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04c34e (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 0 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167062" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47125,7 +47125,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3FB" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167064</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04c34e; subsystem Fuel. Stock 52429 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04c34e (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 52429 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167064" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47137,7 +47137,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x3FC" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167066</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04c34e; subsystem Fuel. Stock 128 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04c34e (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 128 (u16 0..65535). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167066" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47233,7 +47233,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBA4">
     <title>Fuel :: factor (inferred) @0x167073</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0508ac; subsystem Fuel. Stock bit7 off (0x00); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0508ac (Fuel: Afterstart Enrichment vs ECT | Stage 3 (flat) lookup (map 0x1562F0)); subsystem Fuel. Stock bit7 off (0x00); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedaddress="0x167073" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -47252,7 +47252,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x405" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167075</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05061c; subsystem Fuel. Stock 6 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05061c (Fuel: Fuel Blend - MAP-Throttle Threshold (vs RPM) lookup (map 0x15628C)); subsystem Fuel. Stock 6 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167075" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47264,7 +47264,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x406" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167076</title>
-    <description>INFERRED by proximity (verify); role operand; reader 05059a; subsystem Fuel. Stock 4 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 05059a (Fuel: Unknown Curve 16 lookup (map 0x1562A0)); subsystem Fuel. Stock 4 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167076" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47352,7 +47352,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x40B" flags="0x0">
     <title>Fuel :: gain (inferred) @0x16707F</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04e332; subsystem Fuel. Stock 253 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04e332 (Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8)); subsystem Fuel. Stock 253 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16707F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47364,7 +47364,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x40C" flags="0x0">
     <title>Fuel :: threshold (inferred) @0x167080</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04e332; subsystem Fuel. Stock 254 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04e332 (Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8)); subsystem Fuel. Stock 254 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167080" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47376,14 +47376,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBA9">
     <title>Fuel :: factor (inferred) @0x167081</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04e396; subsystem Fuel. Stock bit7 on (0x80); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04e396 (Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x157010)); subsystem Fuel. Stock bit7 on (0x80); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedaddress="0x167081" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x40D" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167082</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04e396; subsystem Fuel. Stock 254 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04e396 (Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x157010)); subsystem Fuel. Stock 254 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167082" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47395,7 +47395,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x40E" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167083</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04e242; subsystem Fuel. Stock 254 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04e242 (Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8)); subsystem Fuel. Stock 254 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167083" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47407,7 +47407,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x40F" flags="0x0">
     <title>Fuel :: factor (inferred) @0x167084</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04e242; subsystem Fuel. Stock 254 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04e242 (Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8)); subsystem Fuel. Stock 254 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167084" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47529,7 +47529,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x418" flags="0x0">
     <title>Threshold @0x16708F</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 050adc. Stock 250 (u8 0..255).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 050adc (Fuel: per-cylinder sequencing/dispatch stage). Stock 250 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16708F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47680,7 +47680,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x424" flags="0x0">
     <title>Rider Aids - Engine Brake :: factor (inferred) @0x16709C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0518b2; subsystem Fuel. Stock 30 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0518b2 (Fuel: Engine Brake Control Fuel-Cut Cylinder Pattern vs Speed lookup (map 0x157588)); subsystem Fuel. Stock 30 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16709C" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47969,14 +47969,14 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBB4">
     <title>Accel Enrichment :: factor (inferred) @0x1670D3</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a72c; subsystem Fuel. Stock bit7 on (0x80); 0x80=set. Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a72c (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock bit7 on (0x80); 0x80=set. Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedaddress="0x1670D3" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x438" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x1670D4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04a8e2; subsystem Fuel. Stock 1 (u8 0..255). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04a8e2 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1 (u8 0..255). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1670D4" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -47988,7 +47988,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x439" flags="0x0">
     <title>Accel Enrichment :: factor (inferred) @0x1670D5</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04aa24; subsystem Fuel. Stock 1 (u8 0..255). Near maps: Accel Enrichment :: TP-Change Factor.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04aa24 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 1 (u8 0..255). Near maps: Accel Enrichment :: TP-Change Factor.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1670D5" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48199,42 +48199,42 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBB6">
     <title>Cranking Fuel :: threshold (inferred) @0x1670E7</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04cac2; subsystem Fuel. Stock bit7 on (0x80); 0x80=set. Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04cac2 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock bit7 on (0x80); 0x80=set. Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedaddress="0x1670E7" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBB7">
     <title>Cranking Fuel :: factor (inferred; subsystem by proximity) @0x1670E8</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670E8" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBB8">
     <title>Cranking Fuel :: factor (inferred; subsystem by proximity) @0x1670E9</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670E9" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBB9">
     <title>Cranking Fuel :: factor (inferred; subsystem by proximity) @0x1670EA</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670EA" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBBA">
     <title>Cranking Fuel :: factor (inferred; subsystem by proximity) @0x1670EB</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670EB" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBBB">
     <title>Cranking Fuel :: factor (inferred; subsystem by proximity) @0x1670EC</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d1ea. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d1ea (Fuel: injector-timing/fuel-calc stage). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670EC" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -48288,49 +48288,49 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBC1">
     <title>Offset @0x1670F3</title>
-    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 04d43e. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>code-traced (conf MED); role offset: added - higher shifts the result up, lower down; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670F3" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBC2">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x1670F4</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670F4" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBC3">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x1670F5</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670F5" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBC4">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x1670F6</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d43e. Stock bit7 on (0x80); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d43e (Fuel: injector-timing/fuel-calc stage). Stock bit7 on (0x80); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670F6" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBC5">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x1670F7</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04d1ea. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04d1ea (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670F7" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBC6">
     <title>EVAP Purge :: threshold (inferred) @0x1670F8</title>
-    <description>INFERRED by proximity (verify); role operand; reader 031048; subsystem Fuel. Stock bit7 off (0x00); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1; Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 031048 (Fuel: per-cylinder sequencing/dispatch stage); subsystem Fuel. Stock bit7 off (0x00); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1; Speed Monitor :: Threshold vs Rear Wheel Speed.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedaddress="0x1670F8" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
   </XDFFLAG>
   <XDFFLAG uniqueid="0xBC7">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x1670F9</title>
-    <description>INFERRED by proximity (verify); role operand; reader 045aec. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 045aec (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedaddress="0x1670F9" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -48361,7 +48361,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x44D" flags="0x0">
     <title>Fuel :: Threshold @0x167102</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 04cac2; subsystem Fuel. Stock 3 (u8 0..255). Near maps: Cranking Fuel :: TP Correction (flat).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 04cac2 (Fuel: map/curve reader (0x?)); subsystem Fuel. Stock 3 (u8 0..255). Near maps: Cranking Fuel :: TP Correction (flat).</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167102" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48435,7 +48435,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x452" flags="0x0">
     <title>Ignition :: factor (inferred; subsystem by proximity) @0x167109</title>
-    <description>INFERRED by proximity (verify); role operand; reader 053564. Stock 1 (u8 0..255).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 053564 (Fuel: sensor-indexed correction stage). Stock 1 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167109" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48528,7 +48528,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x458" flags="0x0">
     <title>Fuel :: Bit mask @0x167112</title>
-    <description>code-traced (conf MED); role bitmask: bit mask - change individual bits; reader 05294e; subsystem Fuel. Stock 14 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>code-traced (conf MED); role bitmask: bit mask - change individual bits; reader 05294e (Fuel: Trim D Fuel Map vs TP x RPM lookup (map 0x15695C)); subsystem Fuel. Stock 14 (u8 0..255). Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x167112" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48540,7 +48540,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xBCD">
     <title>Fuel :: factor (inferred) @0x167113</title>
-    <description>INFERRED by proximity (verify); role operand; reader 04bdda; subsystem Fuel. Stock bit7 off (0x00); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 04bdda (Fuel: Unknown Curve 10 lookup (map 0x157CE8)); subsystem Fuel. Stock bit7 off (0x00); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedaddress="0x167113" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -48626,7 +48626,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x45F" flags="0x0">
     <title>Table/array base @0x16711C</title>
-    <description>code-traced (conf LOW); role map; reader 04f9da. Stock 32768 (u16 0..65535).</description>
+    <description>code-traced (conf LOW); role map; reader 04f9da (Fuel: per-cylinder sequencing/dispatch stage). Stock 32768 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16711C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -48638,7 +48638,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x460" flags="0x0">
     <title>Fuel :: unreferenced data (inferred; subsystem by proximity) @0x16711E</title>
-    <description>INFERRED by proximity (verify); role unref; reader 04F9DA. Stock 32768 (u16 0..65535).</description>
+    <description>INFERRED by proximity (verify); role unref; reader 04F9DA (Fuel: per-cylinder sequencing/dispatch stage). Stock 32768 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="58" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x16711E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -53440,7 +53440,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xC01">
     <title>Flag (tested) @0x17115A</title>
-    <description>code-traced (conf MED); role flag-test: bit-7 on/off: 0x80 = set, 0x00 = clear; reader 05c2ce. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>code-traced (conf MED); role flag-test: bit-7 on/off: 0x80 = set, 0x00 = clear; reader 05c2ce (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedaddress="0x17115A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -54006,7 +54006,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x5FA" flags="0x0">
     <title>Table/array base @0x172D78</title>
-    <description>code-traced (conf LOW); role map; reader 06dc64. Stock 8 (u8 0..255).</description>
+    <description>code-traced (conf LOW); role map; reader 06dc64 (Fuel: per-cylinder sequencing/dispatch stage). Stock 8 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172D78" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54882,7 +54882,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x643" flags="0x0">
     <title>engine RPM threshold @0x172E10</title>
-    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 25500.0 rpm; scale raw/2.56); reader 066eec. Stock 65280 (u16 0..65535).</description>
+    <description>code-traced (conf HIGH); role threshold: compare point - higher engages later, lower sooner; on engine RPM (= 25500.0 rpm; scale raw/2.56); reader 066eec (Fuel: sensor-indexed correction stage). Stock 65280 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E10" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54894,7 +54894,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x644" flags="0x0">
     <title>Threshold @0x172E12</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 066eec. Stock 65000 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 066eec (Fuel: sensor-indexed correction stage). Stock 65000 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E12" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54906,7 +54906,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x645" flags="0x0">
     <title>Threshold @0x172E14</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 066eec. Stock 250 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 066eec (Fuel: sensor-indexed correction stage). Stock 250 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E14" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54918,7 +54918,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x646" flags="0x0">
     <title>Threshold @0x172E16</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 067018. Stock 250 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 067018 (Fuel: injector-timing/fuel-calc stage). Stock 250 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E16" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -54930,7 +54930,7 @@ REFERENCE: descriptor @0x194004, data @0x19EAA8, X @0x193FF0, Y @0x1952C0.</desc
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x647" flags="0x0">
     <title>Threshold @0x172E18</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 0670de. Stock 65000 (u16 0..65535).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 0670de (Fuel: injector-timing/fuel-calc stage). Stock 65000 (u16 0..65535).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172E18" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -56062,7 +56062,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x6A4" flags="0x0">
     <title>EVAP Purge :: factor (inferred; subsystem by proximity) @0x172ECF</title>
-    <description>INFERRED by proximity (verify); role operand; reader 06d4cc. Stock 14 (u8 0..255).</description>
+    <description>INFERRED by proximity (verify); role operand; reader 06d4cc (Fuel: injector-timing/fuel-calc stage). Stock 14 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172ECF" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -56513,7 +56513,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFFLAG>
   <XDFFLAG uniqueid="0xC1E">
     <title>Threshold @0x172EFA</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 065a6a. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 065a6a (Fuel: per-cylinder sequencing/dispatch stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedaddress="0x172EFA" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -56582,7 +56582,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFFLAG>
   <XDFFLAG uniqueid="0xC21">
     <title>Threshold @0x172F01</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 065b08. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 065b08 (Fuel: per-cylinder sequencing/dispatch stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedaddress="0x172F01" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -56639,7 +56639,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0x6C9" flags="0x0">
     <title>Threshold @0x172F07</title>
-    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 066eec. Stock 75 (u8 0..255).</description>
+    <description>code-traced (conf MED); role threshold: compare point - higher engages later, lower sooner; reader 066eec (Fuel: sensor-indexed correction stage). Stock 75 (u8 0..255).</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x172F07" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -56675,7 +56675,7 @@ Decompiler-found scalar (UNVERIFIED): u16 read by ECU code (1 ref/1 fn fn 0x077A
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xC24">
     <title>Diagnostics :: factor (inferred; subsystem by proximity) @0x172F0A</title>
-    <description>INFERRED by proximity (verify); role operand; reader 0670de. Stock bit7 off (0x00); 0x80=set.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 0670de (Fuel: injector-timing/fuel-calc stage). Stock bit7 off (0x00); 0x80=set.</description>
     <CATEGORYMEM index="0" category="60" />
     <EMBEDDEDDATA mmedaddress="0x172F0A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>
@@ -60401,7 +60401,7 @@ Decompiler-found scalar (UNVERIFIED): u8 read by ECU code (6 ref/6 fn fn 0x039F2
   </XDFCONSTANT>
   <XDFFLAG uniqueid="0xC40">
     <title>Rider Aids - Engine Brake :: threshold (inferred) @0x17447C</title>
-    <description>INFERRED by proximity (verify); role operand; reader 030330; subsystem Fuel. Stock bit7 off (0x00); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
+    <description>INFERRED by proximity (verify); role operand; reader 030330 (Fuel: injector-timing/fuel-calc stage); subsystem Fuel. Stock bit7 off (0x00); 0x80=set. Near maps: Fuel :: Afterstart Enrichment vs ECT | Stage 1.</description>
     <CATEGORYMEM index="0" category="48" />
     <EMBEDDEDDATA mmedaddress="0x17447C" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <mask>0x80</mask>

@@ -36,7 +36,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x01B582,,,,{},{},{}
 0x01B6B4,,,,{},{},{}
 0x01DF42,output-enable helper,,,{},{},{}
-0x01F278,,,,{},{},{'Fuel': 1}
+0x01F278,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x024C5A,PWM duty setter,,,{},{},{}
 0x024CB4,PWM actuator driver (sets channel duty),,,{},{},{}
 0x0280A4,Anti-Lift: pitch-signal gain selector (curve 0x1513C4 by IMU pitch 0xFEBF642E; neutral 0x8000 when disarmed; -> fef005c2),,Anti-Lift Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
@@ -241,9 +241,9 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x030182,,,,{},{},{}
 0x030218,,,,{},{},{}
 0x030296,,,,{},{},{}
-0x030330,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
-0x030364,,,,{},{},{'Fuel': 1}
-0x0303B6,,,,{},{},{'Fuel': 1}
+0x030330,Fuel: injector-timing/fuel-calc stage,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x030364,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0303B6,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x030698,,,,{},{},{}
 0x030716,,,,{},{},{}
 0x0307DC,,,,{},{},{}
@@ -255,16 +255,16 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x030C48,,,,{},{},{}
 0x030E68,,,,{},{},{}
 0x030EF6,,,,{},{},{}
-0x031048,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x031048,Fuel: per-cylinder sequencing/dispatch stage,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x031090,,,,{},{},{}
 0x0310FA,,,,{},{},{}
-0x031142,,,,{},{},{'Fuel': 1}
+0x031142,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x031210,,,,{},{},{}
 0x031256,,,,{},{},{}
 0x0312C2,,,,{},{},{}
 0x03135C,,,,{},{},{}
-0x0313C4,,,,{},{},{'Fuel': 1}
-0x031410,,,,{},{},{'Fuel': 1}
+0x0313C4,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x031410,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x03154E,,,,{},{},{}
 0x0315F6,,,,{},{},{}
 0x031648,,,,{},{},{}
@@ -357,27 +357,27 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0347C4,,,,{},{},{}
 0x034880,,,,{},{},{}
 0x034918,,,,{},{},{}
-0x0349EC,,,,{},{},{'Fuel': 1}
-0x034A20,,,,{},{},{'Fuel': 1}
-0x034A72,,,,{},{},{'Fuel': 1}
+0x0349EC,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x034A20,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x034A72,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x034CD4,,,,{},{},{}
 0x034D86,,,,{},{},{}
 0x034E20,,,,{},{},{}
-0x034EF4,,,,{},{},{'Fuel': 1}
-0x034F42,,,,{},{},{'Fuel': 1}
+0x034EF4,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x034F42,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x035174,,,,{},{},{}
 0x03536A,,,,{},{},{}
 0x0353E6,,,,{},{},{}
-0x035480,,,,{},{},{'Fuel': 1}
-0x0354C8,,,,{},{},{'Fuel': 1}
+0x035480,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0354C8,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x0357DA,,,,{},{},{}
 0x0358B0,,,,{},{},{}
 0x035950,,,,{},{},{}
 0x0359B8,,,,{},{},{}
 0x0359F0,,,,{},{},{}
 0x035A90,,,,{},{},{}
-0x035AF8,,,,{},{},{'Fuel': 1}
-0x035B52,,,,{},{},{'Fuel': 1}
+0x035AF8,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x035B52,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x0360C8,,,,{},{},{}
 0x0361DC,,,,{},{},{}
 0x036274,,,,{},{},{}
@@ -386,11 +386,11 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03682A,,,,{},{},{}
 0x036922,,,,{},{},{}
 0x0369BA,,,,{},{},{}
-0x036B38,,Fuel,,{},{},{}
+0x036B38,Fuel: flag getter 0xFEBF5ED6 bit2,Fuel,,{},{},{}
 0x036B54,flag getter 0xFEBF5ED6 bit3 (Engine Brake),Engine Brake,,{},{},{}
 0x036B70,flag getter 0xFEBF5ED6 bit4 (Engine Brake),Engine Brake,,{},{},{}
-0x036B8C,,Fuel,,{},{},{}
-0x036BA8,,Fuel,,{},{},{}
+0x036B8C,Fuel: flag getter 0xFEBF5ED6 bit5,Fuel,,{},{},{}
+0x036BA8,Fuel: flag getter 0xFEBF5ED6 bit6,Fuel,,{},{},{}
 0x036D6E,flag getter 0xFEBF5ED8 bit4 (read by ESD/ETV),Throttle By Wire,,{},{},{}
 0x037106,flag getter 0xFEBF5EDC bit2 (shared; EB/anti-lift),Engine Brake,,{},{},{}
 0x037122,flag getter 0xFEBF5EDC bit3 (shared; EB/anti-lift),Engine Brake,,{},{},{}
@@ -399,8 +399,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x037D1E,,,,{},{},{}
 0x037FA8,,,,{},{},{}
 0x038016,,,,{},{},{}
-0x038452,,,,{},{},{'Fuel': 1}
-0x0386B6,,,,{},{},{'Fuel': 1}
+0x038452,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0386B6,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x038714,,,,{},{},{}
 0x038924,,,,{},{},{}
 0x03896A,,,,{},{},{}
@@ -499,8 +499,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03BBC4,,,,{},{},{}
 0x03BE3A,HO2: status-bit getter (fef00a01 by channel),HO2 / Closed Loop,,{},{},{}
 0x03BE5A,HO2: status-bit setter (fef00a01 by channel),HO2 / Closed Loop,,{},{},{}
-0x03BEEC,,,,{},{},{'Fuel': 1}
-0x03BFF0,,,,{},{},{'Fuel': 1}
+0x03BEEC,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x03BFF0,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x03C18C,,,,{},{},{}
 0x03C1CA,,,,{},{},{}
 0x03C2B8,HO2: flag getter (fef00a5a/a5b by channel),HO2 / Closed Loop,,{},{},{}
@@ -511,30 +511,30 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03CC08,,,,{},{},{}
 0x03CCD0,,,,{},{},{}
 0x03CECC,,,,{},{},{}
-0x03D258,,,,{},{},{'Fuel': 1}
-0x03D29C,,,,{},{},{'Fuel': 1}
-0x03D364,,,,{},{},{'Fuel': 1}
-0x03D3E0,,,,{},{},{'Fuel': 1}
+0x03D258,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x03D29C,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x03D364,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x03D3E0,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x03D6BC,,,,{},{},{}
 0x03D71A,,,,{},{},{}
 0x03D74E,,,,{},{},{}
 0x03D7A0,,,,{},{},{}
 0x03D7D4,,,,{},{},{}
-0x03D86E,,,,{},{},{'Fuel': 1}
-0x03D8B6,,,,{},{},{'Fuel': 1}
+0x03D86E,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x03D8B6,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x03DA50,,,,{},{},{}
 0x03DAB0,,,,{},{},{}
 0x03DB02,,,,{},{},{}
 0x03DB74,,,,{},{},{}
-0x03DBC6,,,,{},{},{'Fuel': 1}
-0x03DC02,,,,{},{},{'Fuel': 1}
+0x03DBC6,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x03DC02,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x03DD8A,,,,{},{},{}
 0x03DDF6,,,,{},{},{}
 0x03DE48,,,,{},{},{}
 0x03DEC6,,,,{},{},{}
-0x03DF18,,,,{},{},{'Fuel': 1}
-0x03DF4C,,,,{},{},{'Fuel': 1}
-0x03DF8C,,,,{},{},{'Fuel': 1}
+0x03DF18,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x03DF4C,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x03DF8C,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x03E3FA,HO2: heater/reference curve lookup by ECT (curves 0x154F24/0x154F50 -> fef00890/892),HO2 / Closed Loop,,{},{},{}
 0x03E42E,,,,{},{},{}
 0x03E4A6,,,,{},{},{}
@@ -546,8 +546,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03E7D6,,,,{},{},{}
 0x03E83A,,,,{},{},{}
 0x03E956,,,,{},{},{}
-0x03E990,,,,{},{},{'Fuel': 1}
-0x03E9FA,,,,{},{},{'Fuel': 1}
+0x03E990,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x03E9FA,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x03EAE0,,,,{},{},{}
 0x03EB22,,,,{},{},{}
 0x03EB60,,,,{},{},{}
@@ -560,7 +560,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03EDB8,,,,{},{},{}
 0x03EDF6,,,,{},{},{}
 0x03EE5C,,,,{},{},{}
-0x03EEF0,,,,{},{},{'Fuel': 1}
+0x03EEF0,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x03EFAA,,,,{},{},{}
 0x03F032,,,,{},{},{}
 0x03F0BA,,,,{},{},{}
@@ -574,8 +574,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03F9EE,,,,{},{},{}
 0x03FA9C,,,,{},{},{}
 0x03FADC,,,,{},{},{}
-0x03FBB0,,,,{},{},{'Fuel': 1}
-0x03FC48,,,,{},{},{'Fuel': 1}
+0x03FBB0,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x03FC48,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x03FD98,,,,{},{},{}
 0x03FE1C,,,,{},{},{}
 0x03FE82,,,,{},{},{}
@@ -651,26 +651,26 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x042B48,,,,{},{},{}
 0x042B9A,,,,{},{},{}
 0x042BD2,,,,{},{},{}
-0x042C6C,,,,{},{},{'Fuel': 1}
-0x042CA0,,,,{},{},{'Fuel': 1}
-0x042CEC,,,,{},{},{'Fuel': 1}
+0x042C6C,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x042CA0,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x042CEC,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x042F2A,,,,{},{},{}
-0x04307C,,,,{},{},{'Fuel': 1}
-0x0430AC,,,,{},{},{'Fuel': 1}
+0x04307C,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0430AC,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x04318C,IMU/Wheel-speed: validity stage (const 0x172F0D; FUN_0007AD5E),,,{},{},{'IMU / Wheel Speed': 1}
 0x0431D2,,,,{},{},{}
 0x04323E,IMU/Wheel-speed: computation (consts 0x172F0D/0x155B6C; RPM),,,{},{},{'IMU / Wheel Speed': 1}
 0x0432D8,,,,{},{},{}
-0x043340,,,,{},{},{'Fuel': 1}
-0x043374,,,,{},{},{'Fuel': 1}
-0x0433B8,,,,{},{},{'Fuel': 1}
+0x043340,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x043374,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0433B8,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x043588,,,,{},{},{}
 0x043608,,,,{},{},{}
-0x043740,,,,{},{},{'Fuel': 1}
-0x0437DC,,,,{},{},{'Fuel': 1}
+0x043740,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x0437DC,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x0438F0,,,,{},{},{}
 0x043942,,,,{},{},{}
-0x043A94,,,,{},{},{'Fuel': 1}
+0x043A94,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x043AF8,,,,{},{},{}
 0x043C5E,,,,{},{},{}
 0x043D6A,,,,{},{},{}
@@ -680,14 +680,14 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x043FA4,HO2: per-channel monitor computation,,,{'HO2 / Closed Loop': 4},{},{}
 0x044082,,,,{},{},{}
 0x04418E,,,,{},{},{}
-0x0442F4,,,,{},{},{'Fuel': 1}
-0x044378,,,,{},{},{'Fuel': 1}
-0x04441C,,,,{},{},{'Fuel': 1}
-0x044458,,,,{},{},{'Fuel': 1}
+0x0442F4,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x044378,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x04441C,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x044458,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x0444D0,,,,{},{},{}
-0x04457E,,,,{},{},{'Fuel': 1}
-0x044738,,Fuel,,{},{},{}
-0x04479E,,,,{},{},{'Fuel': 1}
+0x04457E,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x044738,Fuel: injector-timing/fuel-calc stage,Fuel,,{},{},{}
+0x04479E,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x0447C8,,,,{},{},{}
 0x044848,,,,{},{},{}
 0x04490E,,,,{},{},{}
@@ -703,13 +703,13 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x044F5C,,,,{},{},{}
 0x045080,,,,{},{},{}
 0x0450C6,,,,{},{},{}
-0x04533E,,,,{},{},{'Fuel': 1}
-0x0453AA,,,,{},{},{'Fuel': 1}
-0x045452,,,,{},{},{'Fuel': 1}
-0x04591C,,,,{},{},{'Fuel': 1}
-0x045972,,,,{},{},{'Fuel': 1}
+0x04533E,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x0453AA,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x045452,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x04591C,Fuel: decel-cut gated helper,,,{},{},{'Fuel': 1}
+0x045972,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x045A64,,,,{},{},{}
-0x045AEC,,,,{},{},{'Fuel': 1}
+0x045AEC,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x045BE0,HO2: per-channel monitor computation,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 3},{'HO2 / Closed Loop': 3}
 0x045D00,,,,{},{},{}
 0x045E64,HO2: per-channel monitor computation,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 8},{'HO2 / Closed Loop': 8}
@@ -726,14 +726,14 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x046CBA,,,,{},{},{}
 0x046D1E,HO2: per-channel compare (threshold 0x155AF4),,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 1},{'HO2 / Closed Loop': 2}
 0x046DEE,,,,{},{},{}
-0x046EA0,,,,{'Fuel': 1},{},{}
-0x047014,,,,{},{},{'Fuel': 1}
-0x047060,,,,{},{},{'Fuel': 1}
+0x046EA0,Fuel: injector-timing/fuel-calc stage,,,{'Fuel': 1},{},{}
+0x047014,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x047060,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x047154,,,,{},{},{}
 0x0471B6,,,,{},{},{}
-0x04726C,,,,{},{},{'Fuel': 1}
-0x0472D6,,,,{},{},{'Fuel': 1}
-0x04759C,,,,{},{},{'Fuel': 1}
+0x04726C,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0472D6,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x04759C,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x047BC4,,,,{},{},{}
 0x047C2E,,,,{},{},{}
 0x047CB6,,,,{},{},{}
@@ -749,16 +749,16 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x048184,,,,{},{},{}
 0x04824C,,,,{},{},{}
 0x0482CE,,,,{},{},{}
-0x048A3E,,,,{},{},{'Fuel': 1}
-0x048A8E,,,,{},{},{'Fuel': 1}
+0x048A3E,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x048A8E,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x048ADC,,,,{},{},{}
 0x048B26,,,,{},{},{}
 0x048C26,,,,{},{},{}
 0x048D40,,,,{},{},{}
 0x048DE4,,,,{},{},{}
-0x048E52,,,,{},{},{'Fuel': 1}
+0x048E52,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x049000,HO2: flag getter (0xFEBF5F3B by channel),HO2 / Closed Loop,,{},{},{}
-0x049322,,,,{},{},{'Fuel': 1}
+0x049322,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x049440,,,,{},{},{}
 0x04947E,,,,{},{},{}
 0x0494E4,,,,{},{},{}
@@ -784,74 +784,74 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x04A344,,,,{},{},{}
 0x04A3E2,,,,{},{},{}
 0x04A482,,,,{},{},{}
-0x04A6A8,,,Fuel,{},{'Fuel': 2},{'Fuel': 2}
-0x04A6EA,,,Fuel,{},{'Fuel': 2},{'Fuel': 2}
-0x04A72C,,,Fuel,{},{'Fuel': 6},{'Fuel': 6}
-0x04A7F0,,,Fuel,{},{'Fuel': 4},{'Fuel': 5}
+0x04A6A8,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 2},{'Fuel': 2}
+0x04A6EA,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 2},{'Fuel': 2}
+0x04A72C,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 6},{'Fuel': 6}
+0x04A7F0,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 4},{'Fuel': 5}
 0x04A8B6,HO2: rich-to-lean proportional-step lookup (map vs RPM; Bank 1/2),Misc (traced),,{},{},{}
-0x04A8E2,,,Fuel,{},{'Fuel': 2},{'Fuel': 3}
+0x04A8E2,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 2},{'Fuel': 3}
 0x04A9F8,HO2: lean-to-rich proportional-step lookup (map vs RPM; Bank 1/2),Misc (traced),,{},{},{}
-0x04AA24,,,Fuel,{},{'Fuel': 2},{'Fuel': 3}
-0x04AE28,,,,{},{},{'Fuel': 1}
+0x04AA24,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 2},{'Fuel': 3}
+0x04AE28,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x04AFB6,,,,{},{},{}
 0x04B2AC,,,,{},{},{}
-0x04B382,,,,{},{},{'Fuel': 1}
+0x04B382,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x04B3C6,,,,{},{},{}
 0x04B3EE,,,,{},{},{}
 0x04B4B4,,,,{},{},{}
 0x04B5FA,,,,{},{},{}
 0x04B6F8,,,,{},{},{}
-0x04B736,,,,{},{},{'Fuel': 1}
-0x04B774,,,,{},{},{'Fuel': 1}
+0x04B736,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x04B774,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x04B920,HO2: ECT-indexed step (ECT 0xFEBF6440),HO2 / Closed Loop,,{},{},{}
 0x04BAF0,,,,{},{},{}
 0x04BB30,,,,{},{},{}
-0x04BB92,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x04BB92,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x04BBF0,,,,{},{},{}
 0x04BC1C,,,,{},{},{}
 0x04BC48,,,,{},{},{}
 0x04BC78,,,,{},{},{}
 0x04BCA4,,,,{},{},{}
 0x04BD7A,,,,{},{},{}
-0x04BDDA,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x04BDDA,Fuel: Unknown Curve 10 lookup (map 0x157CE8),,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x04BE74,,,,{},{},{}
 0x04BF0E,,,,{},{},{}
 0x04BFCE,,,,{},{},{}
 0x04C01E,,,,{},{},{}
 0x04C074,,,,{},{},{}
 0x04C10E,,,,{},{},{}
-0x04C29E,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x04C29E,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x04C328,,,,{},{},{}
-0x04C34E,,,Fuel,{},{'Fuel': 3},{'Fuel': 3}
+0x04C34E,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 3},{'Fuel': 3}
 0x04C422,,,,{},{},{}
 0x04C538,,,,{},{},{}
 0x04C594,,,,{},{},{}
 0x04C610,,,,{},{},{}
 0x04C6E8,fuel enable/cut condition test (vs vehicle speed),Fuel,Fuel,{},{'Fuel': 3},{'Fuel': 3}
 0x04C7CE,,,,{},{},{}
-0x04C85C,,Fuel,,{},{},{}
+0x04C85C,Fuel: Per-Gear Trim vs RPM x TP | 1st (flat inactive) lookup (map 0x1576A0),Fuel,,{},{},{}
 0x04C8D0,fuel enable gate (==0x80),,,{},{},{}
 0x04C92E,EXCV: control computation stage,,,{},{'Fuel': 2},{'Exhaust Control Valve (EXCV)': 3}
 0x04CA04,,,,{},{},{}
-0x04CAC2,,,Fuel,{},{'Fuel': 6},{'Fuel': 7}
-0x04CB50,,,Fuel,{},{'Fuel': 3},{'Fuel': 7}
-0x04CC2A,,,,{},{},{'Fuel': 3}
-0x04CE48,,Fuel,,{},{},{}
+0x04CAC2,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 6},{'Fuel': 7}
+0x04CB50,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 3},{'Fuel': 7}
+0x04CC2A,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 3}
+0x04CE48,Fuel: Cranking Fuel TP Correction (flat) lookup (map 0x1563C4),Fuel,,{},{},{}
 0x04CF7C,,,,{},{},{}
 0x04CFFA,,,,{},{},{}
-0x04D028,,,,{},{},{'Fuel': 1}
-0x04D090,,,,{},{},{'Fuel': 1}
-0x04D104,,,,{},{},{'Fuel': 1}
-0x04D176,,,,{},{},{'Fuel': 1}
-0x04D1EA,,,,{},{},{'Fuel': 1}
-0x04D366,,,,{},{},{'Fuel': 1}
-0x04D43E,,,,{},{},{'Fuel': 1}
+0x04D028,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x04D090,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x04D104,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x04D176,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x04D1EA,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x04D366,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x04D43E,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x04D546,,,,{},{},{}
 0x04D588,,,,{},{},{}
 0x04D68C,per-cylinder primary injector pulse scaler,,,{},{},{}
 0x04D9BC,,,,{},{},{}
 0x04DA54,,,,{},{},{}
-0x04DB8E,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x04DB8E,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x04DBBA,,,,{},{},{}
 0x04DBE8,,,,{},{},{}
 0x04DCD0,,,,{},{},{}
@@ -859,12 +859,12 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x04DDE4,,,,{},{},{}
 0x04DE90,,,,{},{},{}
 0x04DF06,,,,{},{},{}
-0x04E242,,,Fuel,{},{'Fuel': 2},{'Fuel': 2}
-0x04E2A4,,,,{},{},{'Fuel': 2}
+0x04E242,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),,Fuel,{},{'Fuel': 2},{'Fuel': 2}
+0x04E2A4,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),,,{},{},{'Fuel': 2}
 0x04E306,,,,{},{},{}
 0x04E314,,,,{},{},{}
-0x04E332,,,Fuel,{},{'Fuel': 2},{'Fuel': 2}
-0x04E396,,,Fuel,{},{'Fuel': 2},{'Fuel': 3}
+0x04E332,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),,Fuel,{},{'Fuel': 2},{'Fuel': 2}
+0x04E396,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x157010),,Fuel,{},{'Fuel': 2},{'Fuel': 3}
 0x04E454,,,,{},{},{}
 0x04E52A,,,,{},{},{}
 0x04E5FA,injector final-time scaler (deadtime + base*(K-400)/200),,,{},{},{}
@@ -872,25 +872,25 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x04E72A,,,,{},{},{}
 0x04EB34,,,,{},{},{}
 0x04EE84,,,,{},{},{}
-0x04EEB2,,Fuel,,{},{},{}
-0x04EEF4,,Fuel,,{},{},{}
-0x04EF16,,Fuel,,{},{},{}
-0x04F08C,,,,{},{},{'Fuel': 1}
-0x04F0A4,,,,{},{},{'Fuel': 1}
+0x04EEB2,Fuel: ECT Warm-Up Correction | Normal lookup (map 0x1563EC),Fuel,,{},{},{}
+0x04EEF4,Fuel: map/curve reader (0x?),Fuel,,{},{},{}
+0x04EF16,Fuel: map/curve reader (0x?),Fuel,,{},{},{}
+0x04F08C,Fuel: decel-cut gated helper,,,{},{},{'Fuel': 1}
+0x04F0A4,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x04F0E6,,,,{},{},{}
 0x04F16E,,,,{},{},{}
 0x04F1E4,,,,{},{},{}
 0x04F2A8,,,,{},{},{}
 0x04F45E,,,,{},{},{}
 0x04F654,,,,{},{},{}
-0x04F682,,,,{},{},{'Fuel': 1}
-0x04F6CE,,Fuel,,{},{},{}
+0x04F682,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x04F6CE,Fuel: TP x RPM Air-Charge Factor (main) lookup (map 0x156B10),Fuel,,{},{},{}
 0x04F6FE,,,,{},{},{}
-0x04F772,,,,{},{},{'Fuel': 1}
-0x04F998,,,,{},{},{'Fuel': 1}
-0x04F9DA,,,,{},{},{'Fuel': 1}
-0x04FAD8,,,,{},{},{'Fuel': 1}
-0x04FC24,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x04F772,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x04F998,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x04F9DA,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x04FAD8,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x04FC24,Fuel: map/curve reader (0x?),,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x04FCEE,,,,{},{},{}
 0x04FEBC,,,,{},{},{}
 0x04FF2E,idle per-channel servo update,,,{},{},{}
@@ -898,26 +898,26 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x050178,,,,{},{},{}
 0x050306,,,,{},{},{}
 0x050344,,,,{},{},{}
-0x0504DA,,,,{},{},{'Fuel': 1}
-0x05059A,,,Fuel,{},{'Fuel': 2},{'Fuel': 2}
-0x05061C,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x0504DA,Fuel: sensor-indexed correction stage,,,{},{},{'Fuel': 1}
+0x05059A,Fuel: Unknown Curve 16 lookup (map 0x1562A0),,Fuel,{},{'Fuel': 2},{'Fuel': 2}
+0x05061C,Fuel: Fuel Blend - MAP->Throttle Threshold (vs RPM) lookup (map 0x15628C),,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x050716,,,,{},{},{}
-0x0507B2,,Fuel,,{},{},{}
-0x0507D2,,Fuel,,{},{},{}
-0x0508AC,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x0507B2,Fuel: Baro Correction | Secondary Injectors lookup (map 0x156414),Fuel,,{},{},{}
+0x0507D2,Fuel: Baro Correction | Primary Injectors lookup (map 0x156428),Fuel,,{},{},{}
+0x0508AC,Fuel: Afterstart Enrichment vs ECT | Stage 3 (flat) lookup (map 0x1562F0),,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x0509C4,,,,{},{},{}
 0x050A56,,,,{},{},{}
-0x050ADC,,,,{},{},{'Fuel': 1}
+0x050ADC,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x050B42,,,,{},{},{}
 0x050B92,,,,{},{},{}
-0x050BC0,,,,{},{},{'Fuel': 1}
+0x050BC0,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x050C08,,,,{},{},{}
 0x0511AA,,,,{},{},{}
 0x0515D6,,,,{},{},{}
 0x05168C,,,,{},{},{}
 0x051788,,,,{},{},{}
-0x051860,,Fuel,,{},{},{}
-0x0518B2,,Fuel,Engine Brake Control,{},{'Fuel': 1},{'Fuel': 2}
+0x051860,Fuel: injector-timing/fuel-calc stage,Fuel,,{},{},{}
+0x0518B2,Fuel: Engine Brake Control Fuel-Cut Cylinder Pattern vs Speed lookup (map 0x157588),Fuel,Engine Brake Control,{},{'Fuel': 1},{'Fuel': 2}
 0x051EAA,,,,{},{},{}
 0x051F8E,,,,{},{},{}
 0x05205A,,,,{},{},{}
@@ -925,33 +925,33 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05224E,,,,{},{},{}
 0x05227A,,,,{},{},{}
 0x0522F8,,,,{},{},{}
-0x0523FA,,,,{},{},{'Fuel': 1}
-0x052412,,,,{},{},{'Fuel': 1}
+0x0523FA,Fuel: decel-cut gated helper,,,{},{},{'Fuel': 1}
+0x052412,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x0524AC,,,,{},{},{}
-0x052520,,,,{},{},{'Fuel': 1}
+0x052520,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x05256C,,,,{},{},{}
 0x052614,,,,{},{},{}
 0x052654,,,,{},{},{}
-0x0526B6,,Fuel,,{},{},{}
+0x0526B6,Fuel: Decel Fuel Cut Vacuum Threshold vs RPM lookup (map 0x156560),Fuel,,{},{},{}
 0x052710,,,,{},{},{}
-0x05275A,,Fuel,,{},{},{}
-0x05278C,,Fuel,,{},{},{}
+0x05275A,Fuel: Decel Fuel Cut Recovery Fuel Map vs TP x RPM | Set B lookup (map 0x156AC0),Fuel,,{},{},{}
+0x05278C,Fuel: Decel Fuel Cut Recovery Rate vs RPM | Set B lookup (map 0x1565B0),Fuel,,{},{},{}
 0x0527BA,,,,{},{},{}
-0x052866,,Fuel,,{},{},{}
-0x05294E,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x052866,Fuel: Decel Fuel Cut Recovery ECT Factor | Set B lookup (map 0x156588),Fuel,,{},{},{}
+0x05294E,Fuel: Trim D Fuel Map vs TP x RPM lookup (map 0x15695C),,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x052A78,Ignition: RPM-threshold check (map 0x157CAC Correction-14 vs RPM),,Ignition,{},{'Fuel': 1},{'Fuel': 1}
 0x052ABA,,,,{},{},{}
 0x052B48,,,,{},{},{}
 0x052C00,,,,{},{},{}
 0x052F26,,,,{},{},{}
-0x0530A4,,,,{},{},{'Fuel': 1}
+0x0530A4,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x0531EE,Idle: controller reset (clears idle state 0xFEBF60A8/60AA; FUN_00052a66),,,{'Idle Control': 1},{},{}
 0x053224,Sensor: ECT source select (fixed 0x174476 or live ECT 0xFEBF6440 -> 0xFEBF60C0),,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
 0x0532A4,Idle: ISC step computation (const 0x167093; IAT 0xFEBF6443; clamp),,Idle Control,{},{'Fuel': 1},{'Fuel': 1}
 0x05337C,,,,{},{},{}
 0x0534B6,,,,{},{},{}
 0x0534EE,,,,{},{},{}
-0x053564,,,,{},{},{'Fuel': 1}
+0x053564,Fuel: sensor-indexed correction stage,,,{},{},{'Fuel': 1}
 0x053792,Ignition Transient: counter-limit lookup (map 0x1578AC Correction-3 vs RPM),,Ignition,{},{'Fuel': 2},{'Fuel': 2}
 0x053822,Ignition Transient: decay/ECT-factor stage (maps 0x15783C decay + 0x1577F8 ECT factor),,Ignition,{},{'Fuel': 2},{'Fuel': 2}
 0x0538FA,Ignition Transient: one-shot correction (target map 0x157850 TP x RPM; rate curves 0x157C90/0x157AD4),Ignition,Ignition,{},{'Fuel': 1},{'Fuel': 1}
@@ -1136,20 +1136,20 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05C0A2,Diagnostics: DTC/monitor status read by id (returns 99 when fault; id<0x95),HO2 / Closed Loop,,{},{},{}
 0x05C28C,,,,{},{},{}
 0x05C2BC,,,,{},{},{}
-0x05C2CE,,,,{},{},{'Fuel': 1}
-0x05C3F6,,,,{},{},{'Fuel': 1}
+0x05C2CE,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x05C3F6,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x05C5E0,Meter: fuel-consumption scaling (maps RPM Factor + IAT Factor),,Meter / Dash,{},{'Fuel': 1},{'Fuel': 1}
-0x05C6CC,,,,{},{},{'Fuel': 1}
-0x05C784,,,,{},{},{'Fuel': 2}
-0x05C8FE,,,,{},{},{'Fuel': 1}
-0x05C9C0,,,,{},{},{'Fuel': 1}
-0x05CA80,,,,{},{},{'Fuel': 1}
+0x05C6CC,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x05C784,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 2}
+0x05C8FE,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x05C9C0,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x05CA80,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x05CBA0,,,,{},{},{}
 0x05CBD2,,,,{},{},{}
 0x05CC00,,,,{},{},{}
-0x05CCD6,,,,{},{},{'Fuel': 1}
-0x05CD2C,,,,{},{},{'Fuel': 1}
-0x05CDB4,,,,{},{},{'Fuel': 1}
+0x05CCD6,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x05CD2C,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x05CDB4,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x05CDF6,IMU/Wheel-speed: enable/validity gate (consts 0x174487/8E; gear; FUN_00036D6E),,,{},{},{'IMU / Wheel Speed': 2}
 0x05CE7C,EVAP: enable gate (const 0x172EEE),,,{},{'EVAP Purge': 1},{}
 0x05CEAC,,,,{},{},{}
@@ -1167,8 +1167,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05D3B8,,,,{},{},{}
 0x05D41E,,,,{},{},{}
 0x05D46C,,,,{},{},{}
-0x05D49A,,,,{},{},{'Fuel': 1}
-0x05D4B6,,,,{},{},{'Fuel': 1}
+0x05D49A,Fuel: decel-cut gated helper,,,{},{},{'Fuel': 1}
+0x05D4B6,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x05D718,,,,{},{},{}
 0x05D880,,,,{},{},{}
 0x05D90C,,,,{},{},{}
@@ -1183,12 +1183,12 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05E0E0,,,,{},{},{}
 0x05E204,,,,{},{},{}
 0x05E440,Steering Damper: DTC aggregator (fault-summary bit when DTC 0x44/45/46/7E/5A active and enabled),,,{},{},{'Steering Damper': 1}
-0x06206A,,,,{},{},{'Fuel': 1}
-0x0620D0,,,,{},{},{'Fuel': 1}
-0x062136,,,,{},{},{'Fuel': 1}
-0x06219C,,,,{},{},{'Fuel': 1}
-0x062202,,,,{},{},{'Fuel': 1}
-0x062268,,,,{},{},{'Fuel': 1}
+0x06206A,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0620D0,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x062136,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x06219C,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x062202,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x062268,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x0623E6,,,,{},{},{}
 0x062444,,,,{},{},{}
 0x0626B6,,,,{},{},{}
@@ -1223,10 +1223,10 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x063B5E,,,,{},{},{}
 0x063BAA,,,,{},{},{}
 0x063BF8,,,,{},{},{}
-0x063D8A,,,,{},{},{'Fuel': 1}
-0x063DF2,,,,{},{},{'Fuel': 1}
-0x063E5A,,,,{},{},{'Fuel': 1}
-0x063EC4,,,,{},{},{'Fuel': 1}
+0x063D8A,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x063DF2,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x063E5A,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x063EC4,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x06406A,,,,{},{},{}
 0x064506,rev limiter (engine-RPM fuel cut),,,{},{},{}
 0x06463C,,,,{},{},{}
@@ -1260,9 +1260,9 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x065926,,,,{},{},{}
 0x065952,,,,{},{},{}
 0x0659E2,,,,{},{},{}
-0x065A0E,,,,{},{},{'Fuel': 1}
-0x065A6A,,,,{},{},{'Fuel': 1}
-0x065B08,,,,{},{},{'Fuel': 1}
+0x065A0E,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x065A6A,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x065B08,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x065C2E,,,,{},{},{}
 0x065CDE,,,,{},{},{}
 0x065DD8,,,,{},{},{}
@@ -1292,18 +1292,18 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x066B4C,,,,{},{},{}
 0x066BF4,,,,{},{},{}
 0x066C62,,,,{},{},{}
-0x066CA2,,,,{},{},{'Fuel': 1}
+0x066CA2,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x066CF2,,,,{},{},{}
-0x066DF8,,,,{},{},{'Fuel': 1}
-0x066E3A,,,,{},{},{'Fuel': 1}
-0x066E7C,,,,{},{},{'Fuel': 1}
-0x066EEC,,,,{},{},{'Fuel': 1}
-0x066FBE,,,,{},{},{'Fuel': 1}
-0x067018,,,,{},{},{'Fuel': 1}
-0x06709E,,,,{},{},{'Fuel': 1}
-0x0670DE,,,,{},{},{'Fuel': 1}
+0x066DF8,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x066E3A,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x066E7C,Fuel: EVAP Purge Enable Threshold Curve lookup (map 0x1714CC),,,{},{},{'Fuel': 1}
+0x066EEC,Fuel: sensor-indexed correction stage,,,{},{},{'Fuel': 1}
+0x066FBE,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x067018,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x06709E,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x0670DE,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x06716E,,,,{},{},{}
-0x06719A,,,,{},{},{'Fuel': 1}
+0x06719A,Fuel: sensor-indexed correction stage,,,{},{},{'Fuel': 1}
 0x067750,,,,{},{},{}
 0x067820,,,,{},{},{}
 0x0679F8,,,,{},{},{}
@@ -1324,18 +1324,18 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x06836A,,,,{},{},{}
 0x06A55C,,,,{},{},{}
 0x06D3C4,,,,{},{},{}
-0x06D4CC,,,,{},{},{'Fuel': 1}
+0x06D4CC,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x06D7DA,,,,{},{},{}
 0x06D850,,,,{},{},{}
-0x06D8A0,,,,{},{},{'Fuel': 1}
-0x06DC64,,,,{},{},{'Fuel': 1}
-0x06DE1E,,,,{},{},{'Fuel': 1}
+0x06D8A0,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x06DC64,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x06DE1E,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x06DFCC,,,,{},{},{}
 0x06E02C,,,,{},{},{}
 0x06E150,Sensor: scaling computation stage,,Sensor Scaling,{},{'Sensors': 14},{'Sensor Scaling': 14}
 0x06E2DE,,,,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x06E36C,,,,{},{},{}
-0x06F708,,,,{},{},{'Fuel': 1}
+0x06F708,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x072C00,,,,{},{},{}
 0x074C30,,,,{},{},{}
 0x074C9C,,,,{},{},{'Quickshifter': 1}
@@ -1417,9 +1417,9 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x07A684,,,,{},{},{}
 0x07A6D0,,,,{},{},{}
 0x07A712,,,,{},{},{}
-0x07A876,,,,{},{},{'Fuel': 1}
-0x07A8C8,,,,{},{},{'Fuel': 1}
-0x07A90E,,,,{},{},{'Fuel': 1}
+0x07A876,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x07A8C8,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x07A90E,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
 0x07A96E,Speed Monitor: curve reader (map 0x171B10/0x171B50 by RPM),,Speed Monitor,{},{'Speed/Wheel': 1},{'IMU / Wheel Speed': 1}
 0x07AA22,,,,{},{},{}
 0x07AA60,Speed Monitor: curve reader (map 0x171524),,Speed Monitor,{},{'Speed/Wheel': 2},{'IMU / Wheel Speed': 3}
@@ -1553,7 +1553,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x083982,,,,{},{},{}
 0x0839F2,,,,{},{},{}
 0x083A4A,,,,{},{},{}
-0x083A80,,Fuel,,{},{},{}
+0x083A80,Fuel: flag getter 0xFEBF6492 bit0,Fuel,,{},{},{}
 0x083A9C,,,,{},{},{}
 0x083AE4,flag getter 0xFEBF6493 bit0,Throttle By Wire,,{},{},{}
 0x083B3C,,,,{},{},{}
@@ -1572,21 +1572,21 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x084C06,,,,{},{},{}
 0x084CD0,,,,{},{},{}
 0x084DC0,Sensor: gear-position decode/scaling,,Sensor Scaling,{},{'Sensors': 2},{'Sensor Scaling': 16}
-0x0850B6,,,,{},{},{'Fuel': 1}
-0x0850E0,,,,{},{},{'Fuel': 1}
-0x0851FA,,,,{},{},{'Fuel': 1}
-0x08521E,,,,{},{},{'Fuel': 1}
+0x0850B6,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0850E0,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x0851FA,Fuel: decel-cut gated helper,,,{},{},{'Fuel': 1}
+0x08521E,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x08525C,,,,{},{},{}
 0x085356,,,,{},{},{}
 0x0853A8,,,,{},{},{}
 0x085576,,,,{},{},{}
-0x08563C,,,,{},{},{'Fuel': 1}
-0x08577A,,,,{},{},{'Fuel': 1}
-0x0857C6,,,,{},{},{'Fuel': 1}
+0x08563C,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x08577A,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 1}
+0x0857C6,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x085840,,,,{},{},{}
 0x0858C8,,,,{},{},{}
 0x08591A,,,,{},{},{}
-0x085AD4,,,,{},{},{'Fuel': 1}
+0x085AD4,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x085BCE,,,,{},{},{}
 0x085C5E,,,,{},{},{}
 0x085DBE,flag getter 0xFEBF649E bit0,Throttle By Wire,,{},{},{}
@@ -1667,8 +1667,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x08A2E2,,,,{},{},{}
 0x08A400,,,,{},{},{}
 0x08A420,,,,{},{},{}
-0x08A502,,,,{},{},{'Fuel': 1}
-0x08A52C,,,,{},{},{'Fuel': 1}
+0x08A502,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
+0x08A52C,Fuel: per-cylinder sequencing/dispatch stage,,,{},{},{'Fuel': 1}
 0x08A606,,,,{},{},{}
 0x08A71A,,,,{},{},{}
 0x08A7BA,,,,{},{},{}
@@ -2125,4 +2125,4 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0BC79A,,,,{},{},{}
 0x0C8C64,,,,{},{},{}
 0x154FA4,,,,{},{},{}
-0x160D1E,,,,{},{},{'Fuel': 4}
+0x160D1E,Fuel: injector-timing/fuel-calc stage,,,{},{},{'Fuel': 4}

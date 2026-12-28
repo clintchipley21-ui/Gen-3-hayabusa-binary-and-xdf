@@ -36,7 +36,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x01B582,,,reads-only-unverified-scalars,,3 items: 3 operand,uVar7 = (uint)DAT_0017446f;
 0x01B6B4,,,reads-only-unverified-scalars,,"4 items: 3 gain, 1 operand",(*(uint *)(unaff_gp + -0x6a70) <= (uint)DAT_001742b4)) {
 0x01DF42,output-enable helper,Core,curated,MEDIUM,,
-0x01F278,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x01F278,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x024C5A,PWM duty setter,Core,curated,MEDIUM,,
 0x024CB4,PWM actuator driver (sets channel duty),Core,curated,HIGH,,
 0x0280A4,Anti-Lift: pitch-signal gain selector (curve 0x1513C4 by IMU pitch 0xFEBF642E; neutral 0x8000 when disarmed; -> fef005c2),Anti-Lift Control,curated,HIGH,1 items: 1 threshold,if ((((uVar3 < uVar2) && (uVar1 < uVar2)) || (iVar4 == 1)) ||
@@ -241,9 +241,9 @@ address,name,subsystem,basis,confidence,reads,example
 0x030182,,,reads-only-unverified-scalars,,3 items: 3 threshold,if ((uVar1 < DAT_00155b80) || (DAT_00155b82 < uVar1)) {
 0x030218,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
 0x030296,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
-0x030330,,Fuel,function-index subsystem,MEDIUM,1 items: 1 operand,if (DAT_0017447c == '\0') {
-0x030364,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0303B6,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x030330,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 items: 1 operand,if (DAT_0017447c == '\0') {
+0x030364,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0303B6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x030698,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar2 = (uint)DAT_00155c7e;
 0x030716,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar1 = DAT_00155c7d;
 0x0307DC,,,reads-only-unverified-scalars,,1 items: 1 operand,if ((cVar1 == '\x01') || ((iVar2 == 1 && (DAT_00155bdd != '\0')))) {
@@ -255,16 +255,16 @@ address,name,subsystem,basis,confidence,reads,example
 0x030C48,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar2 >= DAT_00155bb4;
 0x030E68,,,reads-only-unverified-scalars,,2 items: 2 operand,if (*(byte *)(unaff_gp + -0x5bc0) < DAT_00155bec || *(byte *)(unaff_gp + -0x5bbd
 0x030EF6,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 operand",if ((uVar1 < uVar2) || (uVar3 < uVar1)) {
-0x031048,,Fuel,function-index subsystem,MEDIUM,1 items: 1 operand,for (bVar1 = 0; bVar1 < (byte)((DAT_001670f8 != '\0') * '\x02' + (DAT_001670f8 =
+0x031048,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 items: 1 operand,for (bVar1 = 0; bVar1 < (byte)((DAT_001670f8 != '\0') * '\x02' + (DAT_001670f8 =
 0x031090,,,reads-only-unverified-scalars,,2 calibration refs,
 0x0310FA,,,reads-only-unverified-scalars,,2 items: 2 operand,((DAT_00155bef == -0x80 || (*(byte *)(unaff_gp + -0x5d36) <= DAT_00155bee)))) {
-0x031142,,Fuel,attributed by items read,LOW,1 items: 1 operand,cVar1 = DAT_00155beb;
+0x031142,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 items: 1 operand,cVar1 = DAT_00155beb;
 0x031210,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar1 = DAT_00172f06;
 0x031256,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar2 >= uVar3;
 0x0312C2,,,reads-only-unverified-scalars,,2 items: 2 threshold,bVar1 = uVar2 < uVar4;
 0x03135C,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar2 >= uVar3;
-0x0313C4,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x031410,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x0313C4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x031410,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x03154E,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar4 < uVar3;
 0x0315F6,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (DAT_00155b26 <= _DAT_fef006f8) {
 0x031648,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (DAT_00155b2a <= _DAT_fef006fa) {
@@ -357,27 +357,27 @@ address,name,subsystem,basis,confidence,reads,example
 0x0347C4,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar2 = DAT_00155be8;
 0x034880,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = bVar2 >= bVar3;
 0x034918,,,reads-only-unverified-scalars,,1 calibration refs,
-0x0349EC,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x034A20,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x034A72,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x0349EC,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x034A20,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x034A72,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x034CD4,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar2 = DAT_00155be6;
 0x034D86,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = bVar2 >= bVar3;
 0x034E20,,,reads-only-unverified-scalars,,1 calibration refs,
-0x034EF4,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x034F42,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x034EF4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x034F42,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x035174,,,reads-only-unverified-scalars,,"10 items: 9 threshold, 1 operand",else if ((((bVar15 <= bVar2) && (uVar8 <= uVar4)) &&
 0x03536A,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
 0x0353E6,,,reads-only-unverified-scalars,,1 calibration refs,
-0x035480,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0354C8,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x035480,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0354C8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x0357DA,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar2 = DAT_00155c18;
 0x0358B0,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar2 >= uVar3;
 0x035950,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar2 >= uVar3;
 0x0359B8,,,reads-only-unverified-scalars,,1 calibration refs,
 0x0359F0,,,reads-only-unverified-scalars,,1 calibration refs,
 0x035A90,,,reads-only-unverified-scalars,,1 calibration refs,
-0x035AF8,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x035B52,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x035AF8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x035B52,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x0360C8,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",(((uVar3 < uVar2 && (uVar2 < 0x333)) && (-1 < (int)((uint)bVar1 << 0x1d))))) {
 0x0361DC,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar7 = (uint)DAT_00155bfd;
 0x036274,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar7 = (uint)DAT_00155bfe;
@@ -386,11 +386,11 @@ address,name,subsystem,basis,confidence,reads,example
 0x03682A,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 operand",if ((((iVar10 == 0) && (cVar6 == -0x80)) && (uVar4 < uVar3)) &&
 0x036922,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar6 = (uint)DAT_00155bfa;
 0x0369BA,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar6 = (uint)DAT_00155bfb;
-0x036B38,,Fuel,hand-traced (trace-*.c),MEDIUM,,
+0x036B38,Fuel: flag getter 0xFEBF5ED6 bit2,Fuel,curated,MEDIUM,,
 0x036B54,flag getter 0xFEBF5ED6 bit3 (Engine Brake),Engine Brake,curated,MEDIUM,,
 0x036B70,flag getter 0xFEBF5ED6 bit4 (Engine Brake),Engine Brake,curated,MEDIUM,,
-0x036B8C,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x036BA8,,Fuel,hand-traced (trace-*.c),MEDIUM,,
+0x036B8C,Fuel: flag getter 0xFEBF5ED6 bit5,Fuel,curated,MEDIUM,,
+0x036BA8,Fuel: flag getter 0xFEBF5ED6 bit6,Fuel,curated,MEDIUM,,
 0x036D6E,flag getter 0xFEBF5ED8 bit4 (read by ESD/ETV),Throttle By Wire,curated,MEDIUM,,
 0x037106,flag getter 0xFEBF5EDC bit2 (shared; EB/anti-lift),Engine Brake,curated,MEDIUM,,
 0x037122,flag getter 0xFEBF5EDC bit3 (shared; EB/anti-lift),Engine Brake,curated,MEDIUM,,
@@ -399,8 +399,8 @@ address,name,subsystem,basis,confidence,reads,example
 0x037D1E,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar8 = (uint)DAT_00155c28;
 0x037FA8,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar8 = (uint)DAT_00155c29;
 0x038016,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar8 = (uint)DAT_00155c2a;
-0x038452,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0386B6,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x038452,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0386B6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x038714,,,reads-only-unverified-scalars,,3 items: 3 threshold,if ((bVar1 && uVar9 <= uVar6) && (uVar14 == 1)) {
 0x038924,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 threshold",cVar1 = DAT_00155c14;
 0x03896A,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar1 <= uVar2) {
@@ -499,8 +499,8 @@ address,name,subsystem,basis,confidence,reads,example
 0x03BBC4,,,reads-only-unverified-scalars,,1 calibration refs,
 0x03BE3A,HO2: status-bit getter (fef00a01 by channel),HO2 / Closed Loop,curated,MEDIUM,,
 0x03BE5A,HO2: status-bit setter (fef00a01 by channel),HO2 / Closed Loop,curated,MEDIUM,,
-0x03BEEC,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03BFF0,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x03BEEC,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x03BFF0,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x03C18C,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_00155a00 <= _DAT_fef00a48) {
 0x03C1CA,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar1 <= uVar2) {
 0x03C2B8,HO2: flag getter (fef00a5a/a5b by channel),HO2 / Closed Loop,curated,MEDIUM,,
@@ -511,30 +511,30 @@ address,name,subsystem,basis,confidence,reads,example
 0x03CC08,,,reads-only-unverified-scalars,,1 items: 1 operand,else if ((iVar5 == 1) && (DAT_00155c4c <= *(byte *)(param_1 + 0xfef00a52))) {
 0x03CCD0,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 gain",if ((DAT_00155a02 <= uVar4) || (bVar2)) {
 0x03CECC,,,reads-only-unverified-scalars,,3 items: 3 threshold,if (((uVar4 < uVar2) || (uVar5 < uVar1)) || (uVar6 < uVar3)) {
-0x03D258,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03D29C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03D364,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03D3E0,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x03D258,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x03D29C,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x03D364,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x03D3E0,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x03D6BC,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar1 = DAT_00155c4e;
 0x03D71A,,,reads-only-unverified-scalars,,1 items: 1 threshold,if ((uVar2 < uVar1) || (iVar3 != 1)) {
 0x03D74E,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
 0x03D7A0,,,reads-only-unverified-scalars,,1 calibration refs,
 0x03D7D4,,,reads-only-unverified-scalars,,1 calibration refs,
-0x03D86E,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03D8B6,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x03D86E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x03D8B6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x03DA50,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar1 = DAT_00155c4f;
 0x03DAB0,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
 0x03DB02,,,reads-only-unverified-scalars,,2 items: 2 threshold,if ((((iVar4 == 0) && (cVar2 == -0x80)) && (DAT_00155a12 < uVar1)) && (uVar1 <= 
 0x03DB74,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
-0x03DBC6,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03DC02,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x03DBC6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x03DC02,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x03DD8A,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",if ((((iVar6 == 0) && (cVar4 != '\0')) && (cVar3 == -0x80)) && (uVar1 <= uVar2))
 0x03DDF6,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
 0x03DE48,,,reads-only-unverified-scalars,,1 items: 1 threshold,((uVar2 < uVar1 && (uVar1 <= uVar3)))) {
 0x03DEC6,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
-0x03DF18,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03DF4C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03DF8C,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x03DF18,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x03DF4C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x03DF8C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x03E3FA,HO2: heater/reference curve lookup by ECT (curves 0x154F24/0x154F50 -> fef00890/892),HO2 / Closed Loop,curated,MEDIUM,,
 0x03E42E,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar2 = DAT_00155c50;
 0x03E4A6,,,reads-only-unverified-scalars,,1 calibration refs,
@@ -546,8 +546,8 @@ address,name,subsystem,basis,confidence,reads,example
 0x03E7D6,,,reads-only-unverified-scalars,,1 calibration refs,
 0x03E83A,,,reads-only-unverified-scalars,,2 items: 2 threshold,if ((cVar5 == '\x01' && uVar3 <= uVar1) || (cVar6 == '\x01' && uVar4 <= uVar2)) 
 0x03E956,,,reads-only-unverified-scalars,,2 items: 2 threshold,"FUN_0003e37e(param_1,DAT_00155a1a < uVar1 && uVar1 < DAT_00155a1c);"
-0x03E990,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03E9FA,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x03E990,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x03E9FA,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x03EAE0,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",if (((iVar4 == 0) && (uVar1 <= uVar3)) && (cVar2 == -0x80)) {
 0x03EB22,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_00155a30 <= _DAT_fef00a94) {
 0x03EB60,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",if (((iVar4 == 0) && (uVar3 <= uVar1)) && (cVar2 == -0x80)) {
@@ -560,7 +560,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x03EDB8,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_00155a40 <= _DAT_fef00a9c) {
 0x03EDF6,,,reads-only-unverified-scalars,,2 items: 2 threshold,(((uVar2 <= uVar6 && (uVar6 < uVar1)) || ((uVar3 < uVar6 && (uVar6 <= uVar4)))))
 0x03EE5C,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_00155a42 <= _DAT_fef00a9e) {
-0x03EEF0,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x03EEF0,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x03EFAA,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (bVar2 <= bVar3) {
 0x03F032,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (bVar2 <= bVar3) {
 0x03F0BA,,,reads-only-unverified-scalars,,1 items: 1 bitmask,bVar1 = (bVar2 & DAT_00155c58) != 0;
@@ -574,8 +574,8 @@ address,name,subsystem,basis,confidence,reads,example
 0x03F9EE,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand","((cVar2 == -0x80 && ((iVar5 == 1 && (uVar1 <= _DAT_fef00ac4)))))) || (iVar4 = 0,"
 0x03FA9C,,,reads-only-unverified-scalars,,1 calibration refs,
 0x03FADC,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = _DAT_fef00ab8 >= DAT_00155a66;
-0x03FBB0,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x03FC48,,Fuel,attributed by items read,LOW,3 calibration refs,
+0x03FBB0,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x03FC48,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,3 calibration refs,
 0x03FD98,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar1 = DAT_00155c62;
 0x03FE1C,,,reads-only-unverified-scalars,,2 items: 2 operand,if (((((DAT_fef00af2 & 1) == 0) || (*(ushort *)(unaff_gp + -0x5c86) < DAT_00155a
 0x03FE82,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar2 = (uint)DAT_00155a82;
@@ -651,26 +651,26 @@ address,name,subsystem,basis,confidence,reads,example
 0x042B48,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 <= uVar1) {
 0x042B9A,,,reads-only-unverified-scalars,,1 calibration refs,
 0x042BD2,,,reads-only-unverified-scalars,,1 calibration refs,
-0x042C6C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x042CA0,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x042CEC,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x042C6C,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x042CA0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x042CEC,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x042F2A,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 operand",if ((uVar1 < uVar2) || (uVar3 < uVar1)) {
-0x04307C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0430AC,,Fuel,attributed by items read,LOW,1 items: 1 operand,cVar1 = DAT_00155c82;
+0x04307C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0430AC,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 items: 1 operand,cVar1 = DAT_00155c82;
 0x04318C,IMU/Wheel-speed: validity stage (const 0x172F0D; FUN_0007AD5E),IMU / Wheel Speed,curated,LOW,1 calibration refs,
 0x0431D2,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar2 >= uVar3;
 0x04323E,IMU/Wheel-speed: computation (consts 0x172F0D/0x155B6C; RPM),IMU / Wheel Speed,curated,LOW,2 items: 2 threshold,bVar1 = uVar2 < uVar4;
 0x0432D8,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar2 >= uVar3;
-0x043340,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x043374,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0433B8,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x043340,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x043374,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0433B8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x043588,,,reads-only-unverified-scalars,,1 items: 1 operand,if (((cVar2 == '\0') || (iVar4 != 0)) || (DAT_00155c8c != -0x80)) {
 0x043608,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar1 = uVar2 >= DAT_00155bba;
-0x043740,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0437DC,,Fuel,attributed by items read,LOW,1 items: 1 map,uVar3 = (&DAT_00155898)[uVar5];
+0x043740,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x0437DC,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 items: 1 map,uVar3 = (&DAT_00155898)[uVar5];
 0x0438F0,,,reads-only-unverified-scalars,,1 items: 1 bitmask,if ((DAT_00155c8e & *(byte *)(unaff_gp + -0x5bbe)) == 0) {
 0x043942,,,reads-only-unverified-scalars,,"7 items: 4 map, 2 threshold, 1 operand",((*(ushort *)(&DAT_00155890 + iVar4) <= uVar3 &&
-0x043A94,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x043A94,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x043AF8,,,reads-only-unverified-scalars,,4 calibration refs,
 0x043C5E,,,reads-only-unverified-scalars,,1 items: 1 map,uVar2 = *(ushort *)(&DAT_001558a8 + iVar5);
 0x043D6A,,,reads-only-unverified-scalars,,2 items: 2 threshold,(((uVar2 < DAT_00155bc0 && (DAT_00155bc2 < uVar1)) && (DAT_00155bc4 < uVar4)))) 
@@ -680,14 +680,14 @@ address,name,subsystem,basis,confidence,reads,example
 0x043FA4,HO2: per-channel monitor computation,HO2 / Closed Loop,curated,LOW,1 items: 1 gain,"uVar9 = FUN_000a1bf6(uVar9 + 1,(uint)bVar1 + (uint)DAT_00155c8d * (uint)!bVar1);"
 0x044082,,,reads-only-unverified-scalars,,3 calibration refs,
 0x04418E,,,reads-only-unverified-scalars,,3 calibration refs,
-0x0442F4,,Fuel,attributed by items read,LOW,2 calibration refs,
-0x044378,,Fuel,attributed by items read,LOW,2 calibration refs,
-0x04441C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x044458,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x0442F4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,2 calibration refs,
+0x044378,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,2 calibration refs,
+0x04441C,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x044458,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x0444D0,,,reads-only-unverified-scalars,,1 calibration refs,
-0x04457E,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x044738,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x04479E,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x04457E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x044738,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,,
+0x04479E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x0447C8,,,reads-only-unverified-scalars,,6 items: 6 operand,if ((((*(ushort *)(unaff_gp + -0x5c5e) < DAT_00155b9e) ||
 0x044848,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 operand",if ((((DAT_00155c8a == -0x80) || (iVar4 == 1)) && (iVar5 == 1)) && (DAT_00155b86
 0x04490E,,,reads-only-unverified-scalars,,2 items: 2 operand,cVar3 = DAT_00155c86;
@@ -703,13 +703,13 @@ address,name,subsystem,basis,confidence,reads,example
 0x044F5C,,,reads-only-unverified-scalars,,1 items: 1 threshold,iVar5 = iVar5 * (uint)(uVar1 <= uVar4);
 0x045080,,,reads-only-unverified-scalars,,1 items: 1 threshold,bVar2 = DAT_00155bae < uVar1;
 0x0450C6,,,reads-only-unverified-scalars,,1 calibration refs,
-0x04533E,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0453AA,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x045452,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04591C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x045972,,Fuel,attributed by items read,LOW,2 calibration refs,
+0x04533E,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x0453AA,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x045452,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x04591C,Fuel: decel-cut gated helper,Fuel,curated,LOW,1 calibration refs,
+0x045972,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,2 calibration refs,
 0x045A64,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar4 = (uint)DAT_00155ae6;
-0x045AEC,,Fuel,attributed by items read,LOW,1 items: 1 operand,if ((DAT_001670f8 == '\x01') && (DAT_001670f9 != -0x80)) {
+0x045AEC,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 items: 1 operand,if ((DAT_001670f8 == '\x01') && (DAT_001670f9 != -0x80)) {
 0x045BE0,HO2: per-channel monitor computation,HO2 / Closed Loop,curated,LOW,"3 items: 2 threshold, 1 map",((iVar8 >> 8 == 1 && ((iVar9 == 0 && ((&DAT_00155aba)[param_1] == -0x80)))))) &&
 0x045D00,,,reads-only-unverified-scalars,,7 items: 7 threshold,if ((((iVar14 == 0) && (uVar4 <= uVar1)) && (uVar1 < uVar5)) &&
 0x045E64,HO2: per-channel monitor computation,HO2 / Closed Loop,curated,LOW,"8 items: 7 threshold, 1 operand",if (((((iVar15 == 1) && (uVar4 <= _DAT_fef00c3c)) && (iVar14 == 0)) &&
@@ -726,14 +726,14 @@ address,name,subsystem,basis,confidence,reads,example
 0x046CBA,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar1 = DAT_00155c6e;
 0x046D1E,HO2: per-channel compare (threshold 0x155AF4),HO2 / Closed Loop,curated,MEDIUM,1 items: 1 unref,
 0x046DEE,,,reads-only-unverified-scalars,,2 items: 2 operand,if ((DAT_00155c6c == -0x80) && (DAT_00155af6 <= *(ushort *)(param_1 * 2 + -0x10f
-0x046EA0,,Fuel,attributed by items read,LOW,,
-0x047014,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x047060,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x046EA0,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,,
+0x047014,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x047060,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x047154,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar4 = (uint)DAT_00155ae4;
 0x0471B6,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_00155aea <= *(ushort *)(iVar1 + -0x10ff414)) {
-0x04726C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0472D6,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04759C,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x04726C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0472D6,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x04759C,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x047BC4,,,reads-only-unverified-scalars,,2 items: 2 threshold,bVar5 = (uVar1 < uVar3) + bVar5 * (uVar3 <= uVar1);
 0x047C2E,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar5 = (uint)DAT_00155bcc;
 0x047CB6,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar3 = (uint)DAT_00155bca;
@@ -749,16 +749,16 @@ address,name,subsystem,basis,confidence,reads,example
 0x048184,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 operand",if ((uVar1 < DAT_00155bd8) || (iVar3 != 1)) {
 0x04824C,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar1 = DAT_00155c91;
 0x0482CE,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_00155bd6 <= _DAT_fef00c82) {
-0x048A3E,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x048A8E,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x048A3E,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x048A8E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x048ADC,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar1 = DAT_0016710d;
 0x048B26,,,reads-only-unverified-scalars,,"6 items: 4 operand, 2 threshold",uVar9 = DAT_00167018;
 0x048C26,,,reads-only-unverified-scalars,,"10 items: 6 threshold, 4 operand",((uVar4 <= uVar3 && ((uVar3 <= uVar5 && (uVar6 <= uVar2)))))) &&
 0x048D40,,,reads-only-unverified-scalars,,1 items: 1 threshold,sVar8 = sVar4 * (ushort)(uVar2 <= uVar5) + sVar8 * (ushort)(uVar2 > uVar5);
 0x048DE4,,,reads-only-unverified-scalars,,1 items: 1 threshold,iVar8 = iVar8 * (uint)(uVar4 < uVar1);
-0x048E52,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x048E52,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x049000,HO2: flag getter (0xFEBF5F3B by channel),HO2 / Closed Loop,curated,MEDIUM,,
-0x049322,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x049322,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x049440,,,reads-only-unverified-scalars,,2 items: 2 threshold,if ((uint)(uVar1 < DAT_00166f88) +
 0x04947E,,,reads-only-unverified-scalars,,2 items: 2 threshold,if ((uint)(uVar1 < DAT_00166f8c) +
 0x0494E4,,,reads-only-unverified-scalars,,4 items: 4 threshold,if (((iVar7 == 1) && (bVar3 <= bVar2)) && (bVar2 <= bVar4)) {
@@ -784,74 +784,74 @@ address,name,subsystem,basis,confidence,reads,example
 0x04A344,,,reads-only-unverified-scalars,,"4 items: 2 threshold, 2 operand",(((uVar1 <= _DAT_febf6020 && (_DAT_febf6020 <= uVar2)) &&
 0x04A3E2,,,reads-only-unverified-scalars,,2 items: 2 threshold,((uVar1 < uVar6 || (uVar7 < uVar1)))) ||
 0x04A482,,,reads-only-unverified-scalars,,4 calibration refs,
-0x04A6A8,,Fuel,function-index subsystem,MEDIUM,2 items: 2 operand,ppuVar1 = &PTR_PTR_DAT_00155cac;
-0x04A6EA,,Fuel,function-index subsystem,MEDIUM,2 items: 2 operand,ppuVar1 = &PTR_PTR_DAT_00155cbc;
-0x04A72C,,Fuel,function-index subsystem,MEDIUM,"6 items: 5 operand, 1 map",ppuVar4 = &PTR_PTR_DAT_00155cec;
-0x04A7F0,,Fuel,function-index subsystem,MEDIUM,4 items: 4 operand,ppuVar3 = &PTR_PTR_DAT_00155cdc;
+0x04A6A8,Fuel: map/curve reader (0x?),Fuel,curated,LOW,2 items: 2 operand,ppuVar1 = &PTR_PTR_DAT_00155cac;
+0x04A6EA,Fuel: map/curve reader (0x?),Fuel,curated,LOW,2 items: 2 operand,ppuVar1 = &PTR_PTR_DAT_00155cbc;
+0x04A72C,Fuel: map/curve reader (0x?),Fuel,curated,LOW,"6 items: 5 operand, 1 map",ppuVar4 = &PTR_PTR_DAT_00155cec;
+0x04A7F0,Fuel: map/curve reader (0x?),Fuel,curated,LOW,4 items: 4 operand,ppuVar3 = &PTR_PTR_DAT_00155cdc;
 0x04A8B6,HO2: rich-to-lean proportional-step lookup (map vs RPM; Bank 1/2),HO2 / Closed Loop,curated,HIGH,,
-0x04A8E2,,Fuel,function-index subsystem,MEDIUM,"2 items: 1 map, 1 operand","iVar7 = FUN_000a1fca((&PTR_DAT_00155ccc)[param_1],uVar1);"
+0x04A8E2,Fuel: map/curve reader (0x?),Fuel,curated,LOW,"2 items: 1 map, 1 operand","iVar7 = FUN_000a1fca((&PTR_DAT_00155ccc)[param_1],uVar1);"
 0x04A9F8,HO2: lean-to-rich proportional-step lookup (map vs RPM; Bank 1/2),HO2 / Closed Loop,curated,HIGH,,
-0x04AA24,,Fuel,function-index subsystem,MEDIUM,"2 items: 1 map, 1 operand","iVar7 = FUN_000a1fca((&PTR_PTR_DAT_00155cd4)[param_1],uVar1);"
-0x04AE28,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x04AA24,Fuel: map/curve reader (0x?),Fuel,curated,LOW,"2 items: 1 map, 1 operand","iVar7 = FUN_000a1fca((&PTR_PTR_DAT_00155cd4)[param_1],uVar1);"
+0x04AE28,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x04AFB6,,,reads-only-unverified-scalars,,2 items: 2 operand,uVar4 = DAT_00166fa4;
 0x04B2AC,,,reads-only-unverified-scalars,,2 items: 2 map,bVar1 = (&DAT_00166fa8)[param_1];
-0x04B382,,Fuel,attributed by items read,LOW,1 items: 1 map,iVar2 = iVar2 * (uint)((byte)(&DAT_00166fae)[uVar1] <= *(byte *)(uVar1 + 0xfef00
+0x04B382,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 items: 1 map,iVar2 = iVar2 * (uint)((byte)(&DAT_00166fae)[uVar1] <= *(byte *)(uVar1 + 0xfef00
 0x04B3C6,,,reads-only-unverified-scalars,,1 items: 1 map,"FUN_0004925e(param_1,(byte)(&DAT_00166fb4)[param_1] <= *(byte *)(param_1 + 0xfef"
 0x04B3EE,,,reads-only-unverified-scalars,,1 items: 1 map,uVar9 = (uint)(byte)(&DAT_00166fac)[param_1];
 0x04B4B4,,,reads-only-unverified-scalars,,1 items: 1 map,uVar9 = (uint)(byte)(&DAT_00166fb6)[param_1];
 0x04B5FA,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",if ((uVar7 == 0xff) || ((uVar2 < uVar1 && (uVar1 < uVar3)))) {
 0x04B6F8,,,reads-only-unverified-scalars,,1 calibration refs,
-0x04B736,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04B774,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x04B736,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x04B774,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x04B920,HO2: ECT-indexed step (ECT 0xFEBF6440),HO2 / Closed Loop,curated,MEDIUM,,
 0x04BAF0,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_00167034 <= _DAT_fef00da4) {
 0x04BB30,,,reads-only-unverified-scalars,,4 items: 4 threshold,if (uVar1 <= DAT_00167036) {
-0x04BB92,,Fuel,function-index subsystem,MEDIUM,1 items: 1 operand,uVar4 = (uint)DAT_0016703e;
+0x04BB92,Fuel: map/curve reader (0x?),Fuel,curated,LOW,1 items: 1 operand,uVar4 = (uint)DAT_0016703e;
 0x04BBF0,,,reads-only-unverified-scalars,,2 items: 2 operand,if (*(ushort *)(unaff_gp + -0x5c14) < DAT_00167040) {
 0x04BC1C,,,reads-only-unverified-scalars,,2 items: 2 operand,if (*(ushort *)(unaff_gp + -0x5c3c) <= DAT_00167044) {
 0x04BC48,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (_DAT_fef01e52 <= DAT_00167048) {
 0x04BC78,,,reads-only-unverified-scalars,,2 items: 2 operand,if (*(byte *)(unaff_gp + -0x5bc0) <= DAT_00167114) {
 0x04BCA4,,,reads-only-unverified-scalars,,1 items: 1 bitmask,if ((*(byte *)(unaff_gp + -0x5bbe) & DAT_00167116) == 0) {
 0x04BD7A,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (_DAT_fef00dc8 < DAT_0016706e) {
-0x04BDDA,,Fuel,function-index subsystem,MEDIUM,1 items: 1 operand,if (((((DAT_00167113 == -0x80) && (uVar6 <= uVar2)) && ((DAT_fef00dca & 1) != 0)
+0x04BDDA,Fuel: Unknown Curve 10 lookup (map 0x157CE8),Fuel,curated,MEDIUM,1 items: 1 operand,if (((((DAT_00167113 == -0x80) && (uVar6 <= uVar2)) && ((DAT_fef00dca & 1) != 0)
 0x04BE74,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar2 = (uint)DAT_00167050;
 0x04BF0E,,,reads-only-unverified-scalars,,"4 items: 2 operand, 1 threshold, 1 gain",_DAT_fef00daa = DAT_0016705a * (ushort)(DAT_00167058 <= _DAT_fef00dac);
 0x04BFCE,,,reads-only-unverified-scalars,,3 items: 3 operand,uVar1 = DAT_00167054;
 0x04C01E,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar3 = (uint)DAT_00167052;
 0x04C074,,,reads-only-unverified-scalars,,2 items: 2 gain,"(uint)DAT_00167118 * (uint)(iVar3 == 1)),uVar1);"
 0x04C10E,,,reads-only-unverified-scalars,,1 items: 1 operand,iVar1 = -((int)((iVar2 - iVar1) * (0xff - (uint)DAT_0016711a)) / 0xff);
-0x04C29E,,Fuel,function-index subsystem,MEDIUM,1 items: 1 operand,uVar5 = (uint)DAT_00167060;
+0x04C29E,Fuel: map/curve reader (0x?),Fuel,curated,LOW,1 items: 1 operand,uVar5 = (uint)DAT_00167060;
 0x04C328,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (_DAT_fef01e54 < DAT_00167068) {
-0x04C34E,,Fuel,function-index subsystem,MEDIUM,3 items: 3 operand,uVar1 = DAT_00167062;
+0x04C34E,Fuel: map/curve reader (0x?),Fuel,curated,LOW,3 items: 3 operand,uVar1 = DAT_00167062;
 0x04C422,,,reads-only-unverified-scalars,,2 items: 2 operand,sVar2 = DAT_0016706a;
 0x04C538,,,reads-only-unverified-scalars,,2 items: 2 operand,"(((cVar2 == '\x01' && (bVar1 = DAT_0016710b, iVar5 == 0)) ||"
 0x04C594,,,reads-only-unverified-scalars,,1 items: 1 threshold,if ((_DAT_fef00e78 == 0) || (DAT_fef00dcc < DAT_0016710a)) {
 0x04C610,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_001670a5 == -0x80) {
 0x04C6E8,fuel enable/cut condition test (vs vehicle speed),Fuel,curated,MEDIUM,3 items: 3 threshold,((((uVar2 < DAT_00166ff2 ||
 0x04C7CE,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (uVar2 < DAT_00166ff4) {
-0x04C85C,,Fuel,hand-traced (trace-*.c),MEDIUM,,
+0x04C85C,Fuel: Per-Gear Trim vs RPM x TP | 1st (flat inactive) lookup (map 0x1576A0),Fuel,curated,HIGH,,
 0x04C8D0,fuel enable gate (==0x80),Fuel,curated,MEDIUM,,
 0x04C92E,EXCV: control computation stage,Exhaust Control Valve (EXCV),curated,LOW,"3 items: 2 operand, 1 threshold",cVar3 = DAT_00167105;
 0x04CA04,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_fef00dd4 < DAT_00172f33) {
-0x04CAC2,,Fuel,function-index subsystem,MEDIUM,"6 items: 3 threshold, 1 map, 1 offset, 1 operand",puVar3 = (&PTR_DAT_001560e4)[param_1];
-0x04CB50,,Fuel,function-index subsystem,MEDIUM,"3 items: 1 map, 1 offset, 1 threshold",puVar4 = (&PTR_DAT_00156104)[param_1];
-0x04CC2A,,Fuel,attributed by items read,LOW,3 calibration refs,
-0x04CE48,,Fuel,hand-traced (trace-*.c),MEDIUM,,
+0x04CAC2,Fuel: map/curve reader (0x?),Fuel,curated,LOW,"6 items: 3 threshold, 1 map, 1 offset, 1 operand",puVar3 = (&PTR_DAT_001560e4)[param_1];
+0x04CB50,Fuel: map/curve reader (0x?),Fuel,curated,LOW,"3 items: 1 map, 1 offset, 1 threshold",puVar4 = (&PTR_DAT_00156104)[param_1];
+0x04CC2A,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,3 calibration refs,
+0x04CE48,Fuel: Cranking Fuel TP Correction (flat) lookup (map 0x1563C4),Fuel,curated,HIGH,,
 0x04CF7C,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar1 = (uint)DAT_00167103;
 0x04CFFA,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_001670ed == -0x80) {
-0x04D028,,Fuel,attributed by items read,LOW,2 calibration refs,
-0x04D090,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04D104,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04D176,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04D1EA,,Fuel,attributed by items read,LOW,2 items: 2 operand,iVar7 = (uint)DAT_001670ec << 1;
-0x04D366,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04D43E,,Fuel,attributed by items read,LOW,"12 items: 10 operand, 2 offset",iVar2 = (uint)DAT_00166fc8 + (uVar3 * (DAT_001670f3 + 0x180) >> 9);
+0x04D028,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,2 calibration refs,
+0x04D090,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x04D104,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x04D176,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x04D1EA,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,2 items: 2 operand,iVar7 = (uint)DAT_001670ec << 1;
+0x04D366,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x04D43E,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,"12 items: 10 operand, 2 offset",iVar2 = (uint)DAT_00166fc8 + (uVar3 * (DAT_001670f3 + 0x180) >> 9);
 0x04D546,,,reads-only-unverified-scalars,,1 calibration refs,
 0x04D588,,,reads-only-unverified-scalars,,1 calibration refs,
 0x04D68C,per-cylinder primary injector pulse scaler,Fuel,curated,HIGH,7 items: 7 operand,uVar2 = DAT_00166fc4;
 0x04D9BC,,,reads-only-unverified-scalars,,5 items: 5 threshold,((DAT_00166e90 <= uVar2 && ((uVar2 <= DAT_00166e92 && (DAT_00166e94 <= uVar1))))
 0x04DA54,,,reads-only-unverified-scalars,,"4 items: 2 threshold, 2 gain",if (uVar2 < uVar9) {
-0x04DB8E,,Fuel,function-index subsystem,MEDIUM,1 items: 1 map,"FUN_000a1fca((&PTR_PTR_DAT_00156924)[DAT_fef00df6],param_1);"
+0x04DB8E,Fuel: map/curve reader (0x?),Fuel,curated,LOW,1 items: 1 map,"FUN_000a1fca((&PTR_PTR_DAT_00156924)[DAT_fef00df6],param_1);"
 0x04DBBA,,,reads-only-unverified-scalars,,2 items: 2 map,_DAT_fef00dee = *(undefined2 *)(&PTR_DAT_00167268)[DAT_fef00df6];
 0x04DBE8,,,reads-only-unverified-scalars,,1 items: 1 bitmask,if ((DAT_00167101 & uVar2) == 0) {
 0x04DCD0,,,reads-only-unverified-scalars,,2 items: 2 unref,
@@ -859,12 +859,12 @@ address,name,subsystem,basis,confidence,reads,example
 0x04DDE4,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",if ((bVar1 < DAT_0016708a) || (-1 < (int)((uint)*(byte *)(unaff_gp + -0x6088) <<
 0x04DE90,,,reads-only-unverified-scalars,,"3 items: 2 operand, 1 threshold",cVar1 = DAT_0016708c;
 0x04DF06,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar4 = (uint)DAT_0016708e;
-0x04E242,,Fuel,function-index subsystem,MEDIUM,2 items: 2 operand,uVar3 = DAT_00167083;
-0x04E2A4,,Fuel,attributed by items read,LOW,2 calibration refs,
+0x04E242,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),Fuel,curated,HIGH,2 items: 2 operand,uVar3 = DAT_00167083;
+0x04E2A4,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),Fuel,curated,HIGH,2 calibration refs,
 0x04E306,,,reads-only-unverified-scalars,,1 items: 1 operand,*(undefined *)(unaff_gp + -0x5fc8) = DAT_0016707c;
 0x04E314,,,reads-only-unverified-scalars,,1 calibration refs,
-0x04E332,,Fuel,function-index subsystem,MEDIUM,2 items: 2 operand,cVar2 = (*(byte *)(unaff_gp + -0x5fba) & 1) * (DAT_0016707f < *(byte *)(unaff_gp
-0x04E396,,Fuel,function-index subsystem,MEDIUM,2 items: 2 operand,if (((DAT_00167081 == -0x80) && (iVar5 == 1)) || (*(char *)(unaff_gp + -0x5bbe) 
+0x04E332,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),Fuel,curated,HIGH,2 items: 2 operand,cVar2 = (*(byte *)(unaff_gp + -0x5fba) & 1) * (DAT_0016707f < *(byte *)(unaff_gp
+0x04E396,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x157010),Fuel,curated,HIGH,2 items: 2 operand,if (((DAT_00167081 == -0x80) && (iVar5 == 1)) || (*(char *)(unaff_gp + -0x5bbe) 
 0x04E454,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 gain",if (DAT_0016707d == -0x80) {
 0x04E52A,,,reads-only-unverified-scalars,,2 calibration refs,
 0x04E5FA,injector final-time scaler (deadtime + base*(K-400)/200),Fuel,curated,HIGH,1 items: 1 offset,"(int)((param_1 & 0xffff) * ((int)(DAT_00166e8c - 400) / 2)) / 100,0xffff,0);"
@@ -872,25 +872,25 @@ address,name,subsystem,basis,confidence,reads,example
 0x04E72A,,,reads-only-unverified-scalars,,1 items: 1 operand,if (((DAT_00167079 == -0x80) && (-1 < (int)((uint)*(byte *)(unaff_gp + -0x5fb9) 
 0x04EB34,,,reads-only-unverified-scalars,,1 items: 1 threshold,((DAT_00174483 <= DAT_fef00e86 && (iVar3 == 0)))) {
 0x04EE84,,,reads-only-unverified-scalars,,2 items: 2 operand,if (DAT_00166e98 < *(ushort *)(unaff_gp + -0x5c3c)) {
-0x04EEB2,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x04EEF4,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x04EF16,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x04F08C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04F0A4,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x04EEB2,Fuel: ECT Warm-Up Correction | Normal lookup (map 0x1563EC),Fuel,curated,HIGH,,
+0x04EEF4,Fuel: map/curve reader (0x?),Fuel,curated,LOW,,
+0x04EF16,Fuel: map/curve reader (0x?),Fuel,curated,LOW,,
+0x04F08C,Fuel: decel-cut gated helper,Fuel,curated,LOW,1 calibration refs,
+0x04F0A4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x04F0E6,,,reads-only-unverified-scalars,,"5 items: 4 threshold, 1 operand",if (uVar3 < uVar1) {
 0x04F16E,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_001670ab <= DAT_fef00e8e) {
 0x04F1E4,,,reads-only-unverified-scalars,,"2 items: 1 offset, 1 threshold",uVar2 = FUN_000a1c02(DAT_00166f66 + uVar5);
 0x04F2A8,,,reads-only-unverified-scalars,,1 items: 1 operand,if ((iVar3 == 1) && ((DAT_001670a6 != -0x80 || ((*(byte *)(unaff_gp + -0x5fb3) &
 0x04F45E,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 operand",cVar7 = DAT_001670a7;
 0x04F654,,,reads-only-unverified-scalars,,1 calibration refs,
-0x04F682,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04F6CE,,Fuel,hand-traced (trace-*.c),MEDIUM,,
+0x04F682,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x04F6CE,Fuel: TP x RPM Air-Charge Factor (main) lookup (map 0x156B10),Fuel,curated,MEDIUM,,
 0x04F6FE,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 gain",uVar1 = DAT_00166f70;
-0x04F772,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04F998,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x04F9DA,,Fuel,attributed by items read,LOW,"5 items: 4 map, 1 unref",uVar2 = (&DAT_00166e78)[uVar8];
-0x04FAD8,,Fuel,attributed by items read,LOW,2 calibration refs,
-0x04FC24,,Fuel,function-index subsystem,MEDIUM,1 items: 1 map,"uVar4 = FUN_000a2344((&PTR_PTR_DAT_00155d44)[param_3],param_1,param_2);"
+0x04F772,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x04F998,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x04F9DA,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,"5 items: 4 map, 1 unref",uVar2 = (&DAT_00166e78)[uVar8];
+0x04FAD8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,2 calibration refs,
+0x04FC24,Fuel: map/curve reader (0x?),Fuel,curated,LOW,1 items: 1 map,"uVar4 = FUN_000a2344((&PTR_PTR_DAT_00155d44)[param_3],param_1,param_2);"
 0x04FCEE,,,reads-only-unverified-scalars,,12 items: 12 map,uVar12 = *(ushort *)(&DAT_00166e40 + iVar18);
 0x04FEBC,,,reads-only-unverified-scalars,,2 items: 2 threshold,if ((((uVar2 < uVar4) || (bVar1 < bVar3)) || (iVar7 != 0)) || (iVar6 != 1)) {
 0x04FF2E,idle per-channel servo update,Idle Control,curated,MEDIUM,7 items: 7 map,uVar9 = (uint)*(ushort *)(&DAT_00166e50 + iVar14);
@@ -898,26 +898,26 @@ address,name,subsystem,basis,confidence,reads,example
 0x050178,,,reads-only-unverified-scalars,,5 items: 5 map,uVar2 = *(ushort *)(&DAT_00166e5c + iVar10);
 0x050306,,,reads-only-unverified-scalars,,1 items: 1 map,uVar1 = *(ushort *)(&DAT_00166e80 + iVar2);
 0x050344,,,reads-only-unverified-scalars,,"7 items: 6 operand, 1 threshold","(_DAT_fef00ea6 = DAT_00166eb8, _DAT_fef00ea4 = DAT_00166ebc, _DAT_fef00ea2 = DAT"
-0x0504DA,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x05059A,,Fuel,function-index subsystem,MEDIUM,2 items: 2 operand,*(undefined2 *)(unaff_gp + -0x5faa) = DAT_00166e8a;
-0x05061C,,Fuel,function-index subsystem,MEDIUM,1 items: 1 operand,"uVar12 = FUN_000a1bea(DAT_00167075,0xc);"
+0x0504DA,Fuel: sensor-indexed correction stage,Fuel,curated,LOW,1 calibration refs,
+0x05059A,Fuel: Unknown Curve 16 lookup (map 0x1562A0),Fuel,curated,MEDIUM,2 items: 2 operand,*(undefined2 *)(unaff_gp + -0x5faa) = DAT_00166e8a;
+0x05061C,Fuel: Fuel Blend - MAP->Throttle Threshold (vs RPM) lookup (map 0x15628C),Fuel,curated,HIGH,1 items: 1 operand,"uVar12 = FUN_000a1bea(DAT_00167075,0xc);"
 0x050716,,,reads-only-unverified-scalars,,"3 items: 2 threshold, 1 operand",uVar1 = DAT_00166e88;
-0x0507B2,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x0507D2,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x0508AC,,Fuel,function-index subsystem,MEDIUM,1 items: 1 operand,cVar2 = DAT_00167073;
+0x0507B2,Fuel: Baro Correction | Secondary Injectors lookup (map 0x156414),Fuel,curated,HIGH,,
+0x0507D2,Fuel: Baro Correction | Primary Injectors lookup (map 0x156428),Fuel,curated,HIGH,,
+0x0508AC,Fuel: Afterstart Enrichment vs ECT | Stage 3 (flat) lookup (map 0x1562F0),Fuel,curated,HIGH,1 items: 1 operand,cVar2 = DAT_00167073;
 0x0509C4,,,reads-only-unverified-scalars,,3 items: 3 operand,uVar1 = (uint)DAT_00167070;
 0x050A56,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar4 = (uint)DAT_00167074;
-0x050ADC,,Fuel,attributed by items read,LOW,1 items: 1 threshold,if (bVar1 <= DAT_fef00eba) {
+0x050ADC,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 items: 1 threshold,if (bVar1 <= DAT_fef00eba) {
 0x050B42,,,reads-only-unverified-scalars,,3 items: 3 threshold,if (param_1 < DAT_00166e9e) {
 0x050B92,,,reads-only-unverified-scalars,,2 items: 2 operand,if (*(byte *)(unaff_gp + -0x5bc0) <= DAT_00167091) {
-0x050BC0,,Fuel,attributed by items read,LOW,2 calibration refs,
+0x050BC0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,2 calibration refs,
 0x050C08,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (uVar1 < uVar3) {
 0x0511AA,,,reads-only-unverified-scalars,,6 items: 6 unref,
 0x0515D6,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (uVar6 < uVar3) {
 0x05168C,,,reads-only-unverified-scalars,,2 items: 2 threshold,iVar4 = ((uint)(uVar2 <= uVar1) +
 0x051788,,,reads-only-unverified-scalars,,"2 items: 1 threshold, 1 operand",iVar9 = (uint)(bVar4 <= DAT_fef00ece) + iVar9 * (uint)(bVar4 > DAT_fef00ece);
-0x051860,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x0518B2,,Fuel,hand-traced (trace-*.c),MEDIUM,1 items: 1 operand,uVar10 = (uint)DAT_0016709c;
+0x051860,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,,
+0x0518B2,Fuel: Engine Brake Control Fuel-Cut Cylinder Pattern vs Speed lookup (map 0x157588),Fuel,curated,HIGH,1 items: 1 operand,uVar10 = (uint)DAT_0016709c;
 0x051EAA,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 threshold",if (DAT_00166f60 < *(ushort *)(unaff_gp + -0x5c38)) {
 0x051F8E,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (iVar3 != 0 || bVar1 < bVar2) {
 0x05205A,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (DAT_fef00ecc < bVar1) {
@@ -925,33 +925,33 @@ address,name,subsystem,basis,confidence,reads,example
 0x05224E,,,reads-only-unverified-scalars,,1 items: 1 map,if (*(char *)(unaff_gp + -0x6976) == (&DAT_0015005d)[param_1]) {
 0x05227A,,,reads-only-unverified-scalars,,1 items: 1 unref,
 0x0522F8,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_0016707b == -0x80) {
-0x0523FA,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x052412,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x0523FA,Fuel: decel-cut gated helper,Fuel,curated,LOW,1 calibration refs,
+0x052412,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x0524AC,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar3 = (uint)DAT_00166fb8;
-0x052520,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x052520,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x05256C,,,reads-only-unverified-scalars,,2 items: 2 gain,(uint)DAT_00167096 * (uint)(param_1 == '\x01');
 0x052614,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar1 < uVar3) {
 0x052654,,,reads-only-unverified-scalars,,2 items: 2 gain,(uint)DAT_00167098 * (uint)(param_2 == '\x01');
-0x0526B6,,Fuel,hand-traced (trace-*.c),MEDIUM,,
+0x0526B6,Fuel: Decel Fuel Cut Vacuum Threshold vs RPM lookup (map 0x156560),Fuel,curated,HIGH,,
 0x052710,,,reads-only-unverified-scalars,,1 items: 1 threshold,if (uVar2 < uVar4) {
-0x05275A,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x05278C,,Fuel,hand-traced (trace-*.c),MEDIUM,,
+0x05275A,Fuel: Decel Fuel Cut Recovery Fuel Map vs TP x RPM | Set B lookup (map 0x156AC0),Fuel,curated,HIGH,,
+0x05278C,Fuel: Decel Fuel Cut Recovery Rate vs RPM | Set B lookup (map 0x1565B0),Fuel,curated,HIGH,,
 0x0527BA,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 offset",if (*(ushort *)(unaff_gp + -0x5f6c) < DAT_00166eca) {
-0x052866,,Fuel,hand-traced (trace-*.c),MEDIUM,,
-0x05294E,,Fuel,function-index subsystem,MEDIUM,1 items: 1 bitmask,if ((DAT_00167112 & uVar7) != 0) {
+0x052866,Fuel: Decel Fuel Cut Recovery ECT Factor | Set B lookup (map 0x156588),Fuel,curated,MEDIUM,,
+0x05294E,Fuel: Trim D Fuel Map vs TP x RPM lookup (map 0x15695C),Fuel,curated,HIGH,1 items: 1 bitmask,if ((DAT_00167112 & uVar7) != 0) {
 0x052A78,Ignition: RPM-threshold check (map 0x157CAC Correction-14 vs RPM),Ignition,curated,MEDIUM,1 items: 1 threshold,if (((uVar4 <= uVar2) && (uVar5 < uVar3)) && ((bVar1 & 1) == 0)) {
 0x052ABA,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 threshold",uVar4 = (uint)DAT_001670e5;
 0x052B48,,,reads-only-unverified-scalars,,1 items: 1 operand,bVar2 = DAT_001670d7;
 0x052C00,,,reads-only-unverified-scalars,,1 items: 1 operand,bVar2 = DAT_001670de;
 0x052F26,,,reads-only-unverified-scalars,,16 items: 16 operand,uVar14 = DAT_00166fba;
-0x0530A4,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x0530A4,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x0531EE,Idle: controller reset (clears idle state 0xFEBF60A8/60AA; FUN_00052a66),Idle Control,curated,MEDIUM,,
 0x053224,Sensor: ECT source select (fixed 0x174476 or live ECT 0xFEBF6440 -> 0xFEBF60C0),Sensor Scaling,curated,MEDIUM,1 items: 1 operand,uVar1 = DAT_00174476;
 0x0532A4,Idle: ISC step computation (const 0x167093; IAT 0xFEBF6443; clamp),Idle Control,curated,MEDIUM,1 items: 1 threshold,if (bVar3 <= bVar2) {
 0x05337C,,,reads-only-unverified-scalars,,1 items: 1 threshold,((DAT_00166ea4 < *(ushort *)(unaff_gp + -0x5bc2) && (DAT_00166ea4 != 0xffff)))) 
 0x0534B6,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (((uint)(bVar1 < DAT_00167106) +
 0x0534EE,,,reads-only-unverified-scalars,,3 items: 3 threshold,if (DAT_00167002 < _DAT_febf602e) {
-0x053564,,Fuel,attributed by items read,LOW,"9 items: 6 threshold, 3 operand",if ((uVar2 < DAT_00166ffa) && (uVar1 < DAT_00166ffc)) {
+0x053564,Fuel: sensor-indexed correction stage,Fuel,curated,LOW,"9 items: 6 threshold, 3 operand",if ((uVar2 < DAT_00166ffa) && (uVar1 < DAT_00166ffc)) {
 0x053792,Ignition Transient: counter-limit lookup (map 0x1578AC Correction-3 vs RPM),Ignition,curated,MEDIUM,2 items: 2 threshold,if (((DAT_00167012 < uVar2) && (iVar6 == 0)) && (iVar7 == 0)) {
 0x053822,Ignition Transient: decay/ECT-factor stage (maps 0x15783C decay + 0x1577F8 ECT factor),Ignition,curated,MEDIUM,"2 items: 1 operand, 1 threshold",uVar6 = (uint)DAT_00167008;
 0x0538FA,Ignition Transient: one-shot correction (target map 0x157850 TP x RPM; rate curves 0x157C90/0x157AD4),Ignition,curated,HIGH,1 items: 1 operand,uVar2 = DAT_00167016;
@@ -1136,20 +1136,20 @@ address,name,subsystem,basis,confidence,reads,example
 0x05C0A2,Diagnostics: DTC/monitor status read by id (returns 99 when fault; id<0x95),Diagnostics,curated,HIGH,,
 0x05C28C,,,reads-only-unverified-scalars,,1 items: 1 operand,bVar1 = DAT_0019ebd8 == -0x80;
 0x05C2BC,,,reads-only-unverified-scalars,,1 calibration refs,
-0x05C2CE,,Fuel,attributed by items read,LOW,"3 items: 2 operand, 1 flag-test",(((DAT_001559e6 == -0x80 && (iVar7 != 0)) || ((DAT_001559e7 == -0x80 && (iVar8 !
-0x05C3F6,,Fuel,attributed by items read,LOW,6 calibration refs,
+0x05C2CE,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,"3 items: 2 operand, 1 flag-test",(((DAT_001559e6 == -0x80 && (iVar7 != 0)) || ((DAT_001559e7 == -0x80 && (iVar8 !
+0x05C3F6,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,6 calibration refs,
 0x05C5E0,Meter: fuel-consumption scaling (maps RPM Factor + IAT Factor),Meter / Dash,curated,HIGH,1 items: 1 operand,uVar8 = (uint)DAT_00171158;
-0x05C6CC,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x05C784,,Fuel,attributed by items read,LOW,2 calibration refs,
-0x05C8FE,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x05C9C0,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x05CA80,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x05C6CC,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x05C784,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,2 calibration refs,
+0x05C8FE,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x05C9C0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x05CA80,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x05CBA0,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_00171169 == -0x80) {
 0x05CBD2,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_0017116a == -0x80) {
 0x05CC00,,,reads-only-unverified-scalars,,1 items: 1 offset,DAT_fef0164c = FUN_000a1cac((int)(short)((ushort)DAT_00171159 +
-0x05CCD6,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x05CD2C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x05CDB4,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x05CCD6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x05CD2C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x05CDB4,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x05CDF6,IMU/Wheel-speed: enable/validity gate (consts 0x174487/8E; gear; FUN_00036D6E),IMU / Wheel Speed,curated,MEDIUM,2 calibration refs,
 0x05CE7C,EVAP: enable gate (const 0x172EEE),EVAP Purge,curated,MEDIUM,1 items: 1 operand,if (DAT_00172eee == -0x80) {
 0x05CEAC,,,reads-only-unverified-scalars,,1 calibration refs,
@@ -1167,8 +1167,8 @@ address,name,subsystem,basis,confidence,reads,example
 0x05D3B8,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_00171167 == -0x80) {
 0x05D41E,,,reads-only-unverified-scalars,,1 calibration refs,
 0x05D46C,,,reads-only-unverified-scalars,,1 calibration refs,
-0x05D49A,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x05D4B6,,Fuel,attributed by items read,LOW,2 calibration refs,
+0x05D49A,Fuel: decel-cut gated helper,Fuel,curated,LOW,1 calibration refs,
+0x05D4B6,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,2 calibration refs,
 0x05D718,,,reads-only-unverified-scalars,,2 items: 2 unref,
 0x05D880,,,reads-only-unverified-scalars,,2 calibration refs,
 0x05D90C,,,reads-only-unverified-scalars,,2 calibration refs,
@@ -1183,12 +1183,12 @@ address,name,subsystem,basis,confidence,reads,example
 0x05E0E0,,,reads-only-unverified-scalars,,1 items: 1 operand,cVar2 = DAT_0017116d;
 0x05E204,,,reads-only-unverified-scalars,,1 items: 1 unref,
 0x05E440,Steering Damper: DTC aggregator (fault-summary bit when DTC 0x44/45/46/7E/5A active and enabled),Steering Damper,curated,MEDIUM,1 calibration refs,
-0x06206A,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0620D0,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x062136,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x06219C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x062202,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x062268,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x06206A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0620D0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x062136,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x06219C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x062202,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x062268,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x0623E6,,,reads-only-unverified-scalars,,1 calibration refs,
 0x062444,,,reads-only-unverified-scalars,,1 calibration refs,
 0x0626B6,,,reads-only-unverified-scalars,,1 calibration refs,
@@ -1223,10 +1223,10 @@ address,name,subsystem,basis,confidence,reads,example
 0x063B5E,,,reads-only-unverified-scalars,,1 calibration refs,
 0x063BAA,,,reads-only-unverified-scalars,,1 calibration refs,
 0x063BF8,,,reads-only-unverified-scalars,,1 calibration refs,
-0x063D8A,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x063DF2,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x063E5A,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x063EC4,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x063D8A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x063DF2,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x063E5A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x063EC4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x06406A,,,reads-only-unverified-scalars,,1 items: 1 unref,
 0x064506,rev limiter (engine-RPM fuel cut),Limiters,curated,HIGH,3 items: 3 threshold,if (uVar6 < uVar1) {
 0x06463C,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (_DAT_fef02622 < DAT_00172eac) {
@@ -1260,9 +1260,9 @@ address,name,subsystem,basis,confidence,reads,example
 0x065926,,,reads-only-unverified-scalars,,2 items: 2 operand,if (*(ushort *)(unaff_gp + -0x5c86) <= DAT_00172e00) {
 0x065952,,,reads-only-unverified-scalars,,4 items: 4 threshold,if (uVar1 < uVar2) {
 0x0659E2,,,reads-only-unverified-scalars,,2 items: 2 operand,if (*(ushort *)(unaff_gp + -0x5c14) < DAT_00172e0c) {
-0x065A0E,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x065A6A,,Fuel,attributed by items read,LOW,1 items: 1 threshold,if (bVar1 <= bVar2) {
-0x065B08,,Fuel,attributed by items read,LOW,1 items: 1 threshold,if (DAT_00172f01 <= bVar1) {
+0x065A0E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x065A6A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 items: 1 threshold,if (bVar1 <= bVar2) {
+0x065B08,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 items: 1 threshold,if (DAT_00172f01 <= bVar1) {
 0x065C2E,,,reads-only-unverified-scalars,,1 items: 1 operand,if (DAT_00172ef9 == -0x80) {
 0x065CDE,,,reads-only-unverified-scalars,,1 items: 1 bitmask,if ((DAT_00172e2c & uVar1) != 0) {
 0x065DD8,,,reads-only-unverified-scalars,,2 items: 2 operand,if (DAT_00172f17 <= *(byte *)(unaff_gp + -0x5bbd)) {
@@ -1292,18 +1292,18 @@ address,name,subsystem,basis,confidence,reads,example
 0x066B4C,,,reads-only-unverified-scalars,,2 items: 2 threshold,if (_DAT_fef01e42 < DAT_00172de0) {
 0x066BF4,,,reads-only-unverified-scalars,,3 calibration refs,
 0x066C62,,,reads-only-unverified-scalars,,1 calibration refs,
-0x066CA2,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x066CA2,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x066CF2,,,reads-only-unverified-scalars,,4 items: 4 operand,uVar5 = (uint)DAT_00172f08;
-0x066DF8,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x066E3A,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x066E7C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x066EEC,,Fuel,attributed by items read,LOW,4 items: 4 threshold,if (uVar3 <= uVar1) {
-0x066FBE,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x067018,,Fuel,attributed by items read,LOW,1 items: 1 threshold,if ((iVar4 != 1) || (_DAT_fef01ff8 < uVar2)) {
-0x06709E,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0670DE,,Fuel,attributed by items read,LOW,"2 items: 1 threshold, 1 operand",if (_DAT_fef01ffe < uVar3) {
+0x066DF8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x066E3A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x066E7C,Fuel: EVAP Purge Enable Threshold Curve lookup (map 0x1714CC),Fuel,curated,MEDIUM,1 calibration refs,
+0x066EEC,Fuel: sensor-indexed correction stage,Fuel,curated,LOW,4 items: 4 threshold,if (uVar3 <= uVar1) {
+0x066FBE,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x067018,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 items: 1 threshold,if ((iVar4 != 1) || (_DAT_fef01ff8 < uVar2)) {
+0x06709E,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x0670DE,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,"2 items: 1 threshold, 1 operand",if (_DAT_fef01ffe < uVar3) {
 0x06716E,,,reads-only-unverified-scalars,,1 calibration refs,
-0x06719A,,Fuel,attributed by items read,LOW,2 calibration refs,
+0x06719A,Fuel: sensor-indexed correction stage,Fuel,curated,LOW,2 calibration refs,
 0x067750,,,reads-only-unverified-scalars,,2 items: 2 operand,uVar6 = (uint)DAT_00172ee4;
 0x067820,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 bitmask",if (DAT_00172ee6 == -0x80) {
 0x0679F8,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 threshold",if (*(ushort *)(unaff_gp + -0x5c38) < DAT_00172db8) {
@@ -1324,18 +1324,18 @@ address,name,subsystem,basis,confidence,reads,example
 0x06836A,,,reads-only-unverified-scalars,,1 items: 1 threshold,FUN_00068198(iVar3 * (uint)(uVar2 < uVar1));
 0x06A55C,,,reads-only-unverified-scalars,,"7 items: 3 unref, 3 operand, 1 map",local_6c[uVar4] = (&DAT_0016713c)[uVar4];
 0x06D3C4,,,reads-only-unverified-scalars,,2 items: 2 operand,cVar3 = DAT_00172f2a;
-0x06D4CC,,Fuel,attributed by items read,LOW,1 items: 1 operand,uVar2 = (uint)DAT_00172ecf;
+0x06D4CC,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 items: 1 operand,uVar2 = (uint)DAT_00172ecf;
 0x06D7DA,,,reads-only-unverified-scalars,,4 items: 4 operand,"uVar2 = FUN_000a1c70(uVar2,DAT_00174354,DAT_00174350);"
 0x06D850,,,reads-only-unverified-scalars,,4 items: 4 operand,"uVar3 = FUN_000a1c70(_DAT_febf6532,DAT_00172d98,DAT_00172d96);"
-0x06D8A0,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x06DC64,,Fuel,attributed by items read,LOW,1 items: 1 map,bVar1 = (&DAT_00172d78)[uVar6];
-0x06DE1E,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x06D8A0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x06DC64,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 items: 1 map,bVar1 = (&DAT_00172d78)[uVar6];
+0x06DE1E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x06DFCC,,,reads-only-unverified-scalars,,4 calibration refs,
 0x06E02C,,,reads-only-unverified-scalars,,"3 items: 2 operand, 1 threshold",uVar6 = (uint)uVar1 * (uint)(uVar2 <= uVar5) + uVar7 * (uVar2 > uVar5);
 0x06E150,Sensor: scaling computation stage,Sensor Scaling,curated,LOW,21 items: 21 operand,uVar8 = DAT_00172d84;
 0x06E2DE,,Quickshifter,attributed by items read,LOW,"2 items: 1 gain, 1 operand",FUN_000a1c70((uint)_DAT_fef005dc * (uint)bVar1 + (uint)DAT_00154d84 * (uint)!bVa
 0x06E36C,,,reads-only-unverified-scalars,,34 items: 34 operand,uVar1 = DAT_001744d6;
-0x06F708,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x06F708,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x072C00,,,reads-only-unverified-scalars,,2 calibration refs,
 0x074C30,,,reads-only-unverified-scalars,,2 items: 2 threshold,_DAT_fef08224 = (ushort)(DAT_00174525 != 0) + (ushort)DAT_00174525 * (ushort)(DA
 0x074C9C,,Quickshifter,attributed by items read,LOW,50 calibration refs,
@@ -1417,9 +1417,9 @@ address,name,subsystem,basis,confidence,reads,example
 0x07A684,,,reads-only-unverified-scalars,,2 items: 2 operand,if ((DAT_00172f24 == -0x80) && ((iVar2 == 1 || (iVar3 == 1)))) {
 0x07A6D0,,,reads-only-unverified-scalars,,2 calibration refs,
 0x07A712,,,reads-only-unverified-scalars,,2 calibration refs,
-0x07A876,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x07A8C8,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x07A90E,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x07A876,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x07A8C8,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
+0x07A90E,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,1 calibration refs,
 0x07A96E,Speed Monitor: curve reader (map 0x171B10/0x171B50 by RPM),Speed Monitor,curated,LOW,1 items: 1 operand,uVar6 = (uint)DAT_00172e1a;
 0x07AA22,,,reads-only-unverified-scalars,,2 items: 2 threshold,(uint)(DAT_00172f0e < bVar1) != 1) {
 0x07AA60,Speed Monitor: curve reader (map 0x171524),Speed Monitor,curated,LOW,2 items: 2 threshold,((uVar5 < uVar2 || (uVar3 <= uVar5)))) || (uVar6 < _DAT_fef022a4)) && (bVar9 != 
@@ -1553,7 +1553,7 @@ address,name,subsystem,basis,confidence,reads,example
 0x083982,,,reads-only-unverified-scalars,,"2 items: 1 gain, 1 offset","(int)((uint)_DAT_fef025d6 * (uint)DAT_001742f2 * 0x20) / 0x555a + -0x614a,"
 0x0839F2,,,reads-only-unverified-scalars,,1 calibration refs,
 0x083A4A,,,reads-only-unverified-scalars,,1 items: 1 bitmask,"FUN_000a1a66(unaff_gp + -0x5c18,(-(uint)DAT_00174488 & 0xff) << 8,"
-0x083A80,,Fuel,hand-traced (trace-*.c),MEDIUM,,
+0x083A80,Fuel: flag getter 0xFEBF6492 bit0,Fuel,curated,MEDIUM,,
 0x083A9C,,,reads-only-unverified-scalars,,1 calibration refs,
 0x083AE4,flag getter 0xFEBF6493 bit0,Throttle By Wire,curated,MEDIUM,,
 0x083B3C,,,reads-only-unverified-scalars,,2 calibration refs,
@@ -1572,21 +1572,21 @@ address,name,subsystem,basis,confidence,reads,example
 0x084C06,,,reads-only-unverified-scalars,,3 items: 3 operand,bVar1 = DAT_0017431c <= *(ushort *)(unaff_gp + -0x5c86);
 0x084CD0,,,reads-only-unverified-scalars,,3 items: 3 operand,"uVar4 = FUN_000a1b74(DAT_0017431e,2);"
 0x084DC0,Sensor: gear-position decode/scaling,Sensor Scaling,curated,LOW,2 items: 2 gain,uVar14 = (uint)DAT_00174324 * (uint)bVar1 + (uint)DAT_00174326 * (uint)!bVar1;
-0x0850B6,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0850E0,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x0851FA,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x08521E,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x0850B6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0850E0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x0851FA,Fuel: decel-cut gated helper,Fuel,curated,LOW,1 calibration refs,
+0x08521E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x08525C,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar1 = DAT_001742d4;
 0x085356,,,reads-only-unverified-scalars,,2 items: 2 operand,bVar2 = DAT_00174478;
 0x0853A8,,,reads-only-unverified-scalars,,8 items: 8 threshold,(((uVar7 <= uVar5 && (uVar5 <= uVar8)) || (uVar9 < uVar5)))) {
 0x085576,,,reads-only-unverified-scalars,,1 items: 1 threshold,iVar9 = (uint)(uVar7 <= uVar8) + iVar9 * (uint)(uVar7 > uVar8);
-0x08563C,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x08577A,,Fuel,attributed by items read,LOW,2 calibration refs,
-0x0857C6,,Fuel,attributed by items read,LOW,2 calibration refs,
+0x08563C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x08577A,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,2 calibration refs,
+0x0857C6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,2 calibration refs,
 0x085840,,,reads-only-unverified-scalars,,"2 items: 1 operand, 1 offset",uVar4 = (uint)DAT_001742e6;
 0x0858C8,,,reads-only-unverified-scalars,,2 items: 2 operand,bVar2 = DAT_0017447a;
 0x08591A,,,reads-only-unverified-scalars,,8 items: 8 threshold,if ((uVar21 == 1) && (((uVar7 <= uVar5 && (uVar5 <= uVar8)) || (uVar9 < uVar5)))
-0x085AD4,,Fuel,attributed by items read,LOW,2 calibration refs,
+0x085AD4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,2 calibration refs,
 0x085BCE,,,reads-only-unverified-scalars,,1 items: 1 operand,if (((DAT_00174472 <= *(byte *)(unaff_gp + -0x5b66)) ||
 0x085C5E,,,reads-only-unverified-scalars,,1 calibration refs,
 0x085DBE,flag getter 0xFEBF649E bit0,Throttle By Wire,curated,MEDIUM,,
@@ -1667,8 +1667,8 @@ address,name,subsystem,basis,confidence,reads,example
 0x08A2E2,,,reads-only-unverified-scalars,,13 items: 13 threshold,if ((_DAT_fef02628 < DAT_00174438) || (DAT_0017443a < _DAT_fef02628)) {
 0x08A400,,,reads-only-unverified-scalars,,1 items: 1 operand,"_DAT_fef02668 = FUN_000a1d0a(*(undefined2 *)(unaff_gp + -0x5c70),DAT_00174454);"
 0x08A420,,,reads-only-unverified-scalars,,1 items: 1 bitmask,"FUN_000a1a66(&uStack_6,(-(uint)DAT_00174569 & 0xff) << 8,_DAT_fef02668);"
-0x08A502,,Fuel,attributed by items read,LOW,1 calibration refs,
-0x08A52C,,Fuel,attributed by items read,LOW,1 calibration refs,
+0x08A502,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
+0x08A52C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,curated,LOW,1 calibration refs,
 0x08A606,,,reads-only-unverified-scalars,,1 items: 1 operand,uVar1 = DAT_00192ce0;
 0x08A71A,,,reads-only-unverified-scalars,,2 items: 2 operand,"_DAT_fef02d84 = FUN_000a1cc2(_DAT_febf6536,DAT_00192cb0,DAT_00192cb6);"
 0x08A7BA,,,reads-only-unverified-scalars,,"9 items: 4 operand, 3 threshold, 2 gain","FUN_000a1cc2((int)((uVar1 - 0x8000) * uVar2) / 0x20 + 0x8000,DAT_00192cb4,DAT_00"
@@ -2125,4 +2125,4 @@ address,name,subsystem,basis,confidence,reads,example
 0x0BC79A,,,reads-only-unverified-scalars,,"2 items: 1 map, 1 unref",if ((&DAT_001a5724)[uVar5] == 0x95) {
 0x0C8C64,,,reads-only-unverified-scalars,,1 items: 1 map,uVar1 = (&DAT_001a5780)[param_1 & 0xff];
 0x154FA4,,,reads-only-unverified-scalars,,1 calibration refs,
-0x160D1E,,Fuel,attributed by items read,LOW,4 calibration refs,
+0x160D1E,Fuel: injector-timing/fuel-calc stage,Fuel,curated,LOW,4 calibration refs,

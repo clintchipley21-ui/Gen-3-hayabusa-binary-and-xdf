@@ -343,3 +343,195 @@ address,name,subsystem,confidence,evidence
 0x0A1A94,Core: scale/interpolation helper,Core,MEDIUM,decompile 0xA1A94
 0x05C5E0,Meter: fuel-consumption scaling (maps RPM Factor + IAT Factor),Meter / Dash,HIGH,decompile 0x5C5E0
 0x02C350,Rev Limiter: hot-engine limiter-delay lookup (map Hot-Engine Limiter Delay vs ECT),Limiters,HIGH,decompile 0x2C350
+0x01F278,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x01f278
+0x030330,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x030330
+0x030364,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x030364
+0x0303B6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0303b6
+0x031048,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x031048
+0x031142,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x031142
+0x0313C4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0313c4
+0x031410,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x031410
+0x0349EC,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x0349ec
+0x034A20,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x034a20
+0x034A72,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x034a72
+0x034EF4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x034ef4
+0x034F42,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x034f42
+0x035480,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x035480
+0x0354C8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0354c8
+0x035AF8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x035af8
+0x035B52,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x035b52
+0x036B38,Fuel: flag getter 0xFEBF5ED6 bit2,Fuel,MEDIUM,decompile 0x036b38
+0x036B8C,Fuel: flag getter 0xFEBF5ED6 bit5,Fuel,MEDIUM,decompile 0x036b8c
+0x036BA8,Fuel: flag getter 0xFEBF5ED6 bit6,Fuel,MEDIUM,decompile 0x036ba8
+0x038452,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x038452
+0x0386B6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0386b6
+0x03BEEC,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x03beec
+0x03BFF0,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x03bff0
+0x03D258,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x03d258
+0x03D29C,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x03d29c
+0x03D364,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03d364
+0x03D3E0,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x03d3e0
+0x03D86E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03d86e
+0x03D8B6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03d8b6
+0x03DBC6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03dbc6
+0x03DC02,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03dc02
+0x03DF18,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x03df18
+0x03DF4C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03df4c
+0x03DF8C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03df8c
+0x03E990,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03e990
+0x03E9FA,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03e9fa
+0x03EEF0,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x03eef0
+0x03FBB0,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x03fbb0
+0x03FC48,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x03fc48
+0x042C6C,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x042c6c
+0x042CA0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x042ca0
+0x042CEC,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x042cec
+0x04307C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04307c
+0x0430AC,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x0430ac
+0x043340,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x043340
+0x043374,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x043374
+0x0433B8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0433b8
+0x043740,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x043740
+0x0437DC,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0437dc
+0x043A94,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x043a94
+0x0442F4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0442f4
+0x044378,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x044378
+0x04441C,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04441c
+0x044458,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x044458
+0x04457E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04457e
+0x044738,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x044738
+0x04479E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04479e
+0x04533E,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04533e
+0x0453AA,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0453aa
+0x045452,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x045452
+0x04591C,Fuel: decel-cut gated helper,Fuel,LOW,decompile 0x04591c
+0x045972,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x045972
+0x045AEC,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x045aec
+0x046EA0,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x046ea0
+0x047014,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x047014
+0x047060,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x047060
+0x04726C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04726c
+0x0472D6,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x0472d6
+0x04759C,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04759c
+0x048A3E,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x048a3e
+0x048A8E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x048a8e
+0x048E52,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x048e52
+0x049322,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x049322
+0x04A6A8,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04a6a8
+0x04A6EA,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04a6ea
+0x04A72C,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04a72c
+0x04A7F0,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04a7f0
+0x04A8E2,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04a8e2
+0x04AA24,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04aa24
+0x04AE28,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04ae28
+0x04B382,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04b382
+0x04B736,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04b736
+0x04B774,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04b774
+0x04BB92,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04bb92
+0x04BDDA,Fuel: Unknown Curve 10 lookup (map 0x157CE8),Fuel,MEDIUM,decompile 0x04bdda
+0x04C29E,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04c29e
+0x04C34E,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04c34e
+0x04C85C,Fuel: Per-Gear Trim vs RPM x TP | 1st (flat inactive) lookup (map 0x1576A0),Fuel,HIGH,decompile 0x04c85c
+0x04CAC2,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04cac2
+0x04CB50,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04cb50
+0x04CC2A,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04cc2a
+0x04CE48,Fuel: Cranking Fuel TP Correction (flat) lookup (map 0x1563C4),Fuel,HIGH,decompile 0x04ce48
+0x04D028,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04d028
+0x04D090,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04d090
+0x04D104,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04d104
+0x04D176,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04d176
+0x04D1EA,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04d1ea
+0x04D366,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04d366
+0x04D43E,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04d43e
+0x04DB8E,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04db8e
+0x04E242,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),Fuel,HIGH,decompile 0x04e242
+0x04E2A4,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),Fuel,HIGH,decompile 0x04e2a4
+0x04E332,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x156FD8),Fuel,HIGH,decompile 0x04e332
+0x04E396,Fuel: Injection Timing Primary Injection Angle vs TP x RPM lookup (map 0x157010),Fuel,HIGH,decompile 0x04e396
+0x04EEB2,Fuel: ECT Warm-Up Correction | Normal lookup (map 0x1563EC),Fuel,HIGH,decompile 0x04eeb2
+0x04EEF4,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04eef4
+0x04EF16,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04ef16
+0x04F08C,Fuel: decel-cut gated helper,Fuel,LOW,decompile 0x04f08c
+0x04F0A4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04f0a4
+0x04F682,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04f682
+0x04F6CE,Fuel: TP x RPM Air-Charge Factor (main) lookup (map 0x156B10),Fuel,MEDIUM,decompile 0x04f6ce
+0x04F772,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04f772
+0x04F998,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x04f998
+0x04F9DA,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04f9da
+0x04FAD8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x04fad8
+0x04FC24,Fuel: map/curve reader (0x?),Fuel,LOW,decompile 0x04fc24
+0x0504DA,Fuel: sensor-indexed correction stage,Fuel,LOW,decompile 0x0504da
+0x05059A,Fuel: Unknown Curve 16 lookup (map 0x1562A0),Fuel,MEDIUM,decompile 0x05059a
+0x05061C,Fuel: Fuel Blend - MAP->Throttle Threshold (vs RPM) lookup (map 0x15628C),Fuel,HIGH,decompile 0x05061c
+0x0507B2,Fuel: Baro Correction | Secondary Injectors lookup (map 0x156414),Fuel,HIGH,decompile 0x0507b2
+0x0507D2,Fuel: Baro Correction | Primary Injectors lookup (map 0x156428),Fuel,HIGH,decompile 0x0507d2
+0x0508AC,Fuel: Afterstart Enrichment vs ECT | Stage 3 (flat) lookup (map 0x1562F0),Fuel,HIGH,decompile 0x0508ac
+0x050ADC,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x050adc
+0x050BC0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x050bc0
+0x051860,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x051860
+0x0518B2,Fuel: Engine Brake Control Fuel-Cut Cylinder Pattern vs Speed lookup (map 0x157588),Fuel,HIGH,decompile 0x0518b2
+0x0523FA,Fuel: decel-cut gated helper,Fuel,LOW,decompile 0x0523fa
+0x052412,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x052412
+0x052520,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x052520
+0x0526B6,Fuel: Decel Fuel Cut Vacuum Threshold vs RPM lookup (map 0x156560),Fuel,HIGH,decompile 0x0526b6
+0x05275A,Fuel: Decel Fuel Cut Recovery Fuel Map vs TP x RPM | Set B lookup (map 0x156AC0),Fuel,HIGH,decompile 0x05275a
+0x05278C,Fuel: Decel Fuel Cut Recovery Rate vs RPM | Set B lookup (map 0x1565B0),Fuel,HIGH,decompile 0x05278c
+0x052866,Fuel: Decel Fuel Cut Recovery ECT Factor | Set B lookup (map 0x156588),Fuel,MEDIUM,decompile 0x052866
+0x05294E,Fuel: Trim D Fuel Map vs TP x RPM lookup (map 0x15695C),Fuel,HIGH,decompile 0x05294e
+0x0530A4,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x0530a4
+0x053564,Fuel: sensor-indexed correction stage,Fuel,LOW,decompile 0x053564
+0x05C2CE,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x05c2ce
+0x05C3F6,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x05c3f6
+0x05C6CC,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x05c6cc
+0x05C784,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x05c784
+0x05C8FE,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x05c8fe
+0x05C9C0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x05c9c0
+0x05CA80,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x05ca80
+0x05CCD6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x05ccd6
+0x05CD2C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x05cd2c
+0x05CDB4,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x05cdb4
+0x05D49A,Fuel: decel-cut gated helper,Fuel,LOW,decompile 0x05d49a
+0x05D4B6,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x05d4b6
+0x06206A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x06206a
+0x0620D0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0620d0
+0x062136,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x062136
+0x06219C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x06219c
+0x062202,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x062202
+0x062268,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x062268
+0x063D8A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x063d8a
+0x063DF2,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x063df2
+0x063E5A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x063e5a
+0x063EC4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x063ec4
+0x065A0E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x065a0e
+0x065A6A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x065a6a
+0x065B08,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x065b08
+0x066CA2,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x066ca2
+0x066DF8,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x066df8
+0x066E3A,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x066e3a
+0x066E7C,Fuel: EVAP Purge Enable Threshold Curve lookup (map 0x1714CC),Fuel,MEDIUM,decompile 0x066e7c
+0x066EEC,Fuel: sensor-indexed correction stage,Fuel,LOW,decompile 0x066eec
+0x066FBE,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x066fbe
+0x067018,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x067018
+0x06709E,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x06709e
+0x0670DE,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x0670de
+0x06719A,Fuel: sensor-indexed correction stage,Fuel,LOW,decompile 0x06719a
+0x06D4CC,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x06d4cc
+0x06D8A0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x06d8a0
+0x06DC64,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x06dc64
+0x06DE1E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x06de1e
+0x06F708,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x06f708
+0x07A876,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x07a876
+0x07A8C8,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x07a8c8
+0x07A90E,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x07a90e
+0x083A80,Fuel: flag getter 0xFEBF6492 bit0,Fuel,MEDIUM,decompile 0x083a80
+0x0850B6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0850b6
+0x0850E0,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0850e0
+0x0851FA,Fuel: decel-cut gated helper,Fuel,LOW,decompile 0x0851fa
+0x08521E,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x08521e
+0x08563C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x08563c
+0x08577A,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x08577a
+0x0857C6,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x0857c6
+0x085AD4,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x085ad4
+0x08A502,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x08a502
+0x08A52C,Fuel: per-cylinder sequencing/dispatch stage,Fuel,LOW,decompile 0x08a52c
+0x160D1E,Fuel: injector-timing/fuel-calc stage,Fuel,LOW,decompile 0x160d1e
