@@ -1,67 +1,1502 @@
-address,name
-# Readable names for the decompiled functions we have identified. tools/xdf_funcnames.py replaces the
-# matching "FUN_<addr>" tokens in the shipped XDF descriptions with these names (the full FUN_/address is
-# kept here and in docs/xdf-notes.csv for cross-reference). Only confidently identified functions are listed;
-# everything else keeps its FUN_<addr> handle. Add rows as more functions are identified.
-0x45320,base-fuel pressure lookup
-0x4536C,cylinder base-fuel map lookup
-0x453B8,fuel-map blend/result
-0x4543E,fuel finalizer (neutral/clutch select)
-0x460F6,injector pulsewidth clamp
-0x45C18,fuel-factor multiplier
-0x47B6C,IAT air-density correction
-0x45810,start-prime pulse vs ECT
-0x45910,start-prime pulse vs RPM
-0x491BC,MAP/TPS fuel-blend weight
-0x4650C,accel-enrichment routine
-0x47296,key-on prime pulse
-0x45A4E,fuel option routine
-0x49E10,decel fuel-cut band select
-0x4A256,decel fuel-cut state machine
-0x4AB6A,decel fuel-cut tip-in gate
-0x4BAAE,per-cylinder fuel cut
-0x477B0,fuel-cut helper
-0x42C9A,HO2 high-speed gate
-0x4FBCC,ignition coil-inhibit (spark cut)
-0x4FA02,ignition-output per-cylinder
-0x4C5AC,ECT ignition compensation
-0x4C2DA,idle-speed control
-0x51A90,ignition gear/mode select
-0x52266,ignition saturating clamp
-0x76F44,front wheel-speed calc
-0x770A8,rear wheel-speed calc
-0x77000,front wheel-speed average
-0x77184,rear wheel-speed average
-0x5627E,rear-speed/odometer calc
-0x7A976,gear calculation
-0x2C8E2,gear-sensor window check
-0x2C068,per-gear RPM limiter
-0x2C700,ignition-cut limiter
-0x2C73E,in-gear rev-limiter state machine
-0x2C652,in-gear rev limiter
-0x2C68C,neutral rev limiter
-0x2C6C6,neutral rev limiter (alt)
-0x2C396,spark-cut propagation
-0x2C7E8,hot-engine limiter delay
-0x28C36,launch-control state machine
-0x289C4,launch-control arming
-0x28A42,launch-control speed gate
-0x28B50,launch RPM-limit release
-0x2A4D4,quickshifter module
-0x2A6E8,upshift detection
-0x2AD8E,downshift detection
-0x2A5B8,quickshifter on-throttle debounce
-0x2B6B0,quickshifter fuel-factor
-0x6A926,ride-mode limit curve
-0x6BA2E,ride-mode threshold map
-0x509A2,ride-mode variant feature
-0x5DB5E,PAIR/EVAP output mapper
-0x69BC6,PAIR command state machine
-0x3E95C,P0410 PAIR monitor
-0x42384,EVAP purge enable window
-0x33D4A,P0412 PAIR circuit monitor
-0x11010,OBD mode/PID service
-0x5BDB4,5 ms starter task
-0x7446A,neutral/clutch-in flag
-0x73B52,START/starter switch read
-0x8D8E4,ADC channel selector
+# Readable names for decompiled functions. tools/xdf_funcnames.py replaces the matching "FUN_<addr>"
+# tokens in the shipped XDF descriptions with these names (the full FUN_/address is kept here and in
+# docs/xdf-notes.csv for cross-reference). Columns: address,name,subsystem,confidence,evidence.
+# - Hand-verified names (confidence HIGH, evidence "hand-verified") are precise mechanistic identifications.
+# - Auto names were derived from the XDF items each function is cited as reading (docs/xdf-notes.csv):
+#   the dominant subsystem/folder and map family give a role-level name with a confidence
+#   (HIGH = one family >=80%% of >=3 items; MEDIUM = one folder >=60%%; LOW = mixed).
+# - The applier substitutes HIGH/MEDIUM names into the XDF; LOW ones are listed here and in the registry
+#   but keep their FUN_<addr> handle in the XDF descriptions. Edit freely to sharpen a name.
+address,name,subsystem,confidence,evidence
+0x11010,OBD mode/PID service,,HIGH,hand-verified
+0x11466,Diagnostics - DTC Lamp Control reader,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - DTC Lamp Control
+0x184A0,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x1B9FA,ECU Settings reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ECU Settings
+0x1BB2E,ECU Settings reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Settings
+0x26A5E,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x26A9E,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x28508,Pitch Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Pitch Control
+0x28582,Pitch Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Pitch Control
+0x28618,launch-control logic,Limiters/Launch/Shift,HIGH,reads 6 XDF items; families: Launch Control
+0x2883E,Launch reader,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Launch
+0x2888C,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 4 XDF items; families: Launch Control; SWITCH Launch Control
+0x289C4,launch-control arming,,HIGH,hand-verified
+0x28A16,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Launch Control
+0x28A42,launch-control speed gate,,HIGH,hand-verified
+0x28AC4,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Launch Control
+0x28B08,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Launch Control
+0x28B50,launch RPM-limit release,,HIGH,hand-verified
+0x28BC6,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 3 XDF items; families: Launch Control; Starter
+0x28C36,launch-control state machine,,HIGH,hand-verified
+0x28C7E,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Launch Control
+0x28CC4,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Launch Control
+0x28D1E,launch-control logic,Limiters/Launch/Shift,HIGH,reads 6 XDF items; families: Launch Control
+0x28D30,launch-control logic,Limiters/Launch/Shift,HIGH,reads 3 XDF items; families: Launch Control
+0x28D8C,launch-control logic,Limiters/Launch/Shift,HIGH,reads 3 XDF items; families: Launch Control
+0x28E5E,launch-control logic,Limiters/Launch/Shift,HIGH,reads 12 XDF items; families: Launch Control
+0x29024,Engine Brake Control reader,Traction/Chassis,HIGH,reads 3 XDF items; families: Engine Brake Control
+0x290EA,Engine Brake Control reader,Traction/Chassis,HIGH,reads 12 XDF items; families: Engine Brake Control; Throttle By Wire
+0x2924C,Engine Brake Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Engine Brake Control
+0x2934E,Pitch Control reader,Traction/Chassis,HIGH,reads 3 XDF items; families: Pitch Control
+0x2937E,Pitch Control reader,Traction/Chassis,HIGH,reads 5 XDF items; families: Pitch Control
+0x29414,Pitch Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Pitch Control
+0x29438,Pitch Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Pitch Control
+0x29480,Pitch Control reader,Traction/Chassis,HIGH,reads 3 XDF items; families: Pitch Control
+0x294E4,Pitch Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Pitch Control
+0x29582,Pitch Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Pitch Control
+0x29612,Pitch Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Pitch Control
+0x29660,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Anti-Lift Control
+0x2970A,LF reader,Traction/Chassis,HIGH,reads 5 XDF items; families: LF; Anti-Lift Control
+0x297D8,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Anti-Lift Control
+0x29812,LF reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: LF
+0x298A0,LF reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: LF
+0x29A4C,Pitch Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Pitch Control
+0x29A64,LF reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: LF
+0x29AB0,anti-lift logic,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Anti-Lift
+0x29B3E,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Anti-Lift Control
+0x29B6E,SWITCH Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: SWITCH Anti-Lift Control
+0x29BC4,traction/chassis logic,Traction/Chassis,MEDIUM,reads 15 XDF items; families: Anti-Lift Control; LF; Launch Control
+0x29C5A,Pitch Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Pitch Control
+0x29D18,anti-lift logic,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Anti-Lift
+0x29D6A,Anti-Lift Control reader,Traction/Chassis,HIGH,reads 4 XDF items; families: Anti-Lift Control
+0x29E3A,anti-lift logic,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Anti-Lift
+0x29E7C,anti-lift logic,Traction/Chassis,MEDIUM,reads 4 XDF items; families: Anti-Lift; Anti-Lift Control
+0x29FD2,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 8 XDF items; families: Anti-Lift Control; LF
+0x2A0CA,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Anti-Lift Control; LF
+0x2A33A,SWITCH Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: SWITCH Anti-Lift Control
+0x2A4D4,quickshifter module,,HIGH,hand-verified
+0x2A526,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x2A5B8,quickshifter on-throttle debounce,,HIGH,hand-verified
+0x2A696,quickshifter control,Limiters/Launch/Shift,HIGH,reads 4 XDF items; families: Quickshifter
+0x2A6E8,upshift detection,,HIGH,hand-verified
+0x2A952,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 3 XDF items; families: Quickshifter; SWITCH Quickshifter
+0x2A9C8,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x2AA2A,SWITCH Quickshifter reader,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: SWITCH Quickshifter
+0x2AA62,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2AAAC,quickshifter control,Limiters/Launch/Shift,HIGH,reads 4 XDF items; families: Quickshifter
+0x2ABA2,quickshifter control,Limiters/Launch/Shift,HIGH,reads 32 XDF items; families: Quickshifter
+0x2AD3C,quickshifter control,Limiters/Launch/Shift,HIGH,reads 4 XDF items; families: Quickshifter
+0x2AD8E,downshift detection,,HIGH,hand-verified
+0x2AFB6,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 3 XDF items; families: Quickshifter; SWITCH Quickshifter
+0x2B02A,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x2B08C,SWITCH Quickshifter reader,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: SWITCH Quickshifter
+0x2B0C4,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2B10E,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2B204,quickshifter control,Limiters/Launch/Shift,HIGH,reads 32 XDF items; families: Quickshifter
+0x2B3B6,quickshifter control,Limiters/Launch/Shift,HIGH,reads 5 XDF items; families: Quickshifter; SWITCH Quickshifter
+0x2B492,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x2B4DE,SWITCH Quickshifter reader,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: SWITCH Quickshifter
+0x2B5DA,quickshifter control,Limiters/Launch/Shift,HIGH,reads 5 XDF items; families: Quickshifter
+0x2B6B0,quickshifter fuel-factor,,HIGH,hand-verified
+0x2B76C,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2B7B0,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2B7F4,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2B838,quickshifter control,Limiters/Launch/Shift,HIGH,reads 4 XDF items; families: Quickshifter
+0x2B8B6,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2B8FA,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2B93E,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x2B982,quickshifter control,Limiters/Launch/Shift,HIGH,reads 4 XDF items; families: Quickshifter
+0x2BA00,quickshifter control,Limiters/Launch/Shift,HIGH,reads 52 XDF items; families: Quickshifter; SWITCH Quickshifter
+0x2BAB4,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x2BBE4,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x2BC76,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Launch Control
+0x2BD08,launch-control logic,Limiters/Launch/Shift,HIGH,reads 12 XDF items; families: Launch Control
+0x2BDBA,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Launch Control
+0x2BDEC,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Launch Control; SWITCH Launch Control
+0x2BE96,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Launch Control
+0x2BF90,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Limiters
+0x2C01A,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Limiters
+0x2C068,per-gear RPM limiter,,HIGH,hand-verified
+0x2C184,limiter logic,Limiters/Launch/Shift,HIGH,reads 9 XDF items; families: Limiters; SWITCH Limiters
+0x2C396,spark-cut propagation,,HIGH,hand-verified
+0x2C3BC,Gear Position Sensor reader,Traction/Chassis,HIGH,reads 12 XDF items; families: Gear Position Sensor
+0x2C3F2,Gear Position Sensor reader,Traction/Chassis,HIGH,reads 14 XDF items; families: Gear Position Sensor; Rev Limiter (in gear); SWITCH Limiters
+0x2C4CC,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Limiters; Progressive
+0x2C5B0,Progressive Limiter reader,Limiters/Launch/Shift,HIGH,reads 8 XDF items; families: Progressive Limiter
+0x2C652,in-gear rev limiter,,HIGH,hand-verified
+0x2C68C,neutral rev limiter,,HIGH,hand-verified
+0x2C6C6,neutral rev limiter (alt),,HIGH,hand-verified
+0x2C700,ignition-cut limiter,,HIGH,hand-verified
+0x2C73E,in-gear rev-limiter state machine,,HIGH,hand-verified
+0x2C7B4,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Limiters
+0x2C7E8,hot-engine limiter delay,,HIGH,hand-verified
+0x2C8E2,gear-sensor window check,,HIGH,hand-verified
+0x2CA78,limiter logic,Limiters/Launch/Shift,HIGH,reads 5 XDF items; families: Limiters
+0x2CB40,fuel logic,Fuel,LOW,reads 5 XDF items; families: Fuel-Cut; Wheel Speed; Limiters
+0x2CD56,Pitch Control reader,Limiters/Launch/Shift,HIGH,reads 6 XDF items; families: Pitch Control
+0x2CE16,Pitch Control reader,Traction/Chassis,HIGH,reads 9 XDF items; families: Pitch Control
+0x2CFE4,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2D012,cruise-control logic,Cruise/Idle,HIGH,reads 3 XDF items; families: Cruise Control
+0x2D0F0,cruise-control logic,Cruise/Idle,HIGH,reads 3 XDF items; families: Cruise Control
+0x2D150,cruise-control logic,Cruise/Idle,HIGH,reads 4 XDF items; families: Cruise Control
+0x2D1BC,cruise-control logic,Cruise/Idle,MEDIUM,reads 3 XDF items; families: Cruise Control; Rider Aids (Cruise/IMU)
+0x2D286,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2D2F0,cruise-control logic,Cruise/Idle,HIGH,reads 4 XDF items; families: Cruise Control
+0x2D3B6,cruise-control logic,Cruise/Idle,HIGH,reads 7 XDF items; families: Cruise Control; Pitch Control
+0x2D538,cruise-control logic,Cruise/Idle,HIGH,reads 4 XDF items; families: Cruise Control
+0x2D724,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2D7A4,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2D96C,cruise-control logic,Cruise/Idle,HIGH,reads 6 XDF items; families: Cruise Control
+0x2DAC8,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2DB2A,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2DB8E,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2DC0A,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2DC60,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2DCBA,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2DDE8,cruise-control logic,Cruise/Idle,HIGH,reads 5 XDF items; families: Cruise Control
+0x2E080,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E144,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E1F8,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E264,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E2D6,cruise-control logic,Cruise/Idle,HIGH,reads 3 XDF items; families: Cruise Control
+0x2E35E,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E3EC,cruise-control logic,Cruise/Idle,HIGH,reads 6 XDF items; families: Cruise Control
+0x2E64C,cruise-control logic,Cruise/Idle,HIGH,reads 5 XDF items; families: Cruise Control
+0x2E742,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E7CC,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E828,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2E88A,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E8D2,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2E946,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2E9AA,cruise-control logic,Cruise/Idle,HIGH,reads 4 XDF items; families: Cruise Control
+0x2EA34,Rider Aids (Cruise/IMU) reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Rider Aids (Cruise/IMU)
+0x2EA7C,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2EB6E,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2EC1E,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2ECBC,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2EF00,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2F046,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2F2E0,cruise-control logic,Cruise/Idle,HIGH,reads 3 XDF items; families: Cruise Control
+0x2F330,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2F39C,cruise-control logic,Cruise/Idle,HIGH,reads 3 XDF items; families: Cruise Control
+0x2F3EC,cruise-control logic,Cruise/Idle,HIGH,reads 4 XDF items; families: Cruise Control
+0x2F47C,cruise-control logic,Cruise/Idle,HIGH,reads 4 XDF items; families: Cruise Control
+0x2F508,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2F52A,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2F598,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x2F6F8,cruise-control logic,Cruise/Idle,HIGH,reads 5 XDF items; families: Cruise Control; SWITCH Cruise Control
+0x2F7B0,cruise-control logic,Cruise/Idle,HIGH,reads 3 XDF items; families: Cruise Control
+0x2F90E,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2F9CE,cruise-control logic,Cruise/Idle,HIGH,reads 9 XDF items; families: Cruise Control
+0x2FB2E,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2FBA8,cruise-control logic,Cruise/Idle,HIGH,reads 4 XDF items; families: Cruise Control
+0x2FE16,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 3 XDF items; families: IMU / Wheel Speed; IMU
+0x2FE98,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 3 XDF items; families: IMU / Wheel Speed
+0x2FF8E,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x2FFD8,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x30064,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control
+0x300AA,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x30160,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 3 XDF items; families: Anti-Lift Control; LF
+0x30310,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Anti-Lift Control
+0x30454,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Anti-Lift Control
+0x304CC,SWITCH Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: SWITCH Anti-Lift Control
+0x30598,SWITCH Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: SWITCH Anti-Lift Control
+0x306AE,Anti-Lift Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Anti-Lift Control
+0x30868,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x308FE,Diagnostics - Monitors reader,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - Monitors
+0x30A52,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x30B0C,SWITCH Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: SWITCH Diagnostics - Monitors
+0x30B50,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x30C1E,SWITCH DTC P0130 #1 / P2A00 / P015 reader,Diagnostics,MEDIUM,reads 1 XDF items; families: SWITCH DTC P0130 #1 / P2A00 / P0150 #1
+0x30C64,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x30CD0,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x30D6E,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x30DD6,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x30E22,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x30F9C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x31052,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x310A4,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x3111A,Diagnostics - Monitors reader,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - Monitors
+0x31182,Diagnostics - Monitors reader,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - Monitors
+0x31256,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x312AC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x312F2,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x314E0,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x31520,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x31562,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x315A2,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x31624,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x316A6,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x31830,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x318A2,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x31924,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3199A,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x31A06,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3205E,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x320D4,DTC monitor,Diagnostics,MEDIUM,reads 3 XDF items; families: DTC; SWITCH DTC P0220
+0x3214A,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x321C0,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3227A,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x322FC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3237E,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x32400,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3243E,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x3253A,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x32938,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x329AE,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x32A24,DTC monitor,Diagnostics,HIGH,reads 84 XDF items; families: DTC
+0x32A9A,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x32B54,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x32BD6,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x32C58,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x32CDA,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x32D18,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x32E14,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x32F1A,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x32F64,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x32FAE,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x32FF8,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3308C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3311E,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x33200,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x3324A,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x332D6,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x33316,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x33360,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x333EC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x334EC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors; SWITCH Diagnostics - Monitors
+0x33604,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x3362A,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
+0x3368A,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x337D6,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
+0x33836,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x338D0,Diagnostics - DTC Lamp Control reader,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - DTC Lamp Control
+0x33968,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x33B12,Market Variant reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Market Variant
+0x33BA8,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x33D4A,P0412 PAIR circuit monitor,,HIGH,hand-verified
+0x33DE4,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x33FF6,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x343D6,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x34544,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x34592,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x347F8,DTC monitor,Diagnostics,HIGH,reads 9 XDF items; families: DTC
+0x34A06,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x34B1C,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x34B64,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x34F8C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3502C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x35094,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x351D4,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3522E,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x35802,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x35924,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x359BC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x35FA0,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x360AA,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x36142,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x365B8,decel-fuel-cut logic,Fuel,HIGH,reads 3 XDF items; families: Decel Fuel Cut
+0x36976,Fuel Blend reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel Blend
+0x376AA,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x37718,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x37998,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x37A06,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x37E44,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x38040,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x38092,Diagnostics - Monitors reader,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - Monitors
+0x38300,SWITCH DTC P1700 reader,Diagnostics,MEDIUM,reads 1 XDF items; families: SWITCH DTC P1700
+0x38346,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x383DC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3841E,SWITCH DTC P1702 reader,Diagnostics,MEDIUM,reads 1 XDF items; families: SWITCH DTC P1702
+0x38464,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x384FA,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x385DA,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3862E,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x38750,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x38798,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x38C1E,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x38C64,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x38CA6,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x39034,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x39076,IAP fuel-map reader,Race/SD,LOW,reads 2 XDF items; families: IAP; Diag
+0x390B6,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x390F8,IAP fuel-map reader,Race/SD,LOW,reads 2 XDF items; families: IAP; Diag
+0x39138,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3917A,IAP fuel-map reader,Race/SD,LOW,reads 2 XDF items; families: IAP; Diag
+0x391BA,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x393D0,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x39410,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x39492,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x394D4,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x39514,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x39596,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x397AC,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x397EC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3986E,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x398B0,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x398F0,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x39972,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x39B16,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x39B66,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x39D1C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x39DB0,SWITCH DTC P1650 reader,Diagnostics,HIGH,reads 6 XDF items; families: SWITCH DTC P1650
+0x39E8A,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x39F6A,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3A110,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x3A184,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x3A234,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3A3A4,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3A438,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3A48C,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x3A760,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3A7DC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3A81C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3A96C,Fuel Blend reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel Blend
+0x3AA50,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3AA9C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3AADE,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3AB46,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3AC72,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3ACC0,DTC monitor,Diagnostics,HIGH,reads 6 XDF items; families: DTC; SWITCH DTC P0915 #2
+0x3ADB4,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3ADF6,Diagnostics - Monitors reader,Diagnostics,HIGH,reads 13 XDF items; families: Diagnostics - Monitors; Gear Calc (RPM/Speed Ratio)
+0x3B0A2,DTC monitor,Diagnostics,HIGH,reads 6 XDF items; families: DTC
+0x3B196,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3B3B8,DTC monitor,Diagnostics,HIGH,reads 6 XDF items; families: DTC
+0x3B4B8,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3B984,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3BB20,DTC monitor,Diagnostics,LOW,reads 2 XDF items; families: DTC; HO2 / Closed Loop
+0x3BB62,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3BCA6,DTC monitor,Diagnostics,HIGH,reads 16 XDF items; families: DTC; HO2 Monitor
+0x3C068,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3C37C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3C444,Diagnostics - Monitors reader,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - Monitors
+0x3C616,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 5 XDF items; families: Diagnostics - Monitors; HO2 / Closed Loop
+0x3C92E,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3C9E2,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3CAAE,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3CB2A,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3CE94,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3CECC,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3CFF0,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3D038,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3D46C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x3D51A,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3D5AC,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3D5F4,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3DAFA,HO2 Heater reader,Fuel,HIGH,reads 4 XDF items; families: HO2 Heater
+0x3DBAE,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop; HO2 Heater
+0x3DC5E,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3DCDC,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3DD34,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3DE22,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x3DF62,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x3E0C0,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3E12A,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3E210,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x3E258,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E29A,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x3E2E2,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E36C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E3F4,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E4C6,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3E51A,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E55C,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3E5C8,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E664,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3E726,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E7B2,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E83E,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E88E,Diagnostics - Monitors reader,Diagnostics,HIGH,reads 10 XDF items; families: Diagnostics - Monitors
+0x3E910,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3E95C,P0410 PAIR monitor,,HIGH,hand-verified
+0x3EBF2,HO2 / Closed Loop reader,Fuel,HIGH,reads 4 XDF items; families: HO2 / Closed Loop
+0x3EDF6,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3EFA0,HO2 Monitor reader,Fuel,MEDIUM,reads 6 XDF items; families: HO2 Monitor; HO2 / Closed Loop
+0x3F0E0,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop; SWITCH HO2 / Closed Loop
+0x3F1DC,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3F2BA,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3F338,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x3F510,HO2 / Closed Loop reader,Fuel,HIGH,reads 3 XDF items; families: HO2 / Closed Loop
+0x3F586,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3F624,Diagnostics - Monitors reader,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - Monitors
+0x3F6D6,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3FA44,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3FA96,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3FAD8,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3FB46,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x3FCBC,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x3FED2,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3FF24,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x3FF66,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x3FFD4,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x40132,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x40188,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x401DE,SWITCH DTC P0116 #2 / P0116 #3 reader,Diagnostics,MEDIUM,reads 1 XDF items; families: SWITCH DTC P0116 #2 / P0116 #3
+0x40224,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x402A4,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x402CE,Catalyst/HO2 Monitor reader,Fuel,MEDIUM,reads 2 XDF items; families: Catalyst/HO2 Monitor
+0x4032A,DTC monitor,Diagnostics,MEDIUM,reads 2 XDF items; families: DTC
+0x403B6,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x4060C,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x406E4,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x4080E,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x40866,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x4099A,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x40D44,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x40DB4,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x40DE2,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x4102E,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x4104C,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x41144,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x4120E,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x41278,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - Monitors
+0x416BA,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x41712,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x4189E,traction-control map reader,Traction/Chassis,HIGH,reads 10 XDF items; families: TC
+0x419FC,Traction Control reader,Traction/Chassis,HIGH,reads 3 XDF items; families: Traction Control
+0x41BCE,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x41C0E,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x41C90,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x41CD2,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x41D12,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x41D94,EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: EVAP Purge
+0x421C6,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x42216,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x42264,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge; SWITCH EVAP Purge
+0x422AE,EVAP Purge reader,Diagnostics,HIGH,reads 6 XDF items; families: EVAP Purge
+0x42384,EVAP purge enable window,,HIGH,hand-verified
+0x424B2,EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: EVAP Purge
+0x42556,EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: EVAP Purge
+0x425C4,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x429A8,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x42A90,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x42B84,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x42BC6,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x42C30,HO2 / Closed Loop reader,Fuel,HIGH,reads 4 XDF items; families: HO2 / Closed Loop
+0x42C9A,HO2 high-speed gate,,HIGH,hand-verified
+0x42D0C,SWITCH HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: SWITCH HO2 / Closed Loop
+0x42D56,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x42D92,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x42DCE,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x42DEC,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x42E80,HO2 Feedback reader,Fuel,HIGH,reads 17 XDF items; families: HO2 Feedback; HO2
+0x430B8,HO2 Feedback reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 Feedback
+0x436C2,SWITCH Fuel reader,Fuel,MEDIUM,reads 4 XDF items; families: SWITCH Fuel; Fuel
+0x43886,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x43A16,HO2 / Closed Loop reader,Fuel,HIGH,reads 5 XDF items; families: HO2 / Closed Loop
+0x43B7A,HO2 / Closed Loop reader,Fuel,HIGH,reads 4 XDF items; families: HO2 / Closed Loop
+0x43C1C,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x43CC0,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x43EEA,HO2 Feedback reader,Fuel,HIGH,reads 3 XDF items; families: HO2 Feedback
+0x43F1C,HO2 Feedback reader,Fuel,HIGH,reads 8 XDF items; families: HO2 Feedback
+0x43F4E,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop; SWITCH HO2 / Closed Loop
+0x43FA4,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x43FFA,HO2 Feedback reader,Fuel,HIGH,reads 3 XDF items; families: HO2 Feedback
+0x4402A,HO2 Feedback reader,Fuel,MEDIUM,reads 3 XDF items; families: HO2 Feedback; HO2 / Closed Loop
+0x4409A,HO2 Feedback reader,Fuel,HIGH,reads 3 XDF items; families: HO2 Feedback
+0x440CA,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x4430C,HO2 Feedback reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 Feedback
+0x444F8,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x44886,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop; HO2
+0x44A16,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x44B4C,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x44B8A,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x44D1C,HO2 Feedback reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 Feedback
+0x44D96,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x44DF2,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x44E6E,SWITCH Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: SWITCH Fuel
+0x44F4A,Fuel reader,Fuel,HIGH,reads 7 XDF items; families: Fuel
+0x4500A,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x450A0,Fuel reader,Fuel,HIGH,reads 8 XDF items; families: Fuel
+0x4511C,Fuel reader,Fuel,HIGH,reads 4 XDF items; families: Fuel
+0x45182,SWITCH Fuel reader,Fuel,MEDIUM,reads 3 XDF items; families: SWITCH Fuel; Fuel
+0x45260,Injectors reader,Fuel,MEDIUM,reads 1 XDF items; families: Injectors
+0x4529C,Injector Deadtime reader,Fuel,MEDIUM,reads 2 XDF items; families: Injector Deadtime
+0x452D0,Injector Deadtime reader,Fuel,MEDIUM,reads 2 XDF items; families: Injector Deadtime
+0x45320,base-fuel pressure lookup,,HIGH,hand-verified
+0x4536C,cylinder base-fuel map lookup,,HIGH,hand-verified
+0x453B8,fuel-map blend/result,,HIGH,hand-verified
+0x4543E,fuel finalizer (neutral/clutch select),,HIGH,hand-verified
+0x454DA,TPS fuel-map reader,Fuel,MEDIUM,reads 12 XDF items; families: TPS; Fuel
+0x455E6,Fuel reader,Fuel,MEDIUM,reads 4 XDF items; families: Fuel; Neutral/Clutch
+0x457EE,Cranking Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Cranking Fuel
+0x45810,start-prime pulse vs ECT,,HIGH,hand-verified
+0x45832,Cranking Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Cranking Fuel
+0x45860,Cranking Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Cranking Fuel
+0x45884,Cranking Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Cranking Fuel
+0x45910,start-prime pulse vs RPM,,HIGH,hand-verified
+0x45934,Start Prime Pulse reader,Fuel,MEDIUM,reads 3 XDF items; families: Start Prime Pulse; Cranking Fuel
+0x45994,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x45A1E,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x45A4E,fuel option routine,,HIGH,hand-verified
+0x45AB6,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x45B2A,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x45BA4,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x45C18,fuel-factor multiplier,,HIGH,hand-verified
+0x45DA6,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x45E92,Fuel reader,Fuel,HIGH,reads 13 XDF items; families: Fuel
+0x45FA4,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x45FEA,Fuel reader,Fuel,HIGH,reads 3 XDF items; families: Fuel
+0x460F6,injector pulsewidth clamp,,HIGH,hand-verified
+0x46354,accel-enrichment reader,Fuel,HIGH,reads 6 XDF items; families: Accel Enrichment
+0x46408,accel-enrichment reader,Fuel,MEDIUM,reads 1 XDF items; families: Accel Enrichment
+0x46464,accel-enrichment reader,Fuel,HIGH,reads 6 XDF items; families: Accel Enrichment
+0x4650C,accel-enrichment routine,,HIGH,hand-verified
+0x46650,Fuel reader,Fuel,HIGH,reads 7 XDF items; families: Fuel
+0x466AA,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x4672C,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x46816,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x4687C,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x46946,SWITCH Fuel reader,Fuel,HIGH,reads 3 XDF items; families: SWITCH Fuel
+0x469BC,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x46CFA,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x46D84,Injection Timing reader,Fuel,MEDIUM,reads 2 XDF items; families: Injection Timing
+0x46DF2,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x46E26,Injection Timing reader,Fuel,MEDIUM,reads 5 XDF items; families: Injection Timing; Fuel
+0x46EA0,Injection Timing reader,Fuel,MEDIUM,reads 4 XDF items; families: Injection Timing; Fuel; SWITCH Fuel
+0x46F1E,Injection Timing reader,Fuel,MEDIUM,reads 2 XDF items; families: Injection Timing
+0x46F7E,fuel logic,Fuel,MEDIUM,reads 3 XDF items; families: Fuel; Injection Timing; SWITCH Fuel
+0x4700C,Injection Timing reader,Fuel,MEDIUM,reads 1 XDF items; families: Injection Timing
+0x470F8,Injection Timing reader,Fuel,MEDIUM,reads 1 XDF items; families: Injection Timing
+0x4714C,Injector Deadtime reader,Fuel,MEDIUM,reads 3 XDF items; families: Injector Deadtime; Injector
+0x47188,Start Prime Pulse reader,Fuel,MEDIUM,reads 1 XDF items; families: Start Prime Pulse
+0x47232,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x47296,key-on prime pulse,,HIGH,hand-verified
+0x476DC,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Limiters
+0x477B0,fuel-cut helper,,HIGH,hand-verified
+0x47A52,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x47A84,Fuel reader,Fuel,HIGH,reads 4 XDF items; families: Fuel
+0x47ACA,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x47AEC,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x47B6C,IAT air-density correction,,HIGH,hand-verified
+0x47B9C,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x47C96,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x47CAE,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x47CF4,Fuel reader,Fuel,HIGH,reads 5 XDF items; families: Fuel
+0x47D8E,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x47E04,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x47ED4,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x480B2,Fuel reader,Fuel,MEDIUM,reads 4 XDF items; families: Fuel; HO2 / Closed Loop
+0x482B4,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x482E2,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x4832E,Fuel reader,Fuel,HIGH,reads 4 XDF items; families: Fuel
+0x4836A,Fuel reader,Fuel,HIGH,reads 3 XDF items; families: Fuel
+0x483DE,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x484E0,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x48594,Adaptive Fuel Trim reader,Fuel,MEDIUM,reads 1 XDF items; families: Adaptive Fuel Trim
+0x485C4,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x48606,Adaptive Fuel Trim reader,Fuel,HIGH,reads 5 XDF items; families: Adaptive Fuel Trim; HO2
+0x48704,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x48ACC,Adaptive Fuel Trim reader,Fuel,MEDIUM,reads 2 XDF items; families: Adaptive Fuel Trim
+0x48F1C,Adaptive Fuel Trim reader,Fuel,HIGH,reads 7 XDF items; families: Adaptive Fuel Trim
+0x48F7C,EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: EVAP Purge
+0x490B2,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x4916E,Fuel Blend reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel Blend
+0x491BC,MAP/TPS fuel-blend weight,,HIGH,hand-verified
+0x492B4,Fuel Blend reader,Fuel,HIGH,reads 3 XDF items; families: Fuel Blend
+0x4934C,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x4936C,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x4938C,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x49456,Fuel reader,Fuel,MEDIUM,reads 4 XDF items; families: Fuel; Afterstart Enrichment
+0x49576,Afterstart Enrichment reader,Fuel,HIGH,reads 3 XDF items; families: Afterstart Enrichment
+0x4960C,Afterstart Enrichment reader,Fuel,MEDIUM,reads 1 XDF items; families: Afterstart Enrichment
+0x49684,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x4969C,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel; HO2
+0x49702,Fuel reader,Fuel,HIGH,reads 3 XDF items; families: Fuel
+0x49752,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x49784,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel; HO2
+0x497CC,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x49C24,Afterstart Enrichment reader,Fuel,MEDIUM,reads 1 XDF items; families: Afterstart Enrichment
+0x49E10,decel fuel-cut band select,,HIGH,hand-verified
+0x4A256,decel fuel-cut state machine,,HIGH,hand-verified
+0x4A318,Decel reader,Fuel,MEDIUM,reads 2 XDF items; families: Decel
+0x4A416,Engine Brake Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Engine Brake Control
+0x4A4CC,quickshifter control,Limiters/Launch/Shift,HIGH,reads 8 XDF items; families: Quickshifter
+0x4A54E,Engine Brake Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Engine Brake Control
+0x4A63E,quickshifter control,Limiters/Launch/Shift,HIGH,reads 8 XDF items; families: Quickshifter
+0x4AB6A,decel fuel-cut tip-in gate,,HIGH,hand-verified
+0x4ABB6,decel-fuel-cut logic,Fuel,HIGH,reads 4 XDF items; families: Decel Fuel Cut
+0x4ABFC,decel-fuel-cut logic,Fuel,MEDIUM,reads 2 XDF items; families: Decel Fuel Cut
+0x4AC5C,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 1 XDF items; families: Deceleration Fuel Cut
+0x4ACA2,decel-fuel-cut logic,Fuel,LOW,reads 2 XDF items; families: Decel Fuel Cut; Engine Brake Control
+0x4ACCE,decel-fuel-cut logic,Fuel,MEDIUM,reads 1 XDF items; families: Decel Fuel Cut
+0x4AD2E,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 1 XDF items; families: Deceleration Fuel Cut
+0x4AD7A,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 1 XDF items; families: Deceleration Fuel Cut
+0x4AF76,SWITCH Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 1 XDF items; families: SWITCH Deceleration Fuel Cut
+0x4B07C,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x4B094,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x4B12E,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 1 XDF items; families: Deceleration Fuel Cut
+0x4B1A2,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x4B1EE,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 2 XDF items; families: Deceleration Fuel Cut
+0x4B24A,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 2 XDF items; families: Deceleration Fuel Cut
+0x4B29E,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 1 XDF items; families: Deceleration Fuel Cut
+0x4B2E4,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 2 XDF items; families: Deceleration Fuel Cut
+0x4B346,decel-fuel-cut logic,Fuel,MEDIUM,reads 2 XDF items; families: Decel Fuel Cut
+0x4B364,decel-fuel-cut logic,Fuel,MEDIUM,reads 1 XDF items; families: Decel Fuel Cut
+0x4B3AA,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 1 XDF items; families: Deceleration Fuel Cut
+0x4B3FE,decel-fuel-cut logic,Fuel,MEDIUM,reads 2 XDF items; families: Decel Fuel Cut
+0x4B43A,decel-fuel-cut logic,Fuel,MEDIUM,reads 2 XDF items; families: Decel Fuel Cut
+0x4B46E,Deceleration Fuel Cut reader,Fuel,MEDIUM,reads 2 XDF items; families: Deceleration Fuel Cut
+0x4B528,decel-fuel-cut logic,Fuel,MEDIUM,reads 2 XDF items; families: Decel Fuel Cut
+0x4B560,HO2 / Closed Loop reader,Fuel,HIGH,reads 4 XDF items; families: HO2 / Closed Loop
+0x4B59A,decel-fuel-cut logic,Fuel,HIGH,reads 3 XDF items; families: Decel Fuel Cut
+0x4B624,Fuel reader,Fuel,HIGH,reads 3 XDF items; families: Fuel
+0x4B76A,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x4B7C0,Fuel reader,Fuel,LOW,reads 2 XDF items; families: Fuel; Ignition
+0x4B85E,Progressive Limiter reader,Limiters/Launch/Shift,HIGH,reads 9 XDF items; families: Progressive Limiter; Partial-Cut
+0x4B91C,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Launch Control
+0x4B9DA,launch-control logic,Limiters/Launch/Shift,HIGH,reads 12 XDF items; families: Launch Control
+0x4BAAE,per-cylinder fuel cut,,HIGH,hand-verified
+0x4BC76,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 24 XDF items; families: Limiters; Progressive Limiter
+0x4BF7E,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x4BF9E,Idle/Heat-Soak reader,Cruise/Idle,HIGH,reads 6 XDF items; families: Idle/Heat-Soak
+0x4C00C,Idle/Heat-Soak reader,Cruise/Idle,MEDIUM,reads 3 XDF items; families: Idle/Heat-Soak; Idle Control
+0x4C0D2,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x4C15E,Idle/Heat-Soak reader,Cruise/Idle,HIGH,reads 6 XDF items; families: Idle/Heat-Soak
+0x4C224,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x4C266,Idle Control reader,Cruise/Idle,HIGH,reads 3 XDF items; families: Idle Control
+0x4C2DA,idle-speed control,,HIGH,hand-verified
+0x4C468,Idle Control reader,Cruise/Idle,LOW,reads 2 XDF items; families: Idle Control; Ignition
+0x4C51A,ignition map reader,Ignition,MEDIUM,reads 5 XDF items; families: Ignition; Ignition Transient
+0x4C5AC,ECT ignition compensation,,HIGH,hand-verified
+0x4C67A,Ignition Transient reader,Ignition,HIGH,reads 25 XDF items; families: Ignition Transient; Ignition
+0x4C9BA,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x4C9EC,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x4CA10,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x4CA4E,SWITCH Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: SWITCH Traction Control
+0x4CA72,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x4CAA4,Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: Traction Control
+0x4CBD2,SWITCH Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: SWITCH Traction Control
+0x4CCAA,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x4CD6A,traction-control map reader,Traction/Chassis,HIGH,reads 12 XDF items; families: TC; Traction Control
+0x4CE34,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x4CEB6,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x4CF3C,Traction Control reader,Traction/Chassis,HIGH,reads 3 XDF items; families: Traction Control
+0x4D11C,SWITCH Traction Control reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: SWITCH Traction Control
+0x4D246,Traction Control reader,Traction/Chassis,HIGH,reads 4 XDF items; families: Traction Control
+0x4D374,SWITCH Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: SWITCH Traction Control; Traction Control
+0x4D3C8,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x4D410,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x4D458,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x4D4A4,SWITCH Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: SWITCH Traction Control; Traction Control
+0x4D53E,Traction Control reader,Traction/Chassis,HIGH,reads 4 XDF items; families: Traction Control
+0x4D602,traction-control map/curve-set selector,Traction/Chassis,HIGH,reads 135 XDF items; families: TC; Launch Control
+0x4D9DE,traction-control map reader,Traction/Chassis,HIGH,reads 23 XDF items; families: TC; IMU
+0x4DA8E,Traction Control reader,Traction/Chassis,HIGH,reads 7 XDF items; families: Traction Control
+0x4DB4C,Traction Control reader,Traction/Chassis,HIGH,reads 3 XDF items; families: Traction Control
+0x4DBD6,traction-control map reader,Traction/Chassis,HIGH,reads 102 XDF items; families: TC; Traction Control
+0x4DDFC,traction-control map reader,Traction/Chassis,HIGH,reads 102 XDF items; families: TC; TC Max Cut; IMU
+0x4E140,traction-control map reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: TC
+0x4E2B4,traction-control map reader,Traction/Chassis,HIGH,reads 20 XDF items; families: TC
+0x4E59E,Traction Control reader,Traction/Chassis,HIGH,reads 8 XDF items; families: Traction Control
+0x4E704,Ignition Retard reader,Ignition,HIGH,reads 4 XDF items; families: Ignition Retard
+0x4E73A,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x4E830,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x4E860,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4E8EE,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4E912,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4E936,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4EA30,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4EAA2,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x4EAEA,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4EB0A,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x4EB5E,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x4EBA6,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4EBC6,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x4EC50,SWITCH Ignition reader,Ignition,MEDIUM,reads 1 XDF items; families: SWITCH Ignition
+0x4EF36,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition
+0x4EFC2,ignition map reader,Ignition,HIGH,reads 10 XDF items; families: Ignition; Ignition Retard
+0x4F058,ignition map reader,Ignition,MEDIUM,reads 6 XDF items; families: Ignition; Ignition Retard
+0x4F16E,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4F180,ignition map reader,Ignition,HIGH,reads 4 XDF items; families: Ignition
+0x4F2B8,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition
+0x4F364,ignition map reader,Ignition,LOW,reads 2 XDF items; families: Ignition; ECU Settings
+0x4F3A0,ignition map reader,Ignition,HIGH,reads 5 XDF items; families: Ignition; SWITCH Ignition
+0x4F408,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4F64C,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4F7A2,ignition map reader,Ignition,HIGH,reads 4 XDF items; families: Ignition
+0x4F886,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4FA02,ignition-output per-cylinder,,HIGH,hand-verified
+0x4FBCC,ignition coil-inhibit (spark cut),,HIGH,hand-verified
+0x4FD0E,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition
+0x4FDBE,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4FE00,ignition map reader,Ignition,HIGH,reads 7 XDF items; families: Ignition
+0x4FEA4,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x4FEF4,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x4FFA2,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x4FFEC,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x5002C,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x5006A,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x500A8,ignition map reader,Ignition,HIGH,reads 7 XDF items; families: Ignition
+0x50152,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x5018A,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x50258,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x50306,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x503FE,ignition map reader,Ignition,HIGH,reads 5 XDF items; families: Ignition
+0x504EC,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition; SWITCH Ignition
+0x505DA,ignition map reader,Ignition,MEDIUM,reads 3 XDF items; families: Ignition; SWITCH Ignition
+0x50612,Ignition Trim reader,Ignition,MEDIUM,reads 4 XDF items; families: Ignition Trim; Ignition
+0x50766,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x507DE,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x5087C,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x50930,SWITCH Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: SWITCH Ride Mode Presets
+0x509A2,ride-mode variant feature,,HIGH,hand-verified
+0x50ACA,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x50BA2,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Ride Mode Presets; SWITCH Ride Mode Presets
+0x50C92,limiter logic,Limiters/Launch/Shift,HIGH,reads 3 XDF items; families: Limiters
+0x50CEC,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Limiters
+0x50DD4,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Limiters
+0x50E38,limiter logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Limiters
+0x50EE2,Ignition-Cut Limiter reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition-Cut Limiter
+0x50F52,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition
+0x51104,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x51134,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x511D8,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x51208,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x51238,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x51272,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x5130C,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition; SWITCH Ignition
+0x5140A,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x5145C,ignition map reader,Ignition,HIGH,reads 15 XDF items; families: Ignition
+0x5150E,SWITCH Ignition reader,Ignition,MEDIUM,reads 1 XDF items; families: SWITCH Ignition
+0x51604,ignition map reader,Ignition,HIGH,reads 4 XDF items; families: Ignition
+0x5167E,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x5171C,ignition map reader,Ignition,HIGH,reads 15 XDF items; families: IGN; Boost; Engine Brake Control
+0x517B4,ignition map reader,Ignition,MEDIUM,reads 19 XDF items; families: IGN; Ignition; SWITCH Ignition
+0x518EC,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x51A90,ignition gear/mode select,,HIGH,hand-verified
+0x51B02,ignition map reader,Ignition,HIGH,reads 13 XDF items; families: IGN
+0x51B8E,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x51BDE,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition; SWITCH Ignition
+0x51C8C,ignition map reader,Ignition,MEDIUM,reads 1 XDF items; families: Ignition
+0x51CB0,ignition map reader,Ignition,HIGH,reads 4 XDF items; families: Ignition
+0x51D28,ignition map reader,Ignition,HIGH,reads 7 XDF items; families: Ignition
+0x51D92,ignition map reader,Ignition,HIGH,reads 7 XDF items; families: Ignition
+0x51DFC,ignition map reader,Ignition,HIGH,reads 4 XDF items; families: Ignition
+0x51E86,ignition map reader,Ignition,HIGH,reads 3 XDF items; families: Ignition
+0x51F14,ignition map reader,Ignition,HIGH,reads 5 XDF items; families: Ignition
+0x51F8C,ignition map reader,Ignition,MEDIUM,reads 4 XDF items; families: Ignition; SWITCH Ignition
+0x520E0,ignition logic,Ignition,MEDIUM,reads 7 XDF items; families: Ignition; Boost Spark Retard; IGN
+0x52166,ignition map reader,Ignition,MEDIUM,reads 3 XDF items; families: Ignition; SWITCH Ignition
+0x52218,ignition map reader,Ignition,MEDIUM,reads 2 XDF items; families: Ignition
+0x52266,ignition saturating clamp,,HIGH,hand-verified
+0x523A0,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition
+0x52404,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition
+0x52468,ignition map reader,Ignition,HIGH,reads 6 XDF items; families: Ignition
+0x52526,ignition map reader,Ignition,HIGH,reads 14 XDF items; families: IGN; SWITCH Ignition
+0x525A0,ignition map reader,Ignition,HIGH,reads 16 XDF items; families: IGN
+0x525EE,ignition map reader,Ignition,HIGH,reads 18 XDF items; families: IGN; Boost; ALS
+0x5262A,ignition map reader,Ignition,HIGH,reads 17 XDF items; families: IGN
+0x52688,ignition map reader,Ignition,HIGH,reads 4 XDF items; families: IGN
+0x5271E,Boost Spark Retard reader,Race/SD,LOW,reads 2 XDF items; families: Boost Spark Retard; IGN
+0x5275A,ignition map reader,Ignition,HIGH,reads 12 XDF items; families: IGN; Ignition
+0x5286E,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x528A6,Idle Control reader,Cruise/Idle,HIGH,reads 8 XDF items; families: Idle Control
+0x52A2C,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x52A4E,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x52A70,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x52AEA,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x52B5E,Idle Control reader,Cruise/Idle,LOW,reads 6 XDF items; families: Idle Control; Fuel; Anti-Lift Control
+0x52C1E,Fuel reader,Fuel,HIGH,reads 3 XDF items; families: Fuel
+0x52C7C,Fuel reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel
+0x52CD4,Idle Control reader,Cruise/Idle,HIGH,reads 8 XDF items; families: Idle Control
+0x52D34,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x52DFA,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x52E9A,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x52EE4,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x52F74,Idle Control reader,Cruise/Idle,HIGH,reads 5 XDF items; families: Idle Control
+0x5303C,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x5307C,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x53130,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x531EE,Idle Control reader,Cruise/Idle,HIGH,reads 3 XDF items; families: Idle Control
+0x5321A,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x53264,Idle Control reader,Cruise/Idle,MEDIUM,reads 4 XDF items; families: Idle Control; SWITCH Idle Control
+0x532D0,Idle Control reader,Cruise/Idle,HIGH,reads 8 XDF items; families: Idle Control
+0x53538,Idle Control reader,Cruise/Idle,HIGH,reads 5 XDF items; families: Idle Control
+0x5367C,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x5368E,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x536CE,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x53790,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x537D6,Idle Control reader,Cruise/Idle,HIGH,reads 5 XDF items; families: Idle Control
+0x5384A,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x538C4,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x53B4A,Idle Control reader,Cruise/Idle,HIGH,reads 6 XDF items; families: Idle Control; SWITCH Idle Control
+0x53C2E,Idle Control reader,Cruise/Idle,HIGH,reads 8 XDF items; families: Idle Control
+0x53D8A,SWITCH Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: SWITCH Idle Control
+0x53DD8,Idle Control reader,Cruise/Idle,HIGH,reads 10 XDF items; families: Idle Control
+0x53F00,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x53F5A,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x53FAC,Idle Control reader,Cruise/Idle,HIGH,reads 10 XDF items; families: Idle Control
+0x54094,Idle Control reader,Cruise/Idle,HIGH,reads 4 XDF items; families: Idle Control
+0x54172,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x541AC,Idle Control reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Idle Control
+0x541E6,Idle Control reader,Cruise/Idle,HIGH,reads 4 XDF items; families: Idle Control
+0x5425E,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x546CA,Idle Control reader,Cruise/Idle,MEDIUM,reads 3 XDF items; families: Idle Control; SWITCH Idle Control
+0x5477A,Idle Control reader,Cruise/Idle,MEDIUM,reads 3 XDF items; families: Idle Control; SWITCH Idle Control
+0x54890,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x548E4,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x549A4,Diagnostics - DTC Lamp Control reader,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - DTC Lamp Control
+0x54A34,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
+0x54AA2,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
+0x54B10,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
+0x5502E,Meter / CAN Outputs reader,Diagnostics,LOW,reads 2 XDF items; families: Meter / CAN Outputs; HO2
+0x550CE,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5518E,Meter Fuel Consumption reader,Diagnostics,HIGH,reads 4 XDF items; families: Meter Fuel Consumption
+0x5543A,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x554FE,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x556CA,ignition map reader,Ignition,HIGH,reads 5 XDF items; families: IGN; SWITCH Ignition
+0x557AC,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x55834,Meter / CAN Outputs reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Meter / CAN Outputs
+0x558E2,Option reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Option
+0x55A4E,Option reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Option
+0x55ABE,SWITCH ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Settings
+0x55B14,SWITCH ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Settings
+0x55B88,SWITCH ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Settings
+0x55BE0,SWITCH ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Settings
+0x55C12,SWITCH ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Settings
+0x55C88,SWITCH ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Settings
+0x55DA2,SWITCH ECU Info reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Info
+0x55DE4,SWITCH ECU Info reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Info
+0x55EE2,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5602C,ID reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ID
+0x56056,ID reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ID
+0x5607E,ID reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ID
+0x560A6,ID reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ID
+0x560D0,ID reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ID
+0x56106,ECU Info reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Info
+0x5627E,rear-speed/odometer calc,,HIGH,hand-verified
+0x56310,Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Wheel Speed
+0x563A8,Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Wheel Speed
+0x56502,ECU Info reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Info
+0x56538,ECU Info reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Info
+0x566AC,ECU Info reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Info
+0x56768,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x567BE,ECU Settings reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Settings
+0x5698E,ECU Settings reader,Sensors/ECU,MEDIUM,reads 4 XDF items; families: ECU Settings; SWITCH ECU Settings
+0x56A54,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings; SWITCH ECU Settings
+0x56AD6,SWITCH ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Settings
+0x59CF4,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x59D5A,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x59DC0,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5ABA4,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5ACB0,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5AE5A,ECU Settings reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Settings
+0x5AEE6,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5AF26,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x5AF98,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x5AFF4,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5B028,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x5B082,ECU Settings reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ECU Settings
+0x5B218,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5B264,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5B488,ECU Settings reader,Sensors/ECU,HIGH,reads 19 XDF items; families: ECU Settings
+0x5B702,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5B74C,ECU Settings reader,Sensors/ECU,HIGH,reads 5 XDF items; families: ECU Settings
+0x5B83E,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5B9B0,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5BA0A,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5BA5E,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings; Starter
+0x5BAA0,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings; Starter
+0x5BAE2,SWITCH ECU Settings reader,Sensors/ECU,HIGH,reads 3 XDF items; families: SWITCH ECU Settings
+0x5BB50,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5BCF2,ECU Settings reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ECU Settings
+0x5BDB4,5 ms starter task,,HIGH,hand-verified
+0x5BF9A,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x5BFF0,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x5C020,ECU Settings reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Settings
+0x5C086,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x5C0B6,ECU Settings reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Settings
+0x5C12A,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5C15E,ECU Settings reader,Sensors/ECU,HIGH,reads 5 XDF items; families: ECU Settings; SWITCH ECU Settings
+0x5C1E2,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x5C212,ECU Settings reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Settings
+0x5C278,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x5C2A8,ECU Settings reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Settings
+0x5C33C,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x5C36C,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5C3C8,O2 closed-loop reader,Fuel,LOW,reads 2 XDF items; families: HO2; ECU Settings
+0x5C466,O2 closed-loop reader,Fuel,LOW,reads 2 XDF items; families: HO2; ECU Settings
+0x5C59C,SWITCH ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ECU Settings
+0x5C610,Cooling Fan reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cooling Fan
+0x5C660,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x5C76A,Cooling Fan reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cooling Fan
+0x5C79A,Cooling Fan reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cooling Fan
+0x5C7CA,Cooling Fan reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cooling Fan
+0x5C7FA,Cooling Fan reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cooling Fan
+0x5C82A,Cooling Fan reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cooling Fan
+0x5C85A,Cooling Fan reader,Cruise/Idle,HIGH,reads 3 XDF items; families: Cooling Fan
+0x5C918,Cooling Fan reader,Cruise/Idle,HIGH,reads 3 XDF items; families: Cooling Fan
+0x5C9C2,Cooling Fan reader,Cruise/Idle,HIGH,reads 3 XDF items; families: Cooling Fan
+0x5CA80,Cooling Fan reader,Cruise/Idle,LOW,reads 2 XDF items; families: Cooling Fan; EVAP Purge
+0x5CB28,SWITCH EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: SWITCH EVAP Purge
+0x5CB9A,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge
+0x5CBFC,EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: EVAP Purge
+0x5CC26,EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: EVAP Purge
+0x5CD26,SWITCH EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: SWITCH EVAP Purge
+0x5CD5A,EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: EVAP Purge
+0x5CDEC,Cooling Fan reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cooling Fan
+0x5CF20,EVAP Purge reader,Diagnostics,HIGH,reads 3 XDF items; families: EVAP Purge
+0x5CF6E,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge
+0x5CFB0,EVAP Purge reader,Diagnostics,MEDIUM,reads 4 XDF items; families: EVAP Purge; SWITCH EVAP Purge; HO2
+0x5D1B4,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge
+0x5D1E8,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge
+0x5D20C,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge
+0x5D230,EVAP Purge reader,Diagnostics,MEDIUM,reads 8 XDF items; families: EVAP Purge; SWITCH EVAP Purge; HO2
+0x5D44C,EVAP Purge reader,Diagnostics,MEDIUM,reads 1 XDF items; families: EVAP Purge
+0x5D494,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge
+0x5D4B6,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge; SWITCH EVAP Purge
+0x5D514,EVAP Purge reader,Diagnostics,MEDIUM,reads 2 XDF items; families: EVAP Purge
+0x5D666,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5D6B6,EVAP Purge reader,Diagnostics,HIGH,reads 4 XDF items; families: EVAP Purge
+0x5D7BC,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5D7FE,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5D840,EVAP Purge reader,Diagnostics,MEDIUM,reads 3 XDF items; families: EVAP Purge; HO2
+0x5D8B0,EVAP Purge reader,Diagnostics,MEDIUM,reads 5 XDF items; families: EVAP Purge; SWITCH EVAP Purge; HO2
+0x5D986,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5D9E0,EVAP Purge reader,Diagnostics,LOW,reads 2 XDF items; families: EVAP Purge; HO2
+0x5DA62,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x5DAA2,diagnostics logic,Diagnostics,MEDIUM,reads 3 XDF items; families: EVAP Purge; SWITCH EVAP Purge; HO2
+0x5DB5E,PAIR/EVAP output mapper,,HIGH,hand-verified
+0x5DCAA,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x5E148,Fuel/Air Estimate reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel/Air Estimate
+0x5E16C,Fuel/Air Estimate reader,Fuel,MEDIUM,reads 2 XDF items; families: Fuel/Air Estimate
+0x5E1BA,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 3 XDF items; families: ETV Monitor / Level-2 Safety; Fuel/Air Estimate
+0x5E296,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety; SWITCH ETV Monitor / Level-2 Safety
+0x5E47C,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x5E4E8,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x5E564,Speed Monitor reader,Traction/Chassis,HIGH,reads 4 XDF items; families: Speed Monitor
+0x5E5C4,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x5E606,SWITCH IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: SWITCH IMU / Wheel Speed
+0x5E64C,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 7 XDF items; families: IMU / Wheel Speed
+0x5E788,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 3 XDF items; families: IMU / Wheel Speed
+0x5E7FE,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed; SWITCH IMU / Wheel Speed
+0x5E85C,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x5E9D8,Speed Monitor reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Speed Monitor
+0x5EA12,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 4 XDF items; families: IMU / Wheel Speed
+0x5EA9E,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 4 XDF items; families: IMU / Wheel Speed
+0x5EB58,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x5EC9C,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x5ECCC,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: IMU / Wheel Speed
+0x5ED1A,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 9 XDF items; families: IMU / Wheel Speed
+0x5EE36,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: IMU / Wheel Speed
+0x5EFFE,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 8 XDF items; families: Sensors / Ride Mode / Comms; Idle Control; SWITCH Quickshifter
+0x60642,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 13 XDF items; families: Sensors / Ride Mode / Comms; Idle Control; SWITCH Sensors / Ride Mode / Comms
+0x62E22,SWITCH Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: SWITCH Sensors / Ride Mode / Comms
+0x62F32,O2 closed-loop reader,Fuel,LOW,reads 2 XDF items; families: HO2; SWITCH Sensors / Ride Mode / Comms
+0x63230,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x632BA,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 4 XDF items; families: Sensors / Ride Mode / Comms
+0x63312,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x636D6,O2 closed-loop reader,Fuel,LOW,reads 2 XDF items; families: HO2; Sensors / Ride Mode / Comms
+0x63890,fuel logic,Fuel,LOW,reads 6 XDF items; families: Adaptive Fuel Trim; Sensors / Ride Mode / Comms; HO2
+0x63AAE,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 3 XDF items; families: Sensors / Ride Mode / Comms
+0x63BDA,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 14 XDF items; families: Sensors / Ride Mode / Comms
+0x63D6C,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x646EC,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 3 XDF items; families: Sensors / Ride Mode / Comms; Cruise Control
+0x682D6,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 3 XDF items; families: Sensors / Ride Mode / Comms; Cruise Control
+0x69972,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 7 XDF items; families: Sensors / Ride Mode / Comms; SWITCH Sensors / Ride Mode / Comms
+0x69A5A,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 6 XDF items; families: Sensors / Ride Mode / Comms
+0x69AE8,SWITCH Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH Sensors / Ride Mode / Comms
+0x69B6C,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x69B96,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors; SWITCH Diagnostics - Monitors
+0x69BC6,PAIR command state machine,,HIGH,hand-verified
+0x69C02,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 3 XDF items; families: Sensors / Ride Mode / Comms
+0x69CC6,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x69DD2,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 3 XDF items; families: Sensors / Ride Mode / Comms
+0x69F9E,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x6A000,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6A156,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x6A2C2,SWITCH Quickshifter reader,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: SWITCH Quickshifter
+0x6A378,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x6A3A6,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x6A424,quickshifter control,Limiters/Launch/Shift,HIGH,reads 4 XDF items; families: Quickshifter
+0x6A4B0,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Quickshifter
+0x6A554,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x6A616,quickshifter control,Limiters/Launch/Shift,HIGH,reads 3 XDF items; families: Quickshifter
+0x6A6AC,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Quickshifter
+0x6A6CA,quickshifter control,Limiters/Launch/Shift,MEDIUM,reads 11 XDF items; families: Quickshifter; GP/Shift Window
+0x6A82A,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 3 XDF items; families: Ride Mode Presets
+0x6A89C,ride-mode limit reader,Throttle/ETV,HIGH,reads 4 XDF items; families: Mode-Setting Limit
+0x6A8EE,ride-mode limit reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Mode-Setting Limit
+0x6A926,ride-mode limit curve,,HIGH,hand-verified
+0x6A980,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 7 XDF items; families: Ride Mode Presets; SWITCH Ride Mode Presets
+0x6AB0A,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 6 XDF items; families: Ride Mode Presets
+0x6ABC6,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 7 XDF items; families: Ride Mode Presets; Mode-Setting Limit
+0x6AD3C,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 6 XDF items; families: Ride Mode Presets
+0x6AE4E,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Ride Mode Presets; SWITCH Ride Mode Presets
+0x6AF48,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x6AF66,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x6AFA2,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x6AFFA,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x6B092,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x6B18E,Ride Mode reader,Throttle/ETV,MEDIUM,reads 15 XDF items; families: Ride Mode; Ride Mode Presets
+0x6B1F0,Diagnostics - Monitors reader,Diagnostics,LOW,reads 2 XDF items; families: Diagnostics - Monitors; Ride Mode Presets
+0x6B298,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 4 XDF items; families: Ride Mode Presets
+0x6B352,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 3 XDF items; families: Ride Mode Presets
+0x6B51A,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 5 XDF items; families: Ride Mode Presets
+0x6B62E,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x6B70E,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 4 XDF items; families: Ride Mode Presets
+0x6B86E,SWITCH Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: SWITCH Ride Mode Presets
+0x6B8AE,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 5 XDF items; families: Ride Mode Presets; SWITCH Ride Mode Presets
+0x6B9BC,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Ride Mode Presets
+0x6BA2E,ride-mode threshold map,,HIGH,hand-verified
+0x6BBC4,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Ride Mode Presets
+0x6BC18,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 4 XDF items; families: Ride Mode Presets
+0x6C5DA,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 3 XDF items; families: Sensors / Ride Mode / Comms
+0x6C722,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x6C75C,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6CBDE,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 3 XDF items; families: Sensors / Ride Mode / Comms
+0x6CCE6,SWITCH Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH Sensor Scaling (MAP/baro)
+0x6CFA6,SWITCH Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: SWITCH Sensor Scaling (MAP/baro)
+0x6D110,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x6D158,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x6D184,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 3 XDF items; families: Sensor Scaling (MAP/baro)
+0x6D226,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x6D29C,sensor scaling,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensor
+0x6D2C0,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensor Scaling (MAP/baro)
+0x6D348,SWITCH Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH Sensor Scaling (MAP/baro)
+0x6D3B4,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 4 XDF items; families: Sensor Scaling (MAP/baro)
+0x6D57A,throttle/ETV logic,Throttle/ETV,MEDIUM,reads 29 XDF items; families: Sensors / Ride Mode / Comms; Ride Mode A; Ride Mode B
+0x6DB2A,Ride Mode Presets reader,Throttle/ETV,HIGH,reads 6 XDF items; families: Ride Mode Presets
+0x6DC42,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x6DD00,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6DD46,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6DD8C,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6DDD2,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6DE18,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6DE5E,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6DEA4,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6E1E0,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6E3BA,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6E5B4,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6E7AE,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6E9A8,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6EBA2,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6ED98,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6EF8C,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x6F0E0,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x6F1DA,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Ride Mode Presets
+0x6F26A,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x6F2F0,cruise-control logic,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cruise Control
+0x6F786,ETV Slot Select reader,Throttle/ETV,HIGH,reads 28 XDF items; families: ETV Slot Select
+0x6F9C6,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x6FA18,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x6FA8A,Ride Mode Presets reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Ride Mode Presets
+0x70262,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x70A16,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x7195A,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x71A42,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensors / Ride Mode / Comms
+0x725EE,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 3 XDF items; families: Sensors / Ride Mode / Comms
+0x72656,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x72698,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x72812,Sensors / Ride Mode / Comms reader,Sensors/ECU,HIGH,reads 4 XDF items; families: Sensors / Ride Mode / Comms
+0x72B1C,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 4 XDF items; families: Sensor Scaling (MAP/baro)
+0x72B68,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 4 XDF items; families: Sensor Scaling (MAP/baro)
+0x72BB4,SWITCH Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH Sensors / Ride Mode / Comms
+0x72EBC,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x7300A,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x7316A,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x731A0,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x731FC,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 5 XDF items; families: Sensor Scaling (MAP/baro); Sensors / Ride Mode / Comms
+0x732A8,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensor Scaling (MAP/baro)
+0x73322,Sensor Scaling (MAP/baro) reader,Sensors/ECU,LOW,reads 2 XDF items; families: Sensor Scaling (MAP/baro); Throttle By Wire
+0x733CC,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x73406,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x73480,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x734BA,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x735F2,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x736B2,SWITCH Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH Sensor Scaling (MAP/baro)
+0x73714,sensor scaling,Sensors/ECU,MEDIUM,reads 3 XDF items; families: Sensor; Sensor Scaling (MAP/baro)
+0x7386A,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x73902,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 3 XDF items; families: Sensor Scaling (MAP/baro); Sensor
+0x73988,SWITCH Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH Sensor Scaling (MAP/baro)
+0x73A3E,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 1 XDF items; families: Launch Control
+0x73A86,Fuel Blend reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel Blend
+0x73AC4,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 3 XDF items; families: Launch Control; SWITCH Launch Control
+0x73B00,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 2 XDF items; families: Launch Control
+0x73B52,START/starter switch read,,HIGH,hand-verified
+0x73FD2,sensor/ECU helper,Sensors/ECU,MEDIUM,reads 3 XDF items; families: MAP AP (baro); Sensor; Sensor Scaling (MAP/baro)
+0x740A6,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 4 XDF items; families: Sensor Scaling (MAP/baro)
+0x74218,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x74252,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x742E2,MAP IAP reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: MAP IAP; Sensor
+0x743C0,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x7446A,neutral/clutch-in flag,,HIGH,hand-verified
+0x745E0,SWITCH ETV Monitor / Level-2 Safet reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ETV Monitor / Level-2 Safety
+0x7461E,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x74670,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x746B6,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x7472E,launch-control logic,Limiters/Launch/Shift,LOW,reads 2 XDF items; families: Launch Control; ETV Monitor / Level-2 Safety
+0x747B6,Idle Control reader,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Idle Control
+0x74D12,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x75038,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x7522E,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x75262,Gear Position Sensor reader,Traction/Chassis,MEDIUM,reads 21 XDF items; families: Gear Position Sensor; IMU / Wheel Speed
+0x75570,SWITCH IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 3 XDF items; families: SWITCH IMU / Wheel Speed; IMU / Wheel Speed
+0x75644,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 3 XDF items; families: IMU / Wheel Speed
+0x756EC,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 11 XDF items; families: Sensors / Ride Mode / Comms; Gear Ratio Window; IMU / Wheel Speed
+0x759CA,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x759F4,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x75B32,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x75B66,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x75C68,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x75CBA,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 8 XDF items; families: IMU / Wheel Speed
+0x75E8A,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x75F50,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0x75FF0,Cooling Fan reader,Cruise/Idle,MEDIUM,reads 1 XDF items; families: Cooling Fan
+0x7604C,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x7626A,decel-fuel-cut logic,Fuel,MEDIUM,reads 3 XDF items; families: Decel Fuel Cut; Afterstart Enrichment
+0x7631E,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x76390,Sensors / Ride Mode / Comms reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensors / Ride Mode / Comms
+0x763D4,Idle Control reader,Cruise/Idle,LOW,reads 4 XDF items; families: Idle Control; Throttle By Wire
+0x76406,ECU Settings reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ECU Settings
+0x76444,Other ETV Maps reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Other ETV Maps
+0x764C4,ECU Settings reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ECU Settings
+0x76502,Other ETV Maps reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Other ETV Maps
+0x76556,ECU Settings reader,Sensors/ECU,MEDIUM,reads 3 XDF items; families: ECU Settings; Idle Control
+0x76640,ECU Settings reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ECU Settings
+0x766EC,ECU Settings reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ECU Settings
+0x76766,ECU Settings reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ECU Settings
+0x76808,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x76850,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0x768C0,ECU Settings reader,Sensors/ECU,MEDIUM,reads 9 XDF items; families: ECU Settings; Sensors / Ride Mode / Comms; Ramp Controller fef025E4
+0x76A46,ECU Settings reader,Sensors/ECU,HIGH,reads 6 XDF items; families: ECU Settings
+0x76BCC,cruise-control logic,Cruise/Idle,MEDIUM,reads 2 XDF items; families: Cruise Control; Idle Control
+0x76D06,Traction Control reader,Traction/Chassis,HIGH,reads 3 XDF items; families: Traction Control
+0x76D84,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x76DE6,traction/chassis logic,Traction/Chassis,MEDIUM,reads 7 XDF items; families: IMU; Traction Control; Wheel
+0x76EA0,Wheel reader,Traction/Chassis,MEDIUM,reads 3 XDF items; families: Wheel; Traction Control
+0x76F44,front wheel-speed calc,,HIGH,hand-verified
+0x77000,front wheel-speed average,,HIGH,hand-verified
+0x770A8,rear wheel-speed calc,,HIGH,hand-verified
+0x77184,rear wheel-speed average,,HIGH,hand-verified
+0x7722C,Gear reader,Traction/Chassis,MEDIUM,reads 4 XDF items; families: Gear; Traction Control
+0x77330,traction-control map reader,Traction/Chassis,HIGH,reads 12 XDF items; families: TC; Cruise Control
+0x77474,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 3 XDF items; families: IMU / Wheel Speed
+0x774E8,Traction Control reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: Traction Control
+0x77568,traction/chassis logic,Traction/Chassis,MEDIUM,reads 3 XDF items; families: IMU / Wheel Speed; IMU; Wheel Speed
+0x77636,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: IMU / Wheel Speed
+0x7772E,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 5 XDF items; families: IMU / Wheel Speed
+0x777DE,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: IMU / Wheel Speed
+0x77A72,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x77A98,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x77ABE,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x77AE4,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x77F24,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensor Scaling (MAP/baro)
+0x7804E,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x780F6,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 3 XDF items; families: Sensor Scaling (MAP/baro)
+0x78862,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 5 XDF items; families: Sensor Scaling (MAP/baro)
+0x7891E,Sensor Scaling (MAP/baro) reader,Sensors/ECU,HIGH,reads 5 XDF items; families: Sensor Scaling (MAP/baro)
+0x78AA6,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: Sensor Scaling (MAP/baro)
+0x78B8C,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x78BD2,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x78C18,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x78C5E,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x78DB6,Sensor Scaling (MAP/baro) reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: Sensor Scaling (MAP/baro)
+0x7950C,Other ETV Maps reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Other ETV Maps
+0x79582,Other ETV Maps reader,Throttle/ETV,HIGH,reads 6 XDF items; families: Other ETV Maps
+0x79622,Other ETV Maps reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Other ETV Maps
+0x7968A,SWITCH Other ETV Maps reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: SWITCH Other ETV Maps
+0x79724,ETV throttle-map selector,Throttle/ETV,MEDIUM,reads 1 XDF items; families: ETV
+0x79748,ETV throttle-map selector,Throttle/ETV,MEDIUM,reads 1 XDF items; families: ETV
+0x79A14,SWITCH Other ETV Maps reader,Throttle/ETV,MEDIUM,reads 18 XDF items; families: SWITCH Other ETV Maps; Other ETV Maps
+0x79C22,Other ETV Maps reader,Throttle/ETV,HIGH,reads 10 XDF items; families: Other ETV Maps; SWITCH Other ETV Maps
+0x79DB4,Other ETV Maps reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Other ETV Maps
+0x79EAA,Other ETV Maps reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Other ETV Maps
+0x79F6A,Other ETV Maps reader,Throttle/ETV,HIGH,reads 3 XDF items; families: Other ETV Maps
+0x7A0D6,ETV throttle-map selector,Throttle/ETV,HIGH,reads 4 XDF items; families: ETV
+0x7A202,Other ETV Maps reader,Throttle/ETV,HIGH,reads 3 XDF items; families: Other ETV Maps
+0x7A328,IMU / Wheel Speed reader,Traction/Chassis,HIGH,reads 6 XDF items; families: IMU / Wheel Speed
+0x7A43E,IMU/lean reader,Traction/Chassis,HIGH,reads 4 XDF items; families: IMU
+0x7A4E6,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x7A5C8,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed; Pitch Control
+0x7A638,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: IMU / Wheel Speed
+0x7A730,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x7A7CA,IMU/lean reader,Traction/Chassis,MEDIUM,reads 3 XDF items; families: IMU; IMU / Wheel Speed
+0x7A89E,ignition logic,Ignition,LOW,reads 3 XDF items; families: Ignition; ETV Monitor / Level-2 Safety; Traction Control
+0x7A8D4,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 2 XDF items; families: IMU / Wheel Speed
+0x7A92C,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: IMU / Wheel Speed
+0x7A976,gear calculation,,HIGH,hand-verified
+0x7AA94,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: IMU / Wheel Speed
+0x7AAB8,IMU / Wheel Speed reader,Traction/Chassis,MEDIUM,reads 1 XDF items; families: IMU / Wheel Speed
+0x7ABE0,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Throttle By Wire
+0x7AC80,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 5 XDF items; families: Throttle By Wire; Diagnostics - Monitors
+0x7AD00,Throttle By Wire reader,Throttle/ETV,HIGH,reads 5 XDF items; families: Throttle By Wire
+0x7ADA0,Throttle By Wire reader,Throttle/ETV,HIGH,reads 9 XDF items; families: Throttle By Wire; SWITCH Throttle By Wire
+0x7AE3A,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Throttle By Wire
+0x7AE64,Throttle By Wire reader,Throttle/ETV,HIGH,reads 8 XDF items; families: Throttle By Wire
+0x7AF06,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 5 XDF items; families: Throttle By Wire; ETV
+0x7B088,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Throttle By Wire
+0x7B0D2,SWITCH Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: SWITCH Throttle By Wire
+0x7B134,Throttle By Wire reader,Throttle/ETV,HIGH,reads 5 XDF items; families: Throttle By Wire; SWITCH Throttle By Wire
+0x7B1B0,SWITCH Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 26 XDF items; families: SWITCH Throttle By Wire; Throttle By Wire
+0x7B42E,ETV throttle-map selector,Throttle/ETV,MEDIUM,reads 6 XDF items; families: ETV; Throttle By Wire
+0x7B4E6,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 3 XDF items; families: Throttle By Wire; SWITCH Throttle By Wire
+0x7B558,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Throttle By Wire
+0x7B582,Diagnostics - Monitors reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - Monitors
+0x7B5D8,ETV throttle-map selector,Throttle/ETV,MEDIUM,reads 3 XDF items; families: ETV; Throttle By Wire
+0x7BA02,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Throttle By Wire
+0x7BB56,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Throttle By Wire
+0x7BC5E,Throttle By Wire reader,Throttle/ETV,HIGH,reads 5 XDF items; families: Throttle By Wire
+0x7BD7E,Throttle By Wire reader,Throttle/ETV,HIGH,reads 5 XDF items; families: Throttle By Wire
+0x7BEAC,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Throttle By Wire
+0x7BF48,Throttle By Wire reader,Throttle/ETV,HIGH,reads 3 XDF items; families: Throttle By Wire
+0x7C024,Throttle By Wire reader,Throttle/ETV,HIGH,reads 3 XDF items; families: Throttle By Wire
+0x7C108,Throttle By Wire reader,Throttle/ETV,HIGH,reads 5 XDF items; families: Throttle By Wire
+0x7C214,Throttle By Wire reader,Throttle/ETV,HIGH,reads 3 XDF items; families: Throttle By Wire
+0x7C4CE,ETV power-mode throttle-map selector,Throttle/ETV,HIGH,reads 84 XDF items; families: ETV
+0x7C50E,ETV Limit A reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: ETV Limit A
+0x7C570,ETV Limit A reader,Throttle/ETV,LOW,reads 13 XDF items; families: ETV Limit A; TC
+0x7C5A2,traction-control map reader,Traction/Chassis,HIGH,reads 6 XDF items; families: TC
+0x7C5D4,ETV throttle-map selector,Throttle/ETV,MEDIUM,reads 2 XDF items; families: ETV
+0x7C62A,LF reader,Traction/Chassis,HIGH,reads 18 XDF items; families: LF
+0x7C788,quickshifter control,Limiters/Launch/Shift,HIGH,reads 9 XDF items; families: Quickshifter; Throttle By Wire
+0x7C7D6,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 1 XDF items; families: Throttle By Wire
+0x7C8C2,launch-control logic,Limiters/Launch/Shift,MEDIUM,reads 20 XDF items; families: Launch Control; ETV
+0x7C8F4,limiter/launch/shift logic,Limiters/Launch/Shift,LOW,reads 16 XDF items; families: Launch Control; TC; ETV Limit A
+0x7C944,traction/chassis logic,Traction/Chassis,MEDIUM,reads 25 XDF items; families: LF; Launch Control; TC
+0x7C988,Other ETV Maps reader,Throttle/ETV,HIGH,reads 12 XDF items; families: Other ETV Maps; ETV
+0x7CBAC,ETV throttle-map selector,Throttle/ETV,MEDIUM,reads 2 XDF items; families: ETV
+0x7CBD0,ETV throttle-map selector,Throttle/ETV,MEDIUM,reads 2 XDF items; families: ETV; Throttle By Wire
+0x7CC3E,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 3 XDF items; families: Throttle By Wire; SWITCH Throttle By Wire
+0x7CDA2,Throttle By Wire reader,Throttle/ETV,HIGH,reads 5 XDF items; families: Throttle By Wire
+0x7CE5C,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 2 XDF items; families: Throttle By Wire
+0x7CEA6,Throttle By Wire reader,Throttle/ETV,MEDIUM,reads 6 XDF items; families: Throttle By Wire; ETV
+0x7D02C,ETV safety monitor,Sensors/ECU,HIGH,reads 33 XDF items; families: ETV Monitor
+0x7D078,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ETV Monitor / Level-2 Safety
+0x7D0CC,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ETV Monitor / Level-2 Safety
+0x7D186,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x7D84E,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x7DD24,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 7 XDF items; families: ETV Monitor / Level-2 Safety
+0x7DE20,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x7E02A,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7E18A,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x7E9DC,ETV safety monitor,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor
+0x7EB02,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x7EC02,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F000,ETV safety monitor,Sensors/ECU,HIGH,reads 9 XDF items; families: ETV Monitor
+0x7F0FA,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F14E,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F32A,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F430,ETV safety monitor,Sensors/ECU,MEDIUM,reads 6 XDF items; families: ETV Monitor; ETV Monitor / Level-2 Safety
+0x7F47A,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F4C2,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 3 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F512,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F556,ETV safety monitor,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor
+0x7F580,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F5BE,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety; SWITCH ETV Monitor / Level-2 Safety
+0x7F61C,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 4 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F678,SWITCH DTC P0300 #1 / P0300 #2 reader,Diagnostics,MEDIUM,reads 1 XDF items; families: SWITCH DTC P0300 #1 / P0300 #2
+0x7F786,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F7DA,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x7F86C,HO2 / Closed Loop reader,Fuel,HIGH,reads 5 XDF items; families: HO2 / Closed Loop; ETV Monitor / Level-2 Safety
+0x7F8D4,HO2 / Closed Loop reader,Fuel,HIGH,reads 4 XDF items; families: HO2 / Closed Loop
+0x7F916,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x7F964,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x7F99C,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x7FA26,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x7FA5A,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x7FA8E,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x7FAD6,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 2 XDF items; families: HO2 / Closed Loop
+0x7FB38,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x7FB74,HO2 / Closed Loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 / Closed Loop
+0x7FC10,HO2 Feedback reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2 Feedback
+0x7FC6A,ETV safety monitor,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor
+0x7FE48,ETV safety monitor,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor
+0x7FE6A,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7FECC,ETV safety monitor,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor
+0x7FF78,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x7FF9E,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 4 XDF items; families: ETV Monitor / Level-2 Safety; ETV Monitor
+0x80274,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x802FA,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x803DC,ETV safety monitor,Sensors/ECU,MEDIUM,reads 3 XDF items; families: ETV Monitor; IMU / Wheel Speed
+0x805E0,SWITCH ETV Monitor / Level-2 Safet reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ETV Monitor / Level-2 Safety
+0x80FFC,ETV safety monitor,Sensors/ECU,HIGH,reads 12 XDF items; families: ETV Monitor
+0x81086,ETV safety monitor,Sensors/ECU,HIGH,reads 6 XDF items; families: ETV Monitor
+0x81110,ETV safety monitor,Sensors/ECU,HIGH,reads 6 XDF items; families: ETV Monitor
+0x8119A,ETV safety monitor,Sensors/ECU,HIGH,reads 12 XDF items; families: ETV Monitor
+0x81224,ETV safety monitor,Sensors/ECU,HIGH,reads 6 XDF items; families: ETV Monitor
+0x812AE,ETV safety monitor,Sensors/ECU,HIGH,reads 12 XDF items; families: ETV Monitor
+0x81338,ETV safety monitor,Sensors/ECU,HIGH,reads 6 XDF items; families: ETV Monitor
+0x813C2,ETV safety monitor,Sensors/ECU,HIGH,reads 12 XDF items; families: ETV Monitor
+0x81480,ETV safety monitor,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor
+0x814A2,ETV safety monitor,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor
+0x817F8,ETV safety monitor,Sensors/ECU,HIGH,reads 9 XDF items; families: ETV Monitor
+0x818F6,ETV safety monitor,Sensors/ECU,HIGH,reads 8 XDF items; families: ETV Monitor
+0x819F4,ETV safety monitor,Sensors/ECU,HIGH,reads 8 XDF items; families: ETV Monitor
+0x81AF2,ETV safety monitor,Sensors/ECU,HIGH,reads 8 XDF items; families: ETV Monitor
+0x81BF0,ETV safety monitor,Sensors/ECU,HIGH,reads 8 XDF items; families: ETV Monitor
+0x81CEE,ETV safety monitor,Sensors/ECU,HIGH,reads 8 XDF items; families: ETV Monitor
+0x81DEC,ETV safety monitor,Sensors/ECU,HIGH,reads 8 XDF items; families: ETV Monitor
+0x81EEA,ETV safety monitor,Sensors/ECU,HIGH,reads 8 XDF items; families: ETV Monitor
+0x82108,ETV safety monitor,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor
+0x8217E,ETV safety monitor,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor
+0x821F4,ETV safety monitor,Sensors/ECU,HIGH,reads 5 XDF items; families: ETV Monitor
+0x82462,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x82AEC,ETV safety monitor,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor
+0x83094,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 7 XDF items; families: ETV Monitor / Level-2 Safety
+0x83166,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 7 XDF items; families: ETV Monitor / Level-2 Safety
+0x83880,SWITCH ETV Monitor / Level-2 Safet reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: SWITCH ETV Monitor / Level-2 Safety
+0x83CEA,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x83F98,ETV Monitor / Level-2 Safety reader,Sensors/ECU,HIGH,reads 6 XDF items; families: ETV Monitor / Level-2 Safety
+0x85C44,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x85DB2,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x8600C,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x8617A,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x86A44,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x86BCC,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x87B58,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x87CB6,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x87F2A,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x88092,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 2 XDF items; families: ETV Monitor / Level-2 Safety
+0x8885E,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x889E6,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x899DE,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x89B7A,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x89DE0,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x89F7C,ETV Monitor / Level-2 Safety reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ETV Monitor / Level-2 Safety
+0x8B464,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8B5EC,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8BBA4,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8BDB2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8BF64,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x8CD18,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x8CE5C,DTC monitor,Diagnostics,MEDIUM,reads 1 XDF items; families: DTC
+0x8CF84,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8CFE2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8D37A,OBD/CAN diagnostics,Diagnostics,HIGH,reads 6 XDF items; families: Diagnostics - OBD / Communication
+0x8D5FC,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0x8D652,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8D7FA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8D84E,OBD/CAN diagnostics,Diagnostics,HIGH,reads 56 XDF items; families: Diagnostics - OBD / Communication
+0x8D8E4,ADC channel selector,,HIGH,hand-verified
+0x8E210,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x8E2D6,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x8E3B2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x8E3DE,OBD/CAN diagnostics,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - OBD / Communication
+0x8E4FE,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8E5C4,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0x8E6F2,OBD/CAN diagnostics,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - OBD / Communication
+0x8E76C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x8EA52,OBD/CAN diagnostics,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - OBD / Communication
+0x8F0F0,OBD/CAN diagnostics,Diagnostics,HIGH,reads 30 XDF items; families: Diagnostics - OBD / Communication
+0x8F3BA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication; SWITCH Diagnostics - OBD / Communication
+0x8F632,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x8F7E4,OBD/CAN diagnostics,Diagnostics,HIGH,reads 9 XDF items; families: Diagnostics - OBD / Communication
+0x8F9EE,OBD/CAN diagnostics,Diagnostics,HIGH,reads 9 XDF items; families: Diagnostics - OBD / Communication
+0x8FE1A,OBD/CAN diagnostics,Diagnostics,HIGH,reads 16 XDF items; families: Diagnostics - OBD / Communication
+0x8FEF6,OBD/CAN diagnostics,Diagnostics,HIGH,reads 16 XDF items; families: Diagnostics - OBD / Communication
+0x90116,OBD/CAN diagnostics,Diagnostics,HIGH,reads 17 XDF items; families: Diagnostics - OBD / Communication
+0x9012E,OBD/CAN diagnostics,Diagnostics,HIGH,reads 46 XDF items; families: Diagnostics - OBD / Communication
+0x9016C,OBD/CAN diagnostics,Diagnostics,HIGH,reads 16 XDF items; families: Diagnostics - OBD / Communication
+0x90348,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x90376,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x903A4,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x9053A,OBD/CAN diagnostics,Diagnostics,HIGH,reads 34 XDF items; families: Diagnostics - OBD / Communication
+0x90700,OBD/CAN diagnostics,Diagnostics,HIGH,reads 34 XDF items; families: Diagnostics - OBD / Communication
+0x908C6,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x90BC6,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x90BEE,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x90C04,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x90C26,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x90D6C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x90D94,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x90DAA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x90DC0,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x90DE2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x90E0A,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x9104E,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x91320,OBD/CAN diagnostics,Diagnostics,HIGH,reads 5 XDF items; families: Diagnostics - OBD / Communication
+0x91826,sensor/ECU helper,Sensors/ECU,LOW,reads 50 XDF items; families: IMU / Wheel Speed; Other ETV Maps; Cruise Control
+0x919C2,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
+0x924AE,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x924B8,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x93464,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
+0x938A8,DTC monitor,Diagnostics,HIGH,reads 120 XDF items; families: DTC
+0x9393A,Diagnostics - DTC Lamp Control reader,Diagnostics,HIGH,reads 5 XDF items; families: Diagnostics - DTC Lamp Control
+0x93E86,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
+0x941AC,DTC monitor,Diagnostics,HIGH,reads 120 XDF items; families: DTC
+0x9446E,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
+0x95EDC,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x95F08,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x95F86,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x96008,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x97726,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x97856,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x978FC,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x97C6C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x97CAA,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0x97D5E,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x97E0A,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x97EF2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x980B2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x987FA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x988C0,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x988E0,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x98C6C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x98D6C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9901A,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0x992E4,OBD/CAN diagnostics,Diagnostics,HIGH,reads 7 XDF items; families: Diagnostics - OBD / Communication
+0x99394,OBD/CAN diagnostics,Diagnostics,HIGH,reads 6 XDF items; families: Diagnostics - OBD / Communication
+0x997F6,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x999F0,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x99AAA,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x99CF4,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x99E2A,DTC monitor,Diagnostics,HIGH,reads 120 XDF items; families: DTC
+0x9A65A,OBD/CAN diagnostics,Diagnostics,HIGH,reads 5 XDF items; families: Diagnostics - OBD / Communication
+0x9B3F4,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication; SWITCH Diagnostics - OBD / Communication
+0x9B4AC,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9B4F4,SWITCH Diagnostics - OBD / Communi reader,Diagnostics,MEDIUM,reads 1 XDF items; families: SWITCH Diagnostics - OBD / Communication
+0x9BF20,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x9BFD8,OBD/CAN diagnostics,Diagnostics,HIGH,reads 8 XDF items; families: Diagnostics - OBD / Communication
+0x9C1B8,OBD/CAN diagnostics,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - OBD / Communication
+0x9C9A2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9CB3C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x9CC1A,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9D548,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9DA94,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - DTC Lamp Control
+0x9DB60,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9DC02,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9E3B0,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9F3E8,OBD/CAN diagnostics,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - OBD / Communication
+0x9F4E4,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x9F56C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x9F5AC,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x9F5EC,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0x9F614,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9F7EA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9F972,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0x9FBB8,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9FEC6,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA0068,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA06DE,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA0B86,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA1AC4,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA2124,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA2242,OBD/CAN diagnostics,Diagnostics,HIGH,reads 5 XDF items; families: Diagnostics - OBD / Communication
+0xA257C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA25BC,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0xA29D8,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0xA2C66,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA2D48,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA2D86,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA2F7C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA3138,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0xA351C,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0xA3644,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0xA3674,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0xA36DA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA36F2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0xA397A,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0xA3C4A,ECU Settings reader,Sensors/ECU,MEDIUM,reads 1 XDF items; families: ECU Settings
+0xA40DE,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA41D8,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA424A,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0xA42FC,OBD/CAN diagnostics,Diagnostics,HIGH,reads 9 XDF items; families: Diagnostics - OBD / Communication
+0xA43B6,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA441C,OBD/CAN diagnostics,Diagnostics,HIGH,reads 4 XDF items; families: Diagnostics - OBD / Communication
+0xA4446,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xA449E,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0xA6310,O2 closed-loop reader,Fuel,MEDIUM,reads 1 XDF items; families: HO2
+0xAA8B2,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0xAA982,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xAA9FA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xAAA84,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
+0xAAB6E,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xAB16C,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0xAB39E,OBD/CAN diagnostics,Diagnostics,HIGH,reads 3 XDF items; families: Diagnostics - OBD / Communication
+0xAB5A2,Cooling Fan reader,Cruise/Idle,LOW,reads 2 XDF items; families: Cooling Fan; SWITCH Diagnostics - OBD / Communication
+0xABBEA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0xABCFA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x15B4AC,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
