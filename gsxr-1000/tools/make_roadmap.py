@@ -31,6 +31,19 @@ if os.path.exists(FNAMES):
                                           _r.get('confidence', '').strip(), _r.get('evidence', '').strip())
         except (KeyError, ValueError):
             pass
+# subsystem attribution for every calibration-referencing function (docs/function-registry.csv)
+REG = {}
+_regp = os.path.join(BASE, 'docs', 'function-registry.csv')
+if os.path.exists(_regp):
+    for _r in csv.DictReader(open(_regp)):
+        try:
+            REG[int(_r['address'], 16)] = {'subsystem': (_r.get('subsystem') or '').strip(),
+                                           'basis': (_r.get('basis') or '').strip(),
+                                           'conf': (_r.get('confidence') or '').strip(),
+                                           'reads': (_r.get('reads') or '').strip()}
+        except (KeyError, ValueError):
+            pass
+
 def fn_name(addr_str):
     """'0x064506' -> 'rev limiter ...' appended, else unchanged."""
     if not addr_str:
@@ -162,22 +175,25 @@ for row in csv.DictReader(open(FUNIDX)):
     except (KeyError, ValueError):
         continue
     seen.add(a)
-    cur = FN.get(a)
+    cur = FN.get(a); reg = REG.get(a, {})
     funcs.append({'addr': '0x%06X' % a, 'size': sizes.get(a, ''),
                   'name': (cur[0] if cur else names.get(a, row.get('fun_handle', ''))),
-                  'conf': (cur[2] if cur else ''), 'evidence': (cur[3] if cur else ''),
-                  'subsystem': (cur[1] if cur and cur[1] else (row.get('subsystem') or '').strip()),
+                  'conf': (cur[2] if cur else reg.get('conf', '')),
+                  'evidence': (cur[3] if cur else reg.get('basis', '')),
+                  'subsystem': (cur[1] if cur and cur[1] else (reg.get('subsystem') or (row.get('subsystem') or '').strip())),
                   'role': clean(row.get('roles') or ''),
-                  'what': clean(row.get('functional_note') or ''),
+                  'what': clean(row.get('functional_note') or '') or reg.get('reads', ''),
                   'touches': (row.get('items_touched') or '').strip()})
 # add functions present in the decompile but not in the index (so the list is complete)
 for a in sorted(sizes):
     if a not in seen:
-        cur = FN.get(a)
+        cur = FN.get(a); reg = REG.get(a, {})
         funcs.append({'addr': '0x%06X' % a, 'size': sizes[a],
                       'name': (cur[0] if cur else names.get(a, '')),
-                      'conf': (cur[2] if cur else ''), 'evidence': (cur[3] if cur else ''),
-                      'subsystem': (cur[1] if cur else ''), 'role': '', 'what': '', 'touches': ''})
+                      'conf': (cur[2] if cur else reg.get('conf', '')),
+                      'evidence': (cur[3] if cur else reg.get('basis', '')),
+                      'subsystem': (cur[1] if cur else reg.get('subsystem', '')),
+                      'role': '', 'what': reg.get('reads', ''), 'touches': ''})
 funcs.sort(key=lambda r: int(r['addr'], 16))
 maps.sort(key=lambda r: (r['folder'], r['title']))
 scalars.sort(key=lambda r: (r['folder'], r['addr']))
@@ -228,7 +244,7 @@ ov['A2'].font = SUBF; ov['A2'].alignment = WRAP; ov.merge_cells('A2:F2'); ov.row
 info = [
     ('', ''),
     ('ECU', 'Renesas RH850 (V850E3 core), M7 generation, 2 MB full read, loaded at base 0x0.'),
-    ('Functions', '%d (from the full Ghidra decompile, re/decompiled.zip). Entry address + byte size; subsystem/role/notes where identified. %d are hand-named with evidence (docs/function-names.csv); the rest keep their FUN_ handle. Functions are context for the maps/scalars - they are not XDF items themselves.' % (len(funcs), len(FN))),
+    ('Functions', '%d (from the full Ghidra decompile, re/decompiled.zip). Entry address + byte size. %d are hand-named with evidence (docs/function-names.csv); %d carry a subsystem attributed from the calibration items they read (docs/function-registry.csv); the rest keep their FUN_ handle, characterised by the role mix of what they read. Conf column: curated HIGH/MEDIUM, attributed LOW. Functions are context for the maps/scalars - they are not XDF items themselves.' % (len(funcs), len(FN), sum(1 for r in REG.values() if r.get('subsystem')))),
     ('Maps & curves', '%d. Each row has the data address, dimensions (cols x rows), cell type (u/s + bits), total data bytes, and each axis\'s address / point count / size, plus the scaling equation and units - everything needed to define the table in TunerPro/CalStudio.' % len(maps)),
     ('Scalars (constants)', '%d. Address, cell type, byte size, units/quantity, the reading function, and what the code does with it.' % len(scalars)),
     ('Flags', '%d. Address, bit mask, byte size, the reading function, and what the bit does.' % len(flags)),

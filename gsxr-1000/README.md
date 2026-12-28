@@ -148,8 +148,19 @@ manual/SDS/pinout — see **[`docs/tracing.md`](docs/tracing.md)** for the full 
   driver, map interpolators, O2/sensor monitors, …), each with a confidence and an evidence citation
   (`tracing.md` section or `curated-names.json`). The names flow into the XDF reader citations
   (`reader 055016 (traction-control per-level block selector …)`), the catalogue, and the road map's
-  Functions sheet. `docs/function-registry.csv` lists every calibration-referencing function with its
-  name or `unidentified`. Named only where the trace proves a role; the rest keep their `FUN_` handle.
+  Functions sheet. Named only where the trace proves a role; the rest keep their `FUN_` handle.
+- **Every calibration-referencing function is attributed to a subsystem where the code proves one** —
+  `tools/attribute_functions.py` merges all the evidence (curated names, the `trace-*.c` files,
+  `tracing.md`, the `function-index` subsystem column, `autodef-trace.csv` reader→subsystem, map
+  readers, and a majority vote of the XDF **category** of every calibration item each function
+  references via `re/` `cal_xrefs.tsv`). Result in `docs/function-registry.csv` (address, name,
+  subsystem, basis, confidence, reads, example): of 2,127 functions that touch calibration, 63 carry a
+  precise hand name and **539 carry a proven subsystem**; the remaining ~1,588 reference only the
+  auto-discovered "unverified scalar" bins, so they are **characterised by their role mix and a
+  representative code line rather than given a fabricated subsystem** (`basis =
+  reads-only-unverified-scalars`). This is the honest ceiling: `tracing.md` §3j showed sensor-domain
+  guessing is only ~46 % precise, so it is not used to assign subsystems. `docs/function-attribution.csv`
+  keeps the full per-source vote for auditing.
 - **Full-decompile re-trace (this pass).** The scalar/flag role trace is now produced by
   `tools/trace_autodef.py` from the **complete** decompile in [`re/`](re/) (`all_functions.c`,
   9,518 functions) rather than a partial one. For each scalar it reads every statement that uses it
