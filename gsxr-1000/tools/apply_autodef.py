@@ -111,13 +111,20 @@ def near_maps(old_desc):
 def role_desc(addr, info, blk, old_desc):
     # SHORT, single-line, no raw code - keeps the file small and TunerPro-safe. Carries the stock
     # value + field range and a plain-language effect of the traced role.
-    if info.get('inferred_title'):
-        bits = ['INFERRED (educated guess - verify)']
+    if info.get('title_src') == 'proximity':
+        bits = ['INFERRED by proximity (verify)']
     else:
         bits = ['code-traced (conf %s)' % info['conf']]
     role = info['role']
     eff = ROLE_EFFECT.get(role)
     bits.append('role %s%s' % (role, (': ' + eff) if eff else ''))
+    # physical quantity proven by a direct code comparison against a known sensor variable
+    if info.get('quantity'):
+        q = 'on %s' % info['quantity']
+        if info.get('conv_value') is not None:
+            q += ' (= %s %s; scale %s)' % (info['conv_value'], info.get('unit') or '',
+                                           info.get('scalenote') or '')
+        bits.append(q)
     if info.get('func'):
         bits.append('reader %s' % info['func'])
     if info.get('sub'):

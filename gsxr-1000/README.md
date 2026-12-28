@@ -141,7 +141,18 @@ manual/SDS/pinout — see **[`docs/tracing.md`](docs/tracing.md)** for the full 
 - **Rev-limit cut `FUN_00064506`** reads engine RPM and gates on constants `0x172EA6` (~13,155 rpm),
   `0x172EA8` (**~14,933 rpm hard cut** — matches the GSX-R1000) and `0x172EAA` (~1,500 rpm running
   gate). These are named in the XDF and listed in `docs/scalar-index.csv`.
-- **Every constant, flag and map is role-traced from the decompiled code** — no item is left "Scalar @0x.."/"Flag @0x.."/"Unknown". See `docs/autodef-trace.csv` (4,078 items: role, reader fn, confidence, code line). Applied by `tools/apply_autodef.py` (build order: `make_gsxr_xdf.py` then `apply_autodef.py`). Specific names only where the code proves them; bare operands are labelled by role + code line, not guessed.
+- **Every constant, flag and map is role-traced from the decompiled code** — no item is left "Scalar @0x.."/"Flag @0x.."/"Unknown". See `docs/autodef-trace.csv` (role, quantity, unit, converted value, reader fn, confidence, code line). Applied by `tools/apply_autodef.py` (build order: `make_gsxr_xdf.py` then `apply_autodef.py`). Specific names only where the code proves them; bare operands are labelled by role + code line, not guessed.
+- **Full-decompile re-trace (this pass).** The scalar/flag role trace is now produced by
+  `tools/trace_autodef.py` from the **complete** decompile in [`re/`](re/) (`all_functions.c`,
+  9,518 functions) rather than a partial one. For each scalar it reads every statement that uses it
+  — including the common idiom of hoisting the constant and a sensor into locals before comparing —
+  and classifies the role; where the code compares it **directly against a known sensor variable**
+  (`docs/variables.csv`, gp-relative accesses resolved via `gp=0xFEBFC000`) it labels the physical
+  quantity and, for quantities with an established scale, the converted value. Result: **187 scalars
+  HIGH (quantity proven by the code; 151 with a converted RPM / °C / kPa value), 1,150 thresholds,
+  and 1,594 code-proven titles**, the rest kept honest (typed role, or address-proximity guess
+  marked "INFERRED by proximity"). Confidence: HIGH = compared against a known sensor;
+  MEDIUM = typed role, operand unidentified; LOW = bare operand / proximity guess.
 - **Generic (no-Hayabusa-match) maps are traced from their own readers** — see `docs/generic-map-trace.csv` (137 maps: 48 air/torque IAP×RPM, ESD diagnostic, warmup, baro, gear-indexed, etc.; 15 are unreferenced data-only).
 - **659 of the 791 maps** carry a **“GSX-R TRACED INPUTS”** line naming the actual X/Y variable from the code (raised from 378 by per-subsystem reader decompiles — fuel, ignition, traction control, ETV)
   (`docs/map-inputs.csv`); a 78-entry **variable dictionary** (`docs/variables.csv`) classifies each
@@ -156,12 +167,20 @@ limiter. Still, verify the exact cut rpm on a bench before trusting it to the di
 ## Regenerating
 
 ```
+# 0. (once) full decompile -> re/decompiled.zip  (see re/README.md)
+# 1. re-trace scalars/flags from the full decompile
+python3 gsxr-1000/tools/trace_autodef.py all_functions.c          # -> docs/autodef-{roles.json,trace.csv}
+# 2. build + enrich each read's XDF
 python3 gsxr-1000/tools/make_gsxr_xdf.py M7/32990-48L00.bin M7/32990-48L00.xdf 32990-48L00 32990-48L00
+python3 gsxr-1000/tools/apply_autodef.py M7/32990-48L00.xdf
+# 3. rebuild the Excel catalogue
+python3 gsxr-1000/tools/make_catalogue.py                          # -> docs/xdf-catalogue.xlsx
 ```
 
-The tool reads the Hayabusa master (`../hayabusa/stock/master/master-v9.xdf`) and reference read
-(`../hayabusa/stock/5JCZSJ10/5JCZSJ10.bin`) from the sibling `hayabusa/` folder to source the
-map definitions; the scalars come from `docs/scalars.json`.
+`make_gsxr_xdf.py` reads the Hayabusa master (`../hayabusa/stock/master/master-v9.xdf`) and reference
+read (`../hayabusa/stock/5JCZSJ10/5JCZSJ10.bin`) from the sibling `hayabusa/` folder to source the map
+definitions; the scalars come from `docs/scalars.json`. `trace_autodef.py` reads the decompile's
+`all_functions.c` plus `docs/scalar-index.csv` and `docs/variables.csv`.
 
 ## Checksums
 
