@@ -140,3 +140,103 @@ address,name,subsystem,confidence,evidence
 0x02C670,Rear-wheel-speed correction lookup (curve 0x151338 by rear speed 0xFEBF63F4),IMU / Wheel Speed,MEDIUM,decompile 0x2C670 + map 0x151338 = Wheel Speed Rear-Wheel Speed Correction
 0x02D384,Cruise: governor state handler (reads governor state fef005f8),Cruise Control,LOW,decompile 0x2D384 + tracing.md 3g fef005f8 governor state
 0x02EBAA,Cruise: governor enable stage (state fef005f8<10; flag 0x154E24 -> fef0065c bit6),Cruise Control,LOW,decompile 0x2EBAA + tracing.md 3g fef005f8
+0x0A1B74,Core: 16-bit max(a b) helper,Core,HIGH,decompile 0xA1B74
+0x0A1BA0,Core: signed max(a b) helper,Core,HIGH,decompile 0xA1BA0
+0x0A1BF6,Core: 16-bit min(a b) helper,Core,HIGH,decompile 0xA1BF6
+0x0A1C02,Core: 16-bit min/clamp-high helper,Core,HIGH,decompile 0xA1C02
+0x0A1CD2,Core: 8-bit saturating add (clamp 0xFF),Core,HIGH,decompile 0xA1CD2
+0x0A1CF6,Core: 16-bit saturating add (clamp 0xFFFF),Core,HIGH,decompile 0xA1CF6
+0x0A1CAC,Core: signed 3-arg clamp helper,Core,HIGH,decompile 0xA1CAC
+0x0A2344,Core: map lookup dispatcher (descriptor type-flag select; 3rd interpolator),Core,HIGH,decompile 0xA2344 + tracing.md a2344
+0x0398F0,EXCV: position-sensor range monitor low (DTC 0x35; threshold 0x15597E; enable 0x155C2D),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x398F0
+0x0399F4,EXCV: position-sensor range monitor high (DTC 0x34; threshold 0x155980; enable 0x155C2E),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x399F4
+0x03B21E,EXCV: position monitor (thresholds 0x1559A8/AA/AC; enable 0x155C33),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x3B21E
+0x0415D6,EXCV: over-threshold flag set (sensor 0xFEBF62BE >= 0x172E98 when fef00b22 bit2),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x415D6
+0x041642,EXCV: under-threshold flag set (sensor 0xFEBF62BE < 0x172E98 when fef00b22 bit2),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x41642
+0x04C92E,EXCV: control computation stage,Exhaust Control Valve (EXCV),LOW,decompile 0x4C92E
+0x07899C,EXCV: valve-position target lookup (consts 0x172E9C/9E; gear-indexed via FUN_00078942),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x7899C
+0x078CB8,EXCV: valve control stage,Exhaust Control Valve (EXCV),LOW,decompile 0x78CB8
+0x078DD4,EXCV: valve control stage,Exhaust Control Valve (EXCV),LOW,decompile 0x78DD4
+0x078E9A,EXCV: control stage (consts 0x172F3D/3E; sensors 0xFEBF62CB/CC),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x78E9A
+0x07902E,EXCV: control stage (consts 0x172E9C/9E 0x155C94; input fef02250),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x7902E
+0x0790DA,EXCV: actuator enable/gate (enable 0x172F32; state flags 0xFEBF62EF),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x790DA
+0x079534,EXCV: control stage (sensors 0xFEBF62C4/C6; threshold 0x172E98),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x79534
+0x0B4108,EXCV: precondition check (enable 0x172F32; flag 0xFEBF6499; returns bool),Exhaust Control Valve (EXCV),MEDIUM,decompile 0xB4108
+0x0531EE,Idle: controller reset (clears idle state 0xFEBF60A8/60AA; FUN_00052a66),Idle Control,MEDIUM,decompile 0x531EE
+0x0532A4,Idle: ISC step computation (const 0x167093; IAT 0xFEBF6443; clamp),Idle Control,MEDIUM,decompile 0x532A4
+0x059C0E,Idle: target-airflow sum (fef0120c + fef01212 + 0x1710E8 -> fef011a6),Idle Control,MEDIUM,decompile 0x59C0E
+0x059C7E,Idle: target selection/hold (fef011a8/aa/ab; target 0xFEBF61BC),Idle Control,MEDIUM,decompile 0x59C7E
+0x059D34,Idle: target select (base 0x1710E4 / 0x1710E6 / closed-loop; flag 0x17110B),Idle Control,MEDIUM,decompile 0x59D34
+0x05A07A,Idle: feedback step,Idle Control,LOW,decompile 0x5A07A
+0x05A316,Idle: airflow lookup (curve 0x1703A4 when input < 0x1710E2 -> fef01215),Idle Control,MEDIUM,decompile 0x5A316
+0x05AC34,Idle: control step,Idle Control,LOW,decompile 0x5AC34
+0x05B0C8,Idle: mode-based control (fef011e2/e3; ECT 0xFEBF6440),Idle Control,MEDIUM,decompile 0x5B0C8
+0x05B2A2,Idle: per-gear state machine (gear; flags fef011ec; table 0x171105),Idle Control,MEDIUM,decompile 0x5B2A2
+0x03BE3A,HO2: status-bit getter (fef00a01 by channel),HO2 / Closed Loop,MEDIUM,decompile 0x3BE3A
+0x03BE5A,HO2: status-bit setter (fef00a01 by channel),HO2 / Closed Loop,MEDIUM,decompile 0x3BE5A
+0x03C2B8,HO2: flag getter (fef00a5a/a5b by channel),HO2 / Closed Loop,MEDIUM,decompile 0x3C2B8
+0x03C2DE,HO2: flag setter (fef00a5b by channel),HO2 / Closed Loop,MEDIUM,decompile 0x3C2DE
+0x03C30E,HO2: per-channel monitor step,HO2 / Closed Loop,LOW,decompile 0x3C30E
+0x03C3B0,HO2: per-channel monitor step,HO2 / Closed Loop,LOW,decompile 0x3C3B0
+0x03E3FA,HO2: heater/reference curve lookup by ECT (curves 0x154F24/0x154F50 -> fef00890/892),HO2 / Closed Loop,MEDIUM,decompile 0x3E3FA
+0x040B86,HO2: catalyst-monitor completion latch (threshold 0x155AB2 vs fef008be),HO2 / Closed Loop,MEDIUM,decompile 0x40B86
+0x0428F8,HO2: closed-loop step,HO2 / Closed Loop,LOW,decompile 0x428F8
+0x04296C,HO2: closed-loop correction step,HO2 / Closed Loop,LOW,decompile 0x4296C
+0x043EEA,HO2: per-channel monitor computation,HO2 / Closed Loop,LOW,decompile 0x43EEA
+0x043FA4,HO2: per-channel monitor computation,HO2 / Closed Loop,LOW,decompile 0x43FA4
+0x045BE0,HO2: per-channel monitor computation,HO2 / Closed Loop,LOW,decompile 0x45BE0
+0x045E64,HO2: per-channel monitor computation,HO2 / Closed Loop,LOW,decompile 0x45E64
+0x046512,HO2: per-channel monitor step,HO2 / Closed Loop,LOW,decompile 0x46512
+0x046A96,HO2: per-channel average/normalise (divisor 0x155AF4; arrays fef00868/878),HO2 / Closed Loop,MEDIUM,decompile 0x46A96
+0x046C5A,HO2: per-channel debounce counter (threshold 0x155AF4; saturating add),HO2 / Closed Loop,MEDIUM,decompile 0x46C5A
+0x046D1E,HO2: per-channel compare (threshold 0x155AF4),HO2 / Closed Loop,MEDIUM,decompile 0x46D1E
+0x049000,HO2: flag getter (0xFEBF5F3B by channel),HO2 / Closed Loop,MEDIUM,decompile 0x49000
+0x04968C,HO2: monitor step,HO2 / Closed Loop,LOW,decompile 0x4968C
+0x0498AC,HO2: per-channel dispatch (table by channel; state fef00ce8),HO2 / Closed Loop,LOW,decompile 0x498AC
+0x049A4E,HO2: per-channel dispatch (state fef00d10),HO2 / Closed Loop,LOW,decompile 0x49A4E
+0x049B6E,HO2: O2-monitor map lookup (dispatch table 0x155D64 by channel; 2D by 0xFEBF63EC x RPM),HO2 / Closed Loop,MEDIUM,decompile 0x49B6E
+0x049C4C,HO2: O2-monitor map lookup (dispatch table 0x155D84 by channel; 2D by 0xFEBF63EC x RPM),HO2 / Closed Loop,MEDIUM,decompile 0x49C4C
+0x04B920,HO2: ECT-indexed step (ECT 0xFEBF6440),HO2 / Closed Loop,MEDIUM,decompile 0x4B920
+0x05C0A2,Diagnostics: DTC/monitor status read by id (returns 99 when fault; id<0x95),Diagnostics,HIGH,decompile 0x5C0A2 (shared; called by ESD/EXCV/QS monitors)
+0x083184,flag getter 0xFEBF6358 bit0 (HO2),HO2 / Closed Loop,MEDIUM,decompile 0x83184
+0x02978C,ETV: demand stage (curve 0x173194 by fef00544; torque fef02620; -> fef00546),Throttle By Wire,MEDIUM,decompile 0x2978C
+0x02987A,ETV: pitch correction (by IMU pitch 0xFEBF642E; const 0x154D18),Throttle By Wire,MEDIUM,decompile 0x2987A
+0x029E54,flag getter 0xFEBF5E6E bit5 (QS state; read by ETV),Throttle By Wire,MEDIUM,decompile 0x29E54
+0x029E8C,flag getter 0xFEBF5E6E bit7 (QS state; read by ETV),Throttle By Wire,MEDIUM,decompile 0x29E8C
+0x02C790,flag getter 0xFEBF5EA3 bit4,Throttle By Wire,MEDIUM,decompile 0x2C790
+0x02EEAC,flag getter 0xFEBF5EA6 bit0 (ETV enable; read by anti-lift),Throttle By Wire,MEDIUM,decompile 0x2EEAC
+0x02EEC8,flag getter 0xFEBF5EA6 bit1,Throttle By Wire,MEDIUM,decompile 0x2EEC8
+0x02F028,ETV: demand floor (min of fef02d7a/fef005e6/febf5e86),Throttle By Wire,MEDIUM,decompile 0x2F028
+0x02F094,ETV: correction A (fef005e8 - febf5e86; curve 0x151374; -> fef00662),Throttle By Wire,MEDIUM,decompile 0x2F094
+0x02F0DA,ETV: correction B (fef005e2; curve 0x151360; consts 0x154D98/9A; -> fef00666),Throttle By Wire,MEDIUM,decompile 0x2F0DA
+0x02F16A,ETV: correction C (fef005e0; curve 0x151388; consts 0x154DAC/AE; -> fef0066a),Throttle By Wire,MEDIUM,decompile 0x2F16A
+0x02F218,ETV: correction D (fef005dc/f0; curve 0x15139C; -> fef0066c),Throttle By Wire,MEDIUM,decompile 0x2F218
+0x02FF2A,flag getter fef006c2 bit0 (ETV),Throttle By Wire,MEDIUM,decompile 0x2FF2A
+0x036D6E,flag getter 0xFEBF5ED8 bit4 (read by ESD/ETV),Throttle By Wire,MEDIUM,decompile 0x36D6E
+0x07F556,flag getter 0xFEBF630E bit2,Throttle By Wire,MEDIUM,decompile 0x7F556
+0x083AE4,flag getter 0xFEBF6493 bit0,Throttle By Wire,MEDIUM,decompile 0x83AE4
+0x085DBE,flag getter 0xFEBF649E bit0,Throttle By Wire,MEDIUM,decompile 0x85DBE
+0x08B388,ETV: closed-throttle/limp state machine (state febf653c; threshold 0x192C7C; flags 0xFEBF653F),Throttle By Wire,MEDIUM,decompile 0x8B388
+0x08BECE,ETV: power-mode map dispatch A (pointer table 0x175100 by gear fef02e51; 2D interp -> fef02e1c),Throttle By Wire,HIGH,decompile 0x8BECE (sibling of 0x8BE2C)
+0x08BF00,ETV: power-mode map dispatch B (pointer table 0x17511C by gear; -> fef02e1e),Throttle By Wire,HIGH,decompile 0x8BF00
+0x08BF80,ETV: power-mode output combine stage,Throttle By Wire,LOW,decompile 0x8BF80
+0x08C0DE,ETV: QS-cut throttle override (phase fef005f6==1; limit fef02e32),Throttle By Wire,MEDIUM,decompile 0x8C0DE
+0x08C214,ETV: power-mode map dispatch C (pointer table 0x175138 by gear; -> fef02e22),Throttle By Wire,HIGH,decompile 0x8C214
+0x08C2D6,ETV: slot/power-mode select (consts 0x192CF5/0x192C60..; switch fef02e4c),Throttle By Wire,MEDIUM,decompile 0x8C2D6
+0x08C4D4,ETV: power-mode map dispatch D (pointer table 0x175154 by gear; -> fef02e3a),Throttle By Wire,HIGH,decompile 0x8C4D4
+0x08C58E,ETV: target computation stage,Throttle By Wire,LOW,decompile 0x8C58E
+0x08C6FA,ETV: target computation stage,Throttle By Wire,LOW,decompile 0x8C6FA
+0x08C7B0,ETV: target rate limiter (consts 0x192C5C/5E; fef02d7c/fef02e3e),Throttle By Wire,MEDIUM,decompile 0x8C7B0
+0x08C7FA,ETV: target computation stage,Throttle By Wire,LOW,decompile 0x8C7FA
+0x08C86E,ETV: target computation stage,Throttle By Wire,LOW,decompile 0x8C86E
+0x08C9DC,ETV: flag setter fef02e6e bit0,Throttle By Wire,MEDIUM,decompile 0x8C9DC
+0x08C9F4,flag getter 0xFEBF6541 bit0 (ETV),Throttle By Wire,MEDIUM,decompile 0x8C9F4
+0x08E7AC,ETV monitor: 2D map select (table 0x192D8C; thresholds 0x19EB7C/7E),Throttle By Wire,MEDIUM,decompile 0x8E7AC
+0x08EDF6,ETV monitor: accumulator A (sensor 0xFEBF65DC vs limit 0x19EBAC),Throttle By Wire,MEDIUM,decompile 0x8EDF6
+0x08EE28,ETV monitor: accumulator B (sensor 0xFEBF65DE vs limit 0x19EBAE),Throttle By Wire,MEDIUM,decompile 0x8EE28
+0x08F176,ETV monitor: latch B (store 0x19EBB2 when sensor >= 0x19EBAE),Throttle By Wire,MEDIUM,decompile 0x8F176
+0x08F27C,ETV monitor: computation stage,Throttle By Wire,LOW,decompile 0x8F27C
+0x08F478,ETV monitor: latch A (store febf65ee when sensor >= 0x19EBAC),Throttle By Wire,MEDIUM,decompile 0x8F478
+0x08F678,ETV monitor: computation stage,Throttle By Wire,LOW,decompile 0x8F678
+0x095892,ETV monitor: fault-flag combiner B (sensor vs 0x19EBAE),Throttle By Wire,MEDIUM,decompile 0x95892
+0x095AA6,ETV monitor: fault-flag combiner A (sensor vs 0x19EBAC),Throttle By Wire,MEDIUM,decompile 0x95AA6

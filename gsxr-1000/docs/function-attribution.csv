@@ -84,9 +84,9 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x029662,Anti-Lift/Pitch: cut-output flag getter (0xFEBF5E6D bit0),Traction Control,,{},{},{}
 0x02966C,Anti-Lift/Pitch: cut-output flag setter (0xFEBF5E6D bit0),Launch Control,,{},{},{}
 0x029760,,,,{},{},{}
-0x02978C,,,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
+0x02978C,ETV: demand stage (curve 0x173194 by fef00544; torque fef02620; -> fef00546),,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
 0x0297E2,Anti-Lift: per-level parameter lookup (LF Level curves 0x150BE0/0x150BF4/0x150C08 by mode fef0267e; -> fef00548),,Anti-Lift Control,{},{'Quickshifter': 6},{'Quickshifter': 6}
-0x02987A,,,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
+0x02987A,ETV: pitch correction (by IMU pitch 0xFEBF642E; const 0x154D18),,Throttle By Wire,{},{'Sensors': 1},{'Sensor Scaling': 1}
 0x029934,,,,{},{},{'Sensor Scaling': 1}
 0x029986,,,,{},{},{}
 0x029A56,,Misc (traced),,{},{},{}
@@ -98,10 +98,10 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x029E0A,QS state-flag setter 0xFEBF5E6E bit2,Quickshifter,,{},{},{}
 0x029E26,QS state-flag setter 0xFEBF5E6E bit3,Quickshifter,,{},{},{}
 0x029E42,QS state-flag setter 0xFEBF5E6E bit4,Quickshifter,,{},{},{}
-0x029E54,,Throttle By Wire,,{},{},{}
+0x029E54,flag getter 0xFEBF5E6E bit5 (QS state; read by ETV),Throttle By Wire,,{},{},{}
 0x029E5E,QS state-flag setter 0xFEBF5E6E bit5,Quickshifter,,{},{},{}
 0x029E7A,QS state-flag setter 0xFEBF5E6E bit6,Quickshifter,,{},{},{}
-0x029E8C,,Throttle By Wire,,{},{},{}
+0x029E8C,flag getter 0xFEBF5E6E bit7 (QS state; read by ETV),Throttle By Wire,,{},{},{}
 0x029E96,QS state-flag setter 0xFEBF5E6E bit7,Quickshifter,,{},{},{}
 0x029EB2,QS state-flag setter 0xFEBF5E6F bit0,Quickshifter,,{},{},{}
 0x029ECE,QS state-flag setter 0xFEBF5E6F bit1,Quickshifter,,{},{},{}
@@ -167,7 +167,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02C430,,,,{},{},{}
 0x02C5BA,,,,{},{},{}
 0x02C670,Rear-wheel-speed correction lookup (curve 0x151338 by rear speed 0xFEBF63F4),,Quickshifter,{},{'Quickshifter': 3},{'Quickshifter': 3}
-0x02C790,,Throttle By Wire,,{},{},{}
+0x02C790,flag getter 0xFEBF5EA3 bit4,Throttle By Wire,,{},{},{}
 0x02C840,,,,{},{},{}
 0x02C8FE,Anti-Lift/Pitch: lift-detect throttle-cut controller (maps 0x1512E8/0x1512D4 vs speed; debounced fef00602/603 vs 0x154E18/19; sets cut flag via 0x2966C),Launch Control,Anti-Lift Control,{},{'Quickshifter': 7},{'Quickshifter': 7}
 0x02CB26,,,,{},{},{'Sensor Scaling': 1}
@@ -214,14 +214,14 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02EC24,,,,{},{},{}
 0x02ECDC,,,,{},{},{}
 0x02ED74,,,,{},{},{}
-0x02EEAC,,Throttle By Wire,,{},{},{}
-0x02EEC8,,Throttle By Wire,,{},{},{}
+0x02EEAC,flag getter 0xFEBF5EA6 bit0 (ETV enable; read by anti-lift),Throttle By Wire,,{},{},{}
+0x02EEC8,flag getter 0xFEBF5EA6 bit1,Throttle By Wire,,{},{},{}
 0x02EFE4,,,Cruise Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
-0x02F028,,Throttle By Wire,,{},{},{}
-0x02F094,,Throttle By Wire,,{},{},{}
-0x02F0DA,,Throttle By Wire,Cruise Control,{},{'Quickshifter': 2},{'Quickshifter': 2}
-0x02F16A,,Throttle By Wire,Cruise Control,{},{'Quickshifter': 2},{'Quickshifter': 2}
-0x02F218,,Throttle By Wire,,{},{},{}
+0x02F028,ETV: demand floor (min of fef02d7a/fef005e6/febf5e86),Throttle By Wire,,{},{},{}
+0x02F094,ETV: correction A (fef005e8 - febf5e86; curve 0x151374; -> fef00662),Throttle By Wire,,{},{},{}
+0x02F0DA,ETV: correction B (fef005e2; curve 0x151360; consts 0x154D98/9A; -> fef00666),Throttle By Wire,Cruise Control,{},{'Quickshifter': 2},{'Quickshifter': 2}
+0x02F16A,ETV: correction C (fef005e0; curve 0x151388; consts 0x154DAC/AE; -> fef0066a),Throttle By Wire,Cruise Control,{},{'Quickshifter': 2},{'Quickshifter': 2}
+0x02F218,ETV: correction D (fef005dc/f0; curve 0x15139C; -> fef0066c),Throttle By Wire,,{},{},{}
 0x02F286,,,,{},{},{}
 0x02F3E6,Anti-Lift: threshold-map rate limiter A (LF Threshold Map 0x1511A8; -> fef0067e/fef00680),,Anti-Lift Control,{},{'Quickshifter': 5},{'Quickshifter': 5}
 0x02F49A,,,,{},{},{}
@@ -236,7 +236,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x02FCAA,,,,{},{},{}
 0x02FD42,,Misc (traced),Cruise Control,{},{'Quickshifter': 1},{'Quickshifter': 1}
 0x02FE3E,Anti-Lift: threshold-map rate limiter B (LF Threshold Map 0x1511A8; gated flag 0xFEBF6499 bit0; -> fef006b4/fef005f4),,Anti-Lift Control,{},{'Quickshifter': 2},{'Quickshifter': 5}
-0x02FF2A,,Throttle By Wire,,{},{},{}
+0x02FF2A,flag getter fef006c2 bit0 (ETV),Throttle By Wire,,{},{},{}
 0x02FF50,,,Speed Monitor,{},{'Speed/Wheel': 1},{'IMU / Wheel Speed': 1}
 0x030182,,,,{},{},{}
 0x030218,,,,{},{},{}
@@ -391,7 +391,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x036B70,,Engine Brake,,{},{},{}
 0x036B8C,,Fuel,,{},{},{}
 0x036BA8,,Fuel,,{},{},{}
-0x036D6E,,Throttle By Wire,,{},{},{}
+0x036D6E,flag getter 0xFEBF5ED8 bit4 (read by ESD/ETV),Throttle By Wire,,{},{},{}
 0x037106,,Engine Brake,,{},{},{}
 0x037122,,Engine Brake,,{},{},{}
 0x03759E,Anti-Lift/Pitch: enable flag getter (0xFEBF5EE4 bit0; read by lift-detect controller),Launch Control,,{},{},{}
@@ -438,11 +438,11 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0396A8,,,,{},{},{}
 0x03986E,sensor monitor id 0x35 (range low),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x0398AE,,,,{},{},{}
-0x0398F0,,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
+0x0398F0,EXCV: position-sensor range monitor low (DTC 0x35; threshold 0x15597E; enable 0x155C2D),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x039930,,,,{},{},{}
 0x039972,sensor monitor id 0x34 (range high),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x0399B2,,,,{},{},{}
-0x0399F4,,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
+0x0399F4,EXCV: position-sensor range monitor high (DTC 0x34; threshold 0x155980; enable 0x155C2E),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x039A34,,,,{},{},{}
 0x039BFA,,,,{},{},{}
 0x039C36,,,,{},{},{}
@@ -484,7 +484,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03B01A,,,,{},{},{}
 0x03B190,position-sensor monitor id 0x36,,,{},{},{'Exhaust Control Valve (EXCV)': 2}
 0x03B1DC,,,,{},{},{}
-0x03B21E,,,,{},{},{'Exhaust Control Valve (EXCV)': 4}
+0x03B21E,EXCV: position monitor (thresholds 0x1559A8/AA/AC; enable 0x155C33),,,{},{},{'Exhaust Control Valve (EXCV)': 4}
 0x03B286,,,,{},{},{}
 0x03B38A,,,,{},{},{}
 0x03B3D8,,,,{},{},{}
@@ -497,16 +497,16 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03BA5E,,,,{},{},{}
 0x03BB56,,,,{},{},{}
 0x03BBC4,,,,{},{},{}
-0x03BE3A,,HO2 / Closed Loop,,{},{},{}
-0x03BE5A,,HO2 / Closed Loop,,{},{},{}
+0x03BE3A,HO2: status-bit getter (fef00a01 by channel),HO2 / Closed Loop,,{},{},{}
+0x03BE5A,HO2: status-bit setter (fef00a01 by channel),HO2 / Closed Loop,,{},{},{}
 0x03BEEC,,,,{},{},{'Fuel': 1}
 0x03BFF0,,,,{},{},{'Fuel': 1}
 0x03C18C,,,,{},{},{}
 0x03C1CA,,,,{},{},{}
-0x03C2B8,,HO2 / Closed Loop,,{},{},{}
-0x03C2DE,,HO2 / Closed Loop,,{},{},{}
-0x03C30E,,,,{},{'HO2 / Closed Loop': 1},{}
-0x03C3B0,,HO2 / Closed Loop,HO2 / Closed Loop,{},{},{'HO2 / Closed Loop': 1}
+0x03C2B8,HO2: flag getter (fef00a5a/a5b by channel),HO2 / Closed Loop,,{},{},{}
+0x03C2DE,HO2: flag setter (fef00a5b by channel),HO2 / Closed Loop,,{},{},{}
+0x03C30E,HO2: per-channel monitor step,,,{},{'HO2 / Closed Loop': 1},{}
+0x03C3B0,HO2: per-channel monitor step,HO2 / Closed Loop,HO2 / Closed Loop,{},{},{'HO2 / Closed Loop': 1}
 0x03C6AC,,,,{},{},{}
 0x03CC08,,,,{},{},{}
 0x03CCD0,,,,{},{},{}
@@ -535,7 +535,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x03DF18,,,,{},{},{'Fuel': 1}
 0x03DF4C,,,,{},{},{'Fuel': 1}
 0x03DF8C,,,,{},{},{'Fuel': 1}
-0x03E3FA,,HO2 / Closed Loop,,{},{},{}
+0x03E3FA,HO2: heater/reference curve lookup by ECT (curves 0x154F24/0x154F50 -> fef00890/892),HO2 / Closed Loop,,{},{},{}
 0x03E42E,,,,{},{},{}
 0x03E4A6,,,,{},{},{}
 0x03E54E,,,,{},{},{}
@@ -595,7 +595,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x040A16,,,,{},{},{}
 0x040ADA,,,,{},{},{}
 0x040B16,,,,{},{},{}
-0x040B86,,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 1},{}
+0x040B86,HO2: catalyst-monitor completion latch (threshold 0x155AB2 vs fef008be),,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 1},{}
 0x040BAC,HO2/catalyst O2 monitor completion (threshold 0x155AB2),HO2 / Closed Loop,,{},{},{}
 0x040C02,,,,{},{},{}
 0x040C84,,,,{},{},{}
@@ -613,9 +613,9 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x04124A,,,,{},{},{}
 0x04129A,,,,{},{},{}
 0x041548,sensor monitor id 0x37 (fault),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
-0x0415D6,,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
+0x0415D6,EXCV: over-threshold flag set (sensor 0xFEBF62BE >= 0x172E98 when fef00b22 bit2),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x041600,,,,{},{},{}
-0x041642,,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
+0x041642,EXCV: under-threshold flag set (sensor 0xFEBF62BE < 0x172E98 when fef00b22 bit2),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x04166C,,,,{},{},{}
 0x041816,,,,{},{},{}
 0x041834,,,,{},{},{}
@@ -644,8 +644,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x042584,,,,{},{},{}
 0x04274A,,,,{},{},{}
 0x042866,,,,{},{},{}
-0x0428F8,,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 3},{'HO2 / Closed Loop': 3}
-0x04296C,,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 3},{'HO2 / Closed Loop': 3}
+0x0428F8,HO2: closed-loop step,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 3},{'HO2 / Closed Loop': 3}
+0x04296C,HO2: closed-loop correction step,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 3},{'HO2 / Closed Loop': 3}
 0x042AA0,,,,{},{},{}
 0x042B10,,,,{},{},{}
 0x042B48,,,,{},{},{}
@@ -676,8 +676,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x043D6A,,,,{},{},{}
 0x043E28,,,,{},{},{}
 0x043E76,,,,{},{},{}
-0x043EEA,,,,{'HO2 / Closed Loop': 4},{},{}
-0x043FA4,,,,{'HO2 / Closed Loop': 4},{},{}
+0x043EEA,HO2: per-channel monitor computation,,,{'HO2 / Closed Loop': 4},{},{}
+0x043FA4,HO2: per-channel monitor computation,,,{'HO2 / Closed Loop': 4},{},{}
 0x044082,,,,{},{},{}
 0x04418E,,,,{},{},{}
 0x0442F4,,,,{},{},{'Fuel': 1}
@@ -710,21 +710,21 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x045972,,,,{},{},{'Fuel': 1}
 0x045A64,,,,{},{},{}
 0x045AEC,,,,{},{},{'Fuel': 1}
-0x045BE0,,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 3},{'HO2 / Closed Loop': 3}
+0x045BE0,HO2: per-channel monitor computation,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 3},{'HO2 / Closed Loop': 3}
 0x045D00,,,,{},{},{}
-0x045E64,,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 8},{'HO2 / Closed Loop': 8}
+0x045E64,HO2: per-channel monitor computation,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 8},{'HO2 / Closed Loop': 8}
 0x04602C,,,,{},{},{}
 0x046226,,,,{},{},{}
 0x0462FE,,,,{},{},{}
 0x0464B6,,,,{},{},{}
-0x046512,,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 6},{'HO2 / Closed Loop': 6}
+0x046512,HO2: per-channel monitor step,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 6},{'HO2 / Closed Loop': 6}
 0x0468B0,,,,{},{},{}
 0x046A40,,,,{},{},{}
-0x046A96,,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 1},{'HO2 / Closed Loop': 1}
+0x046A96,HO2: per-channel average/normalise (divisor 0x155AF4; arrays fef00868/878),,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 1},{'HO2 / Closed Loop': 1}
 0x046B1E,,,,{},{},{}
-0x046C5A,,,,{},{},{'HO2 / Closed Loop': 1}
+0x046C5A,HO2: per-channel debounce counter (threshold 0x155AF4; saturating add),,,{},{},{'HO2 / Closed Loop': 1}
 0x046CBA,,,,{},{},{}
-0x046D1E,,,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 1},{'HO2 / Closed Loop': 2}
+0x046D1E,HO2: per-channel compare (threshold 0x155AF4),,HO2 / Closed Loop,{},{'HO2 / Closed Loop': 1},{'HO2 / Closed Loop': 2}
 0x046DEE,,,,{},{},{}
 0x046EA0,,,,{'Fuel': 1},{},{}
 0x047014,,,,{},{},{'Fuel': 1}
@@ -757,7 +757,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x048D40,,,,{},{},{}
 0x048DE4,,,,{},{},{}
 0x048E52,,,,{},{},{'Fuel': 1}
-0x049000,,HO2 / Closed Loop,,{},{},{}
+0x049000,HO2: flag getter (0xFEBF5F3B by channel),HO2 / Closed Loop,,{},{},{}
 0x049322,,,,{},{},{'Fuel': 1}
 0x049440,,,,{},{},{}
 0x04947E,,,,{},{},{}
@@ -767,16 +767,16 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x049602,,,,{},{},{}
 0x04963A,,,,{},{},{}
 0x049672,,,,{},{},{}
-0x04968C,,HO2 / Closed Loop,,{},{},{'Fuel': 1}
+0x04968C,HO2: monitor step,HO2 / Closed Loop,,{},{},{'Fuel': 1}
 0x049830,,,,{},{},{}
-0x0498AC,,HO2 / Closed Loop,Fuel,{},{'Fuel': 3},{'Fuel': 3}
+0x0498AC,HO2: per-channel dispatch (table by channel; state fef00ce8),HO2 / Closed Loop,Fuel,{},{'Fuel': 3},{'Fuel': 3}
 0x04990E,,,,{},{},{}
 0x0499D2,,,,{},{},{}
-0x049A4E,,HO2 / Closed Loop,Fuel,{},{'Fuel': 3},{'Fuel': 3}
+0x049A4E,HO2: per-channel dispatch (state fef00d10),HO2 / Closed Loop,Fuel,{},{'Fuel': 3},{'Fuel': 3}
 0x049AB2,,,,{},{},{}
-0x049B6E,,HO2 / Closed Loop,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x049B6E,HO2: O2-monitor map lookup (dispatch table 0x155D64 by channel; 2D by 0xFEBF63EC x RPM),HO2 / Closed Loop,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x049BAA,,,,{},{},{}
-0x049C4C,,HO2 / Closed Loop,Fuel,{},{'Fuel': 1},{'Fuel': 1}
+0x049C4C,HO2: O2-monitor map lookup (dispatch table 0x155D84 by channel; 2D by 0xFEBF63EC x RPM),HO2 / Closed Loop,Fuel,{},{'Fuel': 1},{'Fuel': 1}
 0x049C88,,,,{},{},{}
 0x049E92,,,Speed Monitor,{},{'Speed/Wheel': 1},{'IMU / Wheel Speed': 2}
 0x04A054,,,,{},{},{'IMU / Wheel Speed': 2}
@@ -803,7 +803,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x04B6F8,,,,{},{},{}
 0x04B736,,,,{},{},{'Fuel': 1}
 0x04B774,,,,{},{},{'Fuel': 1}
-0x04B920,,HO2 / Closed Loop,,{},{},{}
+0x04B920,HO2: ECT-indexed step (ECT 0xFEBF6440),HO2 / Closed Loop,,{},{},{}
 0x04BAF0,,,,{},{},{}
 0x04BB30,,,,{},{},{}
 0x04BB92,,,Fuel,{},{'Fuel': 1},{'Fuel': 1}
@@ -831,7 +831,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x04C7CE,,,,{},{},{}
 0x04C85C,,Fuel,,{},{},{}
 0x04C8D0,fuel enable gate (==0x80),,,{},{},{}
-0x04C92E,,,,{},{'Fuel': 2},{'Exhaust Control Valve (EXCV)': 3}
+0x04C92E,EXCV: control computation stage,,,{},{'Fuel': 2},{'Exhaust Control Valve (EXCV)': 3}
 0x04CA04,,,,{},{},{}
 0x04CAC2,,,Fuel,{},{'Fuel': 6},{'Fuel': 7}
 0x04CB50,,,Fuel,{},{'Fuel': 3},{'Fuel': 7}
@@ -945,9 +945,9 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x052C00,,,,{},{},{}
 0x052F26,,,,{},{},{}
 0x0530A4,,,,{},{},{'Fuel': 1}
-0x0531EE,,,,{'Idle Control': 1},{},{}
+0x0531EE,Idle: controller reset (clears idle state 0xFEBF60A8/60AA; FUN_00052a66),,,{'Idle Control': 1},{},{}
 0x053224,,,Sensor Scaling,{},{'Sensors': 1},{'Sensor Scaling': 1}
-0x0532A4,,,Idle Control,{},{'Fuel': 1},{'Fuel': 1}
+0x0532A4,Idle: ISC step computation (const 0x167093; IAT 0xFEBF6443; clamp),,Idle Control,{},{'Fuel': 1},{'Fuel': 1}
 0x05337C,,,,{},{},{}
 0x0534B6,,,,{},{},{}
 0x0534EE,,,,{},{},{}
@@ -1088,17 +1088,17 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05971A,,Ignition,,{},{},{}
 0x05976E,,,Ignition,{},{'Ignition': 1},{'Ignition': 2}
 0x0599D8,,Misc (traced),Idle Control,{},{'Idle/Fan': 2},{'Idle Control': 2}
-0x059C0E,,,,{},{'Idle Control': 1},{}
-0x059C7E,,,,{},{'Idle Control': 1},{}
-0x059D34,,,,{},{'Idle Control': 3},{}
+0x059C0E,Idle: target-airflow sum (fef0120c + fef01212 + 0x1710E8 -> fef011a6),,,{},{'Idle Control': 1},{}
+0x059C7E,Idle: target selection/hold (fef011a8/aa/ab; target 0xFEBF61BC),,,{},{'Idle Control': 1},{}
+0x059D34,Idle: target select (base 0x1710E4 / 0x1710E6 / closed-loop; flag 0x17110B),,,{},{'Idle Control': 3},{}
 0x059D90,,,,{},{},{}
 0x059FEC,,,,{},{},{}
-0x05A07A,,,Idle Control,{},{'Idle/Fan': 1},{'Idle Control': 1}
+0x05A07A,Idle: feedback step,,Idle Control,{},{'Idle/Fan': 1},{'Idle Control': 1}
 0x05A13C,,,,{},{},{}
 0x05A178,,,,{},{},{}
 0x05A22C,,,,{},{},{}
 0x05A2EA,,Misc (traced),Idle Control,{},{'Idle/Fan': 1},{'Idle Control': 1}
-0x05A316,,,,{},{},{'Idle Control': 1}
+0x05A316,Idle: airflow lookup (curve 0x1703A4 when input < 0x1710E2 -> fef01215),,,{},{},{'Idle Control': 1}
 0x05A35C,,,,{},{},{}
 0x05A3C4,,,,{},{},{}
 0x05A620,,,,{},{},{}
@@ -1109,16 +1109,16 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05A908,,,,{},{},{}
 0x05A982,,,,{},{},{}
 0x05AB6E,,,,{},{},{}
-0x05AC34,,,Idle Control,{},{'Idle/Fan': 4},{'Idle Control': 4}
+0x05AC34,Idle: control step,,Idle Control,{},{'Idle/Fan': 4},{'Idle Control': 4}
 0x05AD08,,Misc (traced),Idle Control,{},{'Idle/Fan': 4},{'Idle Control': 4}
 0x05AEDA,,,,{},{},{}
 0x05AF24,,Misc (traced),Idle Control,{},{'Idle/Fan': 6},{'Idle Control': 6}
 0x05AFE8,,,,{},{},{}
 0x05B016,,,,{},{},{}
-0x05B0C8,,,Idle Control,{},{'Idle/Fan': 2},{'Idle Control': 2}
+0x05B0C8,Idle: mode-based control (fef011e2/e3; ECT 0xFEBF6440),,Idle Control,{},{'Idle/Fan': 2},{'Idle Control': 2}
 0x05B1FA,,,,{},{},{}
 0x05B252,,,,{},{},{}
-0x05B2A2,,,Idle Control,{},{'Idle/Fan': 6},{'Idle Control': 6}
+0x05B2A2,Idle: per-gear state machine (gear; flags fef011ec; table 0x171105),,Idle Control,{},{'Idle/Fan': 6},{'Idle Control': 6}
 0x05B382,,,,{},{},{}
 0x05B45C,,,,{},{},{}
 0x05B494,,,,{},{},{}
@@ -1133,7 +1133,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x05BD7C,,,,{},{},{}
 0x05BEDE,,,,{},{},{}
 0x05C01A,,,,{},{},{}
-0x05C0A2,,HO2 / Closed Loop,,{},{},{}
+0x05C0A2,Diagnostics: DTC/monitor status read by id (returns 99 when fault; id<0x95),HO2 / Closed Loop,,{},{},{}
 0x05C28C,,,,{},{},{}
 0x05C2BC,,,,{},{},{}
 0x05C2CE,,,,{},{},{'Fuel': 1}
@@ -1388,22 +1388,22 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0787C2,,,,{},{},{}
 0x078858,,,,{},{},{}
 0x078942,,Misc (traced),Ride Mode Presets,{},{'Speed/Wheel': 7},{'IMU / Wheel Speed': 7}
-0x07899C,,,,{},{},{'Exhaust Control Valve (EXCV)': 2}
+0x07899C,EXCV: valve-position target lookup (consts 0x172E9C/9E; gear-indexed via FUN_00078942),,,{},{},{'Exhaust Control Valve (EXCV)': 2}
 0x078A26,,,,{},{},{}
 0x078AE0,,,,{},{},{}
-0x078CB8,,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
-0x078DD4,,,,{},{},{'Exhaust Control Valve (EXCV)': 4}
-0x078E9A,,,,{},{},{'Exhaust Control Valve (EXCV)': 4}
+0x078CB8,EXCV: valve control stage,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
+0x078DD4,EXCV: valve control stage,,,{},{},{'Exhaust Control Valve (EXCV)': 4}
+0x078E9A,EXCV: control stage (consts 0x172F3D/3E; sensors 0xFEBF62CB/CC),,,{},{},{'Exhaust Control Valve (EXCV)': 4}
 0x078F92,,,,{},{},{}
 0x078FFC,,,Speed Monitor,{},{'Speed/Wheel': 1},"{'Exhaust Control Valve (EXCV)': 1, 'IMU / Wheel Speed': 1}"
-0x07902E,,,,{},{},{'Exhaust Control Valve (EXCV)': 4}
-0x0790DA,,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
+0x07902E,EXCV: control stage (consts 0x172E9C/9E 0x155C94; input fef02250),,,{},{},{'Exhaust Control Valve (EXCV)': 4}
+0x0790DA,EXCV: actuator enable/gate (enable 0x172F32; state flags 0xFEBF62EF),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x079124,,Misc (traced),Speed Monitor,{},"{'Rider Aids - Ride Modes': 1, 'Speed/Wheel': 1}",{'IMU / Wheel Speed': 1}
 0x07919A,,Misc (traced),Ride Mode Presets,{},{'Speed/Wheel': 3},{'IMU / Wheel Speed': 5}
 0x0792FC,,,,{},{},{}
 0x079384,,,,{},{},{}
 0x079460,,,,{},{},{}
-0x079534,,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
+0x079534,EXCV: control stage (sensors 0xFEBF62C4/C6; threshold 0x172E98),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x079676,,,,{},{},{}
 0x0796B4,,,,{},{},{}
 0x07996A,,,,{},{},{}
@@ -1482,7 +1482,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x07DF04,,,,{},{},{}
 0x07E75C,,,,{},{},{}
 0x07F034,,,,{},{},{}
-0x07F556,,,,{'Throttle By Wire': 1},{},{}
+0x07F556,flag getter 0xFEBF630E bit2,,,{'Throttle By Wire': 1},{},{}
 0x080148,,,,{},{},{}
 0x080198,,,,{},{},{}
 0x0802CE,,,,{},{},{}
@@ -1541,7 +1541,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0830DE,,,,{},{},{'Sensor Scaling': 1}
 0x0830FE,,,,{},{},{'Sensor Scaling': 1}
 0x083140,,,,{},{},{}
-0x083184,,HO2 / Closed Loop,,{},{},{}
+0x083184,flag getter 0xFEBF6358 bit0 (HO2),HO2 / Closed Loop,,{},{},{}
 0x0831B8,,,,{},{},{}
 0x0831E8,,,,{},{},{}
 0x083236,Launch Control: enable-gate flag getter (0xFEBF635C bit0; gates the hold timer),Launch Control,,{},{},{}
@@ -1555,7 +1555,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x083A4A,,,,{},{},{}
 0x083A80,,Fuel,,{},{},{}
 0x083A9C,,,,{},{},{}
-0x083AE4,,Throttle By Wire,,{},{},{}
+0x083AE4,flag getter 0xFEBF6493 bit0,Throttle By Wire,,{},{},{}
 0x083B3C,,,,{},{},{}
 0x083C1C,,,,{},{},{}
 0x083C4E,,,,{},{},{}
@@ -1589,7 +1589,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x085AD4,,,,{},{},{'Fuel': 1}
 0x085BCE,,,,{},{},{}
 0x085C5E,,,,{},{},{}
-0x085DBE,,Throttle By Wire,,{},{},{}
+0x085DBE,flag getter 0xFEBF649E bit0,Throttle By Wire,,{},{},{}
 0x085DDA,,,,{},{},{}
 0x085E60,,,,{},{},{}
 0x085F40,,,,{},{},{}
@@ -1683,7 +1683,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x08AEF2,,,,{},{},{}
 0x08AF64,,,,{},{},{}
 0x08AFE0,ETV correction signed bias (0x8000=neutral),,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
-0x08B388,,Throttle By Wire,,{},{},{}
+0x08B388,ETV: closed-throttle/limp state machine (state febf653c; threshold 0x192C7C; flags 0xFEBF653F),Throttle By Wire,,{},{},{}
 0x08B41C,,,,{},{},{}
 0x08B4DC,,,,{},{},{}
 0x08B5D8,,,,{},{},{}
@@ -1696,23 +1696,23 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x08BB74,,,,{},{},{}
 0x08BDC8,ETV power-mode axis setup (X=APS 0xFEBF63AE Y=RPM 0xFEBF637C),Throttle By Wire,,{},{},{}
 0x08BE2C,ETV power-mode map dispatcher (pointer table 0x192BA8 by gear x mode),Throttle By Wire,,{},{},{}
-0x08BECE,,,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
-0x08BF00,,,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
-0x08BF80,,Throttle By Wire,,{},{},{}
-0x08C0DE,,Throttle By Wire,,{},{},{}
+0x08BECE,ETV: power-mode map dispatch A (pointer table 0x175100 by gear fef02e51; 2D interp -> fef02e1c),,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
+0x08BF00,ETV: power-mode map dispatch B (pointer table 0x17511C by gear; -> fef02e1e),,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
+0x08BF80,ETV: power-mode output combine stage,Throttle By Wire,,{},{},{}
+0x08C0DE,ETV: QS-cut throttle override (phase fef005f6==1; limit fef02e32),Throttle By Wire,,{},{},{}
 0x08C12C,,,,{},{},{}
-0x08C214,,,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
-0x08C2D6,,Throttle By Wire,,{},{},{}
-0x08C4D4,,,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
+0x08C214,ETV: power-mode map dispatch C (pointer table 0x175138 by gear; -> fef02e22),,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
+0x08C2D6,ETV: slot/power-mode select (consts 0x192CF5/0x192C60..; switch fef02e4c),Throttle By Wire,,{},{},{}
+0x08C4D4,ETV: power-mode map dispatch D (pointer table 0x175154 by gear; -> fef02e3a),,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
 0x08C500,ECT-based ETV lookup (ECT 0xFEBF6440 to 0xFEF02E50),,,{},{},{}
 0x08C520,,,,{},{},{}
-0x08C58E,,Throttle By Wire,Throttle By Wire,{},{'Throttle By Wire': 2},{'Throttle By Wire': 2}
-0x08C6FA,,Throttle By Wire,,{},{},{}
-0x08C7B0,,Throttle By Wire,,{},{},{}
-0x08C7FA,,Throttle By Wire,Throttle By Wire,{},{'Throttle By Wire': 2},{'Throttle By Wire': 2}
-0x08C86E,,Throttle By Wire,Throttle By Wire,{},{'Throttle By Wire': 2},{'Throttle By Wire': 4}
-0x08C9DC,,Throttle By Wire,,{},{},{}
-0x08C9F4,,Throttle By Wire,,{},{},{}
+0x08C58E,ETV: target computation stage,Throttle By Wire,Throttle By Wire,{},{'Throttle By Wire': 2},{'Throttle By Wire': 2}
+0x08C6FA,ETV: target computation stage,Throttle By Wire,,{},{},{}
+0x08C7B0,ETV: target rate limiter (consts 0x192C5C/5E; fef02d7c/fef02e3e),Throttle By Wire,,{},{},{}
+0x08C7FA,ETV: target computation stage,Throttle By Wire,Throttle By Wire,{},{'Throttle By Wire': 2},{'Throttle By Wire': 2}
+0x08C86E,ETV: target computation stage,Throttle By Wire,Throttle By Wire,{},{'Throttle By Wire': 2},{'Throttle By Wire': 4}
+0x08C9DC,ETV: flag setter fef02e6e bit0,Throttle By Wire,,{},{},{}
+0x08C9F4,flag getter 0xFEBF6541 bit0 (ETV),Throttle By Wire,,{},{},{}
 0x08CA2C,,,,{},{},{}
 0x08CA7C,,,,{},{},{}
 0x08CB2A,,,,{},{},{}
@@ -1728,7 +1728,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x08E514,,,,{},{},{}
 0x08E6E0,,,,{},{},{}
 0x08E760,,,,{},{},{}
-0x08E7AC,,Throttle By Wire,Throttle By Wire,{},{'Throttle By Wire': 2},{'Throttle By Wire': 2}
+0x08E7AC,ETV monitor: 2D map select (table 0x192D8C; thresholds 0x19EB7C/7E),Throttle By Wire,Throttle By Wire,{},{'Throttle By Wire': 2},{'Throttle By Wire': 2}
 0x08E7EA,,,,{},{},{}
 0x08E82E,,,,{},{},{}
 0x08E86E,,,,{},{},{}
@@ -1748,16 +1748,16 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x08ED34,,,,{},{},{}
 0x08ED5E,,,,{},{},{}
 0x08ED9C,,,,{},{},{}
-0x08EDF6,,,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
-0x08EE28,,,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
+0x08EDF6,ETV monitor: accumulator A (sensor 0xFEBF65DC vs limit 0x19EBAC),,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
+0x08EE28,ETV monitor: accumulator B (sensor 0xFEBF65DE vs limit 0x19EBAE),,Throttle By Wire,{},{'Throttle By Wire': 1},{'Throttle By Wire': 1}
 0x08F092,,,,{},{},{}
-0x08F176,,,,{},{},{'Throttle By Wire': 1}
+0x08F176,ETV monitor: latch B (store 0x19EBB2 when sensor >= 0x19EBAE),,,{},{},{'Throttle By Wire': 1}
 0x08F194,,,,{},{},{}
-0x08F27C,,,,{},{},{'Throttle By Wire': 1}
-0x08F478,,,,{},{},{'Throttle By Wire': 1}
+0x08F27C,ETV monitor: computation stage,,,{},{},{'Throttle By Wire': 1}
+0x08F478,ETV monitor: latch A (store febf65ee when sensor >= 0x19EBAC),,,{},{},{'Throttle By Wire': 1}
 0x08F520,,,,{},{},{}
 0x08F5A0,,,,{},{},{}
-0x08F678,,,,{},{},{'Throttle By Wire': 1}
+0x08F678,ETV monitor: computation stage,,,{},{},{'Throttle By Wire': 1}
 0x08F82A,,,,{},{},{}
 0x09033C,,Misc (traced),,{},{},{}
 0x0903BE,,Misc (traced),,{},{},{}
@@ -1778,8 +1778,8 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x094B5C,,,,{},{},{}
 0x09553E,,,,{},{},{}
 0x09567C,,,,{},{},{}
-0x095892,,,,{},{},{'Throttle By Wire': 1}
-0x095AA6,,,,{},{},{'Throttle By Wire': 1}
+0x095892,ETV monitor: fault-flag combiner B (sensor vs 0x19EBAE),,,{},{},{'Throttle By Wire': 1}
+0x095AA6,ETV monitor: fault-flag combiner A (sensor vs 0x19EBAC),,,{},{},{'Throttle By Wire': 1}
 0x096046,,,,{},{},{}
 0x0961B8,,,,{},{},{}
 0x0962AC,,,,{},{},{}
@@ -1858,20 +1858,20 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0A128E,,,,{},{},{}
 0x0A1A94,,Misc (traced),,{},{},{}
 0x0A1B5C,clamp/scale helper (rev-limit signal),Throttle By Wire,,{},{},{}
-0x0A1B74,,Throttle By Wire,,{},{},{}
-0x0A1BA0,,Throttle By Wire,,{},{},{}
-0x0A1BF6,,Throttle By Wire,,{},{},{}
-0x0A1C02,,Throttle By Wire,,{},{},{}
+0x0A1B74,Core: 16-bit max(a b) helper,Throttle By Wire,,{},{},{}
+0x0A1BA0,Core: signed max(a b) helper,Throttle By Wire,,{},{},{}
+0x0A1BF6,Core: 16-bit min(a b) helper,Throttle By Wire,,{},{},{}
+0x0A1C02,Core: 16-bit min/clamp-high helper,Throttle By Wire,,{},{},{}
 0x0A1C86,lower-bound clamp (injector base time),,,{},{},{}
-0x0A1CAC,,HO2 / Closed Loop,,{},{},{}
+0x0A1CAC,Core: signed 3-arg clamp helper,HO2 / Closed Loop,,{},{},{}
 0x0A1CC2,clamp helper,Throttle By Wire,,{},{},{}
-0x0A1CD2,,Throttle By Wire,,{},{},{}
-0x0A1CF6,,Throttle By Wire,,{},{},{}
+0x0A1CD2,Core: 8-bit saturating add (clamp 0xFF),Throttle By Wire,,{},{},{}
+0x0A1CF6,Core: 16-bit saturating add (clamp 0xFFFF),Throttle By Wire,,{},{},{}
 0x0A1F60,bilinear interpolation helper,,,{},{},{}
 0x0A1F9E,bilinear interpolation helper,,,{},{},{}
 0x0A1FCA,map interpolation (1D descriptor reader),Throttle By Wire,,{},{},{}
 0x0A201E,map interpolation (2D descriptor reader),Throttle By Wire,,{},{},{}
-0x0A2344,,HO2 / Closed Loop,,{},{},{}
+0x0A2344,Core: map lookup dispatcher (descriptor type-flag select; 3rd interpolator),HO2 / Closed Loop,,{},{},{}
 0x0A25CA,,,,{},{},{}
 0x0A26DA,,,,{},{},{}
 0x0A26E4,,,,{},{},{}
@@ -2082,7 +2082,7 @@ address,curated,trace_c,func_index,map_votes,autodef_votes,xref_votes
 0x0B3E38,,,,{},{},{}
 0x0B3F0C,,,,{},{},{}
 0x0B3F90,,,,{},{},{}
-0x0B4108,,,,{},{},{'Exhaust Control Valve (EXCV)': 1}
+0x0B4108,EXCV: precondition check (enable 0x172F32; flag 0xFEBF6499; returns bool),,,{},{},{'Exhaust Control Valve (EXCV)': 1}
 0x0B425A,,,,{},{},{}
 0x0B4364,,,,{},{},{}
 0x0B4428,,,,{},{},{}
