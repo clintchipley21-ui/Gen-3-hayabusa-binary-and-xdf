@@ -396,7 +396,7 @@ STOCK (5JCZSJ10): 128 raw (raw 128 / 0x80). ADDRESS 0x1543AA, 16-bit."
 stock (5JCZSJ10 values),0x1543B2,constant,Cruise Control :: FUN_2D96C parameter #6,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Read by FUN_2D96C (cruise control). Coefficient in the cruise control-term computation (uses 0xFEF009F2 / 0xFEF00A58 / 0xFEF00A00). Leave stock.
 
 STOCK (5JCZSJ10): 1280 raw (raw 1280 / 0x500). ADDRESS 0x1543B2, 16-bit."
-stock (5JCZSJ10 values),0x1543AC,constant,Cruise Control :: FUN_2DAC8 parameter #1,Cruise & Idle,"TRACED (v9.3, confidence LOW): Read by FUN_2DAC8; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1543AC,constant,Cruise Control :: FUN_2DAC8 parameter #1,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Read by FUN_2DAC8 (cruise control). Coefficient in the cruise computation (0xFEF009F2 / 0xFEF00A00). Leave stock.
 
 STOCK (5JCZSJ10): 384 raw (raw 384 / 0x180). ADDRESS 0x1543AC, 16-bit."
 stock (5JCZSJ10 values),0x1543B4,constant,Cruise Control :: FUN_2DB2A clamp/limit value #1,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Used as a limit or operand inside a saturating calculation.
@@ -407,7 +407,7 @@ stock (5JCZSJ10 values),0x1543B6,constant,Cruise Control :: FUN_2DB8E threshold 
 CODE FUN_2DB8E: if (cVar3 == '\x0e') { cVar7 = (uVar4 < uVar1) * '\v' + cVar7 * (uVar4 >= uVar1)
 
 STOCK (5JCZSJ10): 256 raw (raw 256 / 0x100). ADDRESS 0x1543B6, 16-bit."
-stock (5JCZSJ10 values),0x1543B8,constant,Cruise Control :: FUN_2DC0A parameter #1,Cruise & Idle,"TRACED (v9.3, confidence LOW): Read by FUN_2DC0A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1543B8,constant,Cruise Control :: FUN_2DC0A parameter #1,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Read by FUN_2DC0A (cruise control). Coefficient in the cruise computation (0xFEF009F2 / 0xFEF00A00). Leave stock.
 
 STOCK (5JCZSJ10): 384 raw (raw 384 / 0x180). ADDRESS 0x1543B8, 16-bit."
 stock (5JCZSJ10 values),0x1543BA,constant,Cruise Control :: FUN_2DC60 clamp/limit value #1,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Used as a limit or operand inside a saturating calculation.
@@ -522,7 +522,7 @@ stock (5JCZSJ10 values),0x1543EA,constant,Cruise Control :: FUN_2E8D2 clamp/limi
 CODE FUN_2E8D2: uVar1 = FUN_ram_000919c2(DAT_ram_001543ea + uVar4,0xffff)
 
 STOCK (5JCZSJ10): 640 raw (raw 640 / 0x280). ADDRESS 0x1543EA, 16-bit."
-stock (5JCZSJ10 values),0x1543F0,constant,Cruise Control :: FUN_2E946 parameter #1,Cruise & Idle,"TRACED (v9.3, confidence LOW): Read by FUN_2E946; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1543F0,constant,Cruise Control :: FUN_2E946 parameter #1,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Read by FUN_2E946 (cruise control). Coefficient/offset in the cruise computation (0xFEF00A00 / 0xFEF00A78). Leave stock.
 
 STOCK (5JCZSJ10): 1536 raw (raw 1536 / 0x600). ADDRESS 0x1543F0, 16-bit."
 stock (5JCZSJ10 values),0x1543F2,constant,Cruise Control :: FUN_2E946 threshold vs fef00a78 #2,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef00a78, whose meaning is not identified yet (written by FUN_2E946 (expr)).
@@ -1053,7 +1053,7 @@ stock (5JCZSJ10 values),0x18C4D5,constant,Idle Control :: FUN_52B5E debounce/tim
 CODE FUN_52B5E: } else { if (DAT_ram_0018c4d5 <= DAT_ram_fef01698) { uVar2 = FUN_ram_00091aca(uVar3,DAT_ram_0018c4be)
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18C4D5, 8-bit."
-stock (5JCZSJ10 values),0x18C4BE,constant,Idle Control :: FUN_52B5E parameter #1,Cruise & Idle,"TRACED (v9.3, confidence LOW): Read by FUN_52B5E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18C4BE,constant,Idle Control :: FUN_52B5E parameter #1,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Read by FUN_52B5E (idle control). Parameter in the idle-control computation (flags 0xFEF01699). Leave stock.
 
 STOCK (5JCZSJ10): 16 raw (raw 16 / 0x10). ADDRESS 0x18C4BE, 16-bit."
 stock (5JCZSJ10 values),0x18C47A,constant,Idle Control :: FUN_52EE4 grip threshold #1,Cruise & Idle,"TRACED (v9.3, confidence HIGH): Compared with fef025ec = Grip (accelerator) position (meaning verified from the code that writes it).
@@ -1278,7 +1278,7 @@ stock (5JCZSJ10 values),0x18C48A,constant,Idle Control :: Idle Ignition Control 
 CODE FUN_5368E: if ((DAT_ram_fef08375 & 0x10) == 0) { DAT_ram_fef016fa = FUN_ram_00091a82(DAT_ram_f
 
 STOCK (5JCZSJ10): 524 raw (raw 524 / 0x20C). ADDRESS 0x18C48A, 16-bit."
-stock (5JCZSJ10 values),0x18C4B4,constant,Idle Control :: Idle Ignition Control Parameter parameter #15,Cruise & Idle,"TRACED (v9.3, confidence LOW): Read by FUN_54094; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18C4B4,constant,Idle Control :: Idle Ignition Control Parameter parameter #15,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Read by FUN_54094 (idle ignition control). Threshold in the idle ignition-timing control (0xFEF02598). Leave stock.
 
 STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x18C4B4, 16-bit."
 stock (5JCZSJ10 values),0x18C49A,constant,Idle Control :: Idle Ignition Control Parameter parameter #7,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Read by FUN_53538 (idle ignition control). Coefficient in the idle ignition-timing computation. Leave stock.
@@ -1371,7 +1371,7 @@ stock (5JCZSJ10 values),0x18263E,constant,Idle Control :: Idle Speed Control Par
 CODE FUN_4C2DA: } if ((uVar1 < uVar5) && (uVar6 < DAT_ram_00182640)) { if ((uVar6 < DAT_ram_0018263a) && (uVar7 < DAT_ram_0018263c)) { DAT_ram_fef01348 = DA
 
 STOCK (5JCZSJ10): 5000 RPM (raw 12800 / 0x3200). ADDRESS 0x18263E, 16-bit."
-stock (5JCZSJ10 values),0x18270A,constant,Idle Control :: Idle Speed Control Parameter gear mask #9,Cruise & Idle,"TRACED (v9.3, confidence LOW): Read by FUN_4C2DA; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18270A,constant,Idle Control :: Idle Speed Control Parameter gear mask #9,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4C2DA (idle speed control). Coefficient in the idle-speed control computation. Leave stock.
 
 STOCK (5JCZSJ10): 1 gear bit (raw 1 / 0x1). ADDRESS 0x18270A, 8-bit."
 stock (5JCZSJ10 values),0x18264E,constant,Idle Control :: Idle Speed Control Parameter threshold (computed input) #7,Cruise & Idle,"TRACED (v9.3, confidence MEDIUM): Compared with a value computed inside the function (not a single RAM variable). The displayed unit was inferred earlier and is NOT confirmed by this trace.
@@ -6275,7 +6275,7 @@ stock (5JCZSJ10 values),0x1825F0,constant,Deceleration Fuel Cut :: FUN_4B12E cla
 CODE FUN_4B12E: if (iVar2 == 1) { uVar1 = FUN_ram_00091a82((((&DAT_ram_fef011a0)[param_1] - 0x8000) * uVar3) / 0x100 + (((&DAT_ram_fef011a4)[param_1] - 0x80
 
 STOCK (5JCZSJ10): 64 raw (raw 64 / 0x40). ADDRESS 0x1825F0, 16-bit."
-stock (5JCZSJ10 values),0x18269A,constant,Deceleration Fuel Cut :: FUN_4B1EE parameter #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_4B1EE; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18269A,constant,Deceleration Fuel Cut :: FUN_4B1EE parameter #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4B1EE (decel fuel cut). Threshold selected by state param_1 in the decel-fuel-cut logic. Leave stock.
 
 STOCK (5JCZSJ10): 32 raw (raw 32 / 0x20). ADDRESS 0x18269A, 8-bit."
 stock (5JCZSJ10 values),0x18269B,constant,Deceleration Fuel Cut :: FUN_4B1EE value written to fef012c3 #2,Fuel,"TRACED (v9.3, confidence HIGH): Written directly into RAM fef012c3 (initial, fallback or target value). Writer of fef012c3: FUN_4B1EE (expr).
@@ -6294,14 +6294,14 @@ stock (5JCZSJ10 values),0x18269D,constant,Deceleration Fuel Cut :: FUN_4B2E4 fil
 CODE FUN_4B2E4: FUN_ram_00091826(&uStack_a,(-iVar1 & 0xffU) << 8,param_1)
 
 STOCK (5JCZSJ10): 12 raw (raw 12 / 0xC). ADDRESS 0x18269D, 8-bit."
-stock (5JCZSJ10 values),0x18269C,constant,Deceleration Fuel Cut :: FUN_4B2E4 parameter #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_4B2E4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18269C,constant,Deceleration Fuel Cut :: FUN_4B2E4 parameter #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4B2E4 (decel fuel cut). Threshold selected by state param_2 (gated by 0xFEF012C8 > 99). Leave stock.
 
 STOCK (5JCZSJ10): 44 raw (raw 44 / 0x2C). ADDRESS 0x18269C, 8-bit."
 stock (5JCZSJ10 values),0x18250A,constant,Deceleration Fuel Cut :: FUN_4B3AA factor in fef012c5 #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Used in the expression that computes RAM fef012c5 (gain, offset or per-case value).
 CODE FUN_4B3AA: if (uVar1 < uVar3) { DAT_ram_fef012c5 = (DAT_ram_fef012bc >> 8)
 
 STOCK (5JCZSJ10): 1022 raw (raw 1022 / 0x3FE). ADDRESS 0x18250A, 16-bit."
-stock (5JCZSJ10 values),0x182699,constant,Deceleration Fuel Cut :: FUN_4B46E parameter #2,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_4B46E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x182699,constant,Deceleration Fuel Cut :: FUN_4B46E parameter #2,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4B46E (decel fuel cut). Scaling offset (relative to 32) applied to the decel-fuel-cut value 0xFEF012B4. Leave stock.
 
 STOCK (5JCZSJ10): 12 raw (raw 12 / 0xC). ADDRESS 0x182699, 8-bit."
 stock (5JCZSJ10 values),0x182504,constant,Deceleration Fuel Cut :: FUN_4B46E threshold vs fef012b8 #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef012b8, whose meaning is not identified yet (written by FUN_4B24A (expr of fef012b6,fef02602)).
@@ -6539,14 +6539,14 @@ stock (5JCZSJ10 values),0x182684,constant,Fuel :: FUN_46E26 coolant-temp thresho
 CODE FUN_46E26: if (DAT_ram_fef026bd < DAT_ram_00182684) { if (cVar2 == '\0') { ppuVar1 = &PTR_DAT_ram_00140a29_ram_00155994
 
 STOCK (5JCZSJ10): 30.0 deg C (raw 64 / 0x40). ADDRESS 0x182684, 8-bit."
-stock (5JCZSJ10 values),0x182686,constant,Fuel :: FUN_46EA0 parameter #2,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_46EA0; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x182686,constant,Fuel :: FUN_46EA0 parameter #2,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_46EA0 (fuel). Parameter in the fuel computation (map axis 0xFEF02602 / RPM 0xFEF0258E). Leave stock.
 
 STOCK (5JCZSJ10): 249 raw (raw 249 / 0xF9). ADDRESS 0x182686, 8-bit."
 stock (5JCZSJ10 values),0x182682,constant,Fuel :: FUN_46F7E clamp/limit value #2,Fuel,"TRACED (v9.3, confidence MEDIUM): Used as a limit or operand inside a saturating calculation.
 CODE FUN_46F7E: if (DAT_ram_00182681 == -0x80) { iVar5 = FUN_ram_000919c2(DAT_ram_00182682 * 0xf,0xffffffff)
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x182682, 8-bit."
-stock (5JCZSJ10 values),0x182713,constant,Fuel :: FUN_4B624 gear mask #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_4B624; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x182713,constant,Fuel :: FUN_4B624 gear mask #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4B624 (fuel). Mode/gear parameter in the fuel computation (0xFEF026C2 / map axis 0xFEF02602). Leave stock.
 
 STOCK (5JCZSJ10): 2 gear bit (raw 2 / 0x2). ADDRESS 0x182713, 8-bit."
 stock (5JCZSJ10 values),0x18C4D4,constant,Fuel :: FUN_52C1E factor in fef016f4 #3,Fuel,"TRACED (v9.3, confidence MEDIUM): Used in the expression that computes RAM fef016f4 (gain, offset or per-case value).
@@ -7276,10 +7276,10 @@ stock (5JCZSJ10 values),0x1826B2,constant,HO2 / Closed Loop :: FUN_42C30 coolant
 CODE FUN_42C30: } else if ((iVar7 == 0) && (bVar4 <= bVar6)) { bVar1 = bVar6 <= bVar5
 
 STOCK (5JCZSJ10): 209.1 deg C (raw 255 / 0xFF). ADDRESS 0x1826B2, 8-bit."
-stock (5JCZSJ10 values),0x1826D1,constant,HO2 / Closed Loop :: FUN_42D56 gear mask #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_42D56; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826D1,constant,HO2 / Closed Loop :: FUN_42D56 gear mask #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_42D56 (HO2 closed loop). Mode bitmask AND-ed with 0xFEF026C2 to enable the closed-loop flag (0xFEF00F98 bit7). Leave stock unless changing which modes run closed-loop.
 
 STOCK (5JCZSJ10): 124 gear bit (raw 124 / 0x7C). ADDRESS 0x1826D1, 8-bit."
-stock (5JCZSJ10 values),0x1826D2,constant,HO2 / Closed Loop :: FUN_42D92 gear mask #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_42D92; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826D2,constant,HO2 / Closed Loop :: FUN_42D92 gear mask #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_42D92 (HO2 closed loop). Mode bitmask AND-ed with 0xFEF026C2 to enable a closed-loop flag (0xFEF00F9B bit2). Leave stock unless changing which modes run closed-loop.
 
 STOCK (5JCZSJ10): 127 gear bit (raw 127 / 0x7F). ADDRESS 0x1826D2, 8-bit."
 stock (5JCZSJ10 values),0x1825DE,constant,HO2 / Closed Loop :: FUN_42DCE factor in fef011e8 #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Used in the expression that computes RAM fef011e8 (gain, offset or per-case value).
@@ -7340,16 +7340,16 @@ COMPARED WITH: fef02604 = Throttle opening rate (TP now - TP 4 samples ago, 0x80
 
 STOCK (5JCZSJ10): 0.71 deg/4 samples (raw 33025 / 0x8101). ADDRESS 0x1825C2, 16-bit.
 CONFIDENCE: VERIFIED (v9.2) - the compared RAM variable and the unit were checked against the code."
-stock (5JCZSJ10 values),0x1825EC,constant,HO2 / Closed Loop :: FUN_43F4E RPM threshold #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_43F4E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock. The displayed unit was inferred earlier and is NOT confirmed by this trace.
+stock (5JCZSJ10 values),0x1825EC,constant,HO2 / Closed Loop :: FUN_43F4E RPM threshold #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_43F4E (HO2 closed loop). RPM threshold/default for the closed-loop enable (engine RPM 0xFEF0258E). Leave stock.
 
 STOCK (5JCZSJ10): 5 RPM (raw 13 / 0xD). ADDRESS 0x1825EC, 16-bit."
-stock (5JCZSJ10 values),0x1825EE,constant,HO2 / Closed Loop :: FUN_43FA4 RPM threshold #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_43FA4; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock. The displayed unit was inferred earlier and is NOT confirmed by this trace.
+stock (5JCZSJ10 values),0x1825EE,constant,HO2 / Closed Loop :: FUN_43FA4 RPM threshold #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_43FA4 (HO2 closed loop). RPM threshold/default for the closed-loop enable (engine RPM 0xFEF0258E). Leave stock.
 
 STOCK (5JCZSJ10): 5 RPM (raw 13 / 0xD). ADDRESS 0x1825EE, 16-bit."
-stock (5JCZSJ10 values),0x1826D5,constant,HO2 / Closed Loop :: FUN_4402A parameter #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_4402A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826D5,constant,HO2 / Closed Loop :: FUN_4402A parameter #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4402A (HO2 closed loop). Parameter used when closed-loop is active (0x1826D4 == 0x80). Leave stock.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1826D5, 8-bit."
-stock (5JCZSJ10 values),0x1826D6,constant,HO2 / Closed Loop :: FUN_440CA parameter #1,Fuel,"TRACED (v9.3, confidence LOW): Read by FUN_440CA; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826D6,constant,HO2 / Closed Loop :: FUN_440CA parameter #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_440CA (HO2 closed loop). Parameter used when closed-loop is active (0x1826D4 == 0x80). Leave stock.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x1826D6, 8-bit."
 stock (5JCZSJ10 values),0x1825E0,constant,HO2 / Closed Loop :: FUN_444F8 parameter #1,Fuel,"TRACED (v9.3, confidence MEDIUM): Read by FUN_444F8 (HO2 closed loop). Constant in the closed-loop fuel computation. Leave stock.
@@ -9322,7 +9322,7 @@ stock (5JCZSJ10 values),0x18B724,constant,Ignition :: Dwell / Coil Control facto
 CODE FUN_4F408: DAT_ram_fef0155a = FUN_ram_000919c2(DAT_ram_fef01558 * DAT_ram_0018b724 >> 7,0xffff
 
 STOCK (5JCZSJ10): 96 raw (raw 96 / 0x60). ADDRESS 0x18B724, 8-bit."
-stock (5JCZSJ10 values),0x18B728,constant,Ignition :: Dwell / Coil Control parameter #10,Ignition,"TRACED (v9.3, confidence LOW): Read by FUN_4F180; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B728,constant,Ignition :: Dwell / Coil Control parameter #10,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4F180 (ignition dwell/coil). Parameter in the dwell/coil-control computation. Leave stock.
 
 STOCK (5JCZSJ10): 8 raw (raw 8 / 0x8). ADDRESS 0x18B728, 8-bit."
 stock (5JCZSJ10 values),0x18B71F,constant,Ignition :: Dwell / Coil Control parameter #2,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4F2B8 (ignition dwell/coil). Dwell/coil control parameter gated by an RPM threshold (0xFEF0258E>>8). Leave stock.
@@ -9394,13 +9394,13 @@ stock (5JCZSJ10 values),0x1826E6,constant,Ignition :: FUN_4B7C0 threshold (compu
 CODE FUN_4B7C0: FUN_ram_0004b752(uVar3 <= uVar4 && bVar1 < bVar2)
 
 STOCK (5JCZSJ10): -9.4 deg C (raw 22 / 0x16). ADDRESS 0x1826E6, 8-bit."
-stock (5JCZSJ10 values),0x18B7AE,constant,Ignition :: FUN_4E73A parameter #1,Ignition,"TRACED (v9.3, confidence LOW): Read by FUN_4E73A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7AE,constant,Ignition :: FUN_4E73A parameter #1,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4E73A (ignition). Scaling parameter in an ignition computation (0xFEF014BE). Leave stock.
 
 STOCK (5JCZSJ10): 5 raw (raw 5 / 0x5). ADDRESS 0x18B7AE, 8-bit."
-stock (5JCZSJ10 values),0x18B7AF,constant,Ignition :: FUN_4E860 parameter #1,Ignition,"TRACED (v9.3, confidence LOW): Read by FUN_4E860; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7AF,constant,Ignition :: FUN_4E860 parameter #1,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4E860 (ignition). Scaling parameter in an ignition computation (0xFEF014DD). Leave stock.
 
 STOCK (5JCZSJ10): 20 raw (raw 20 / 0x14). ADDRESS 0x18B7AF, 8-bit."
-stock (5JCZSJ10 values),0x18B7AD,constant,Ignition :: FUN_4E8EE gear mask #1,Ignition,"TRACED (v9.3, confidence LOW): Read by FUN_4E8EE; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7AD,constant,Ignition :: FUN_4E8EE gear mask #1,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4E8EE (ignition). Mode bitmask AND-ed with 0xFEF026C2 to enable/disable an ignition feature (0xFEF014D4 bit0). Leave stock unless changing which modes enable it.
 
 STOCK (5JCZSJ10): 126 gear bit (raw 126 / 0x7E). ADDRESS 0x18B7AD, 8-bit."
 stock (5JCZSJ10 values),0x18B7B3,constant,Ignition :: FUN_4EF36 factor in fef014d7 #2,Ignition,"TRACED (v9.3, confidence MEDIUM): Used in the expression that computes RAM fef014d7 (gain, offset or per-case value).
@@ -9491,7 +9491,7 @@ stock (5JCZSJ10 values),0x18B781,constant,Ignition :: FUN_50306 threshold vs fef
 CODE FUN_50306: if (DAT_ram_0018b781 <= DAT_ram_fef015d4) { bVar9 = 0
 
 STOCK (5JCZSJ10): 80 raw (raw 80 / 0x50). ADDRESS 0x18B781, 8-bit."
-stock (5JCZSJ10 values),0x18B788,constant,Ignition :: FUN_50766 parameter #1,Ignition,"TRACED (v9.3, confidence LOW): Read by FUN_50766; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B788,constant,Ignition :: FUN_50766 parameter #1,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_50766 (ignition). Rate-limit/ramp step applied to 0xFEF0157C. Leave stock.
 
 STOCK (5JCZSJ10): 6 raw (raw 6 / 0x6). ADDRESS 0x18B788, 8-bit."
 stock (5JCZSJ10 values),0x18B76F,constant,Ignition :: FUN_51104 coolant-temp threshold #1,Ignition,"TRACED (v9.3, confidence HIGH): Compared with fef026bd = Coolant temperature (ECT) (meaning verified from the code that writes it).
@@ -9546,7 +9546,7 @@ stock (5JCZSJ10 values),0x18B736,constant,Ignition :: FUN_51604 clamp/limit valu
 CODE FUN_51604: } cVar2 = FUN_ram_00091954(DAT_ram_fef0156a - uVar3,0)
 
 STOCK (5JCZSJ10): 9 raw (raw 9 / 0x9). ADDRESS 0x18B736, 8-bit."
-stock (5JCZSJ10 values),0x18B734,constant,Ignition :: FUN_51604 parameter #2,Ignition,"TRACED (v9.3, confidence LOW): Read by FUN_51604; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B734,constant,Ignition :: FUN_51604 parameter #2,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_51604 (ignition). State-selected ignition parameter (flags 0xFEF01650 / 0xFEF01651). Leave stock.
 
 STOCK (5JCZSJ10): 9 raw (raw 9 / 0x9). ADDRESS 0x18B734, 8-bit."
 stock (5JCZSJ10 values),0x18B72E,constant,Ignition :: FUN_517B4 threshold (computed input) #1,Ignition,"TRACED (v9.3, confidence MEDIUM): Compared with a value computed inside the function (not a single RAM variable).
@@ -9571,7 +9571,7 @@ stock (5JCZSJ10 values),0x18B759,constant,Ignition :: FUN_51B8E coolant-temp thr
 CODE FUN_51B8E: if ((iVar3 == 1) || (cVar2 = (DAT_ram_0018b759 <= bVar1) + (DAT_ram_fef01687 & 1) * (DAT_ram_0018b759 > bVar1), bVar1 < DAT_ram_0018b758)) {
 
 STOCK (5JCZSJ10): 45.0 deg C (raw 80 / 0x50). ADDRESS 0x18B759, 8-bit."
-stock (5JCZSJ10 values),0x18B75A,constant,Ignition :: FUN_51C8C gear mask #1,Ignition,"TRACED (v9.3, confidence LOW): Read by FUN_51C8C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B75A,constant,Ignition :: FUN_51C8C gear mask #1,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_51C8C (ignition). Mode bitmask AND-ed with 0xFEF026C2 to enable/disable an ignition feature (0xFEF01687 bit3). Leave stock unless changing which modes enable it.
 
 STOCK (5JCZSJ10): 126 gear bit (raw 126 / 0x7E). ADDRESS 0x18B75A, 8-bit."
 stock (5JCZSJ10 values),0x18B74B,constant,Ignition :: FUN_51F14 debounce/timer count #1,Ignition,"TRACED (v9.3, confidence HIGH): Compared with fef01680, a counter the code steps by 1 each cycle, so this is a cycle count (debounce/delay), not a sensor value.
@@ -9853,7 +9853,7 @@ stock (5JCZSJ10 values),0x18B6B0,constant,Ignition :: Ignition Aux State Logic t
 CODE FUN_4EB0A: if ((DAT_ram_fef014c4 < DAT_ram_0018b6b0) || (DAT_ram_0018b6ae < DAT_ram_fef014c4)) { DAT_ram_fef014d6 = DAT_ram_fef014d6 & 0xef
 
 STOCK (5JCZSJ10): 32973 raw (raw 32973 / 0x80CD). ADDRESS 0x18B6B0, 16-bit."
-stock (5JCZSJ10 values),0x15004D,constant,Ignition :: Ignition Gear/Mode Select parameter #2,Ignition,"TRACED (v9.3, confidence LOW): Read by FUN_51A90; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x15004D,constant,Ignition :: Ignition Gear/Mode Select parameter #2,Ignition,"TRACED (v9.3, confidence MEDIUM): Read by FUN_51A90 (ignition gear/mode select). Configuration byte for the ignition gear/mode selector. Leave stock.
 
 STOCK (5JCZSJ10): 16 raw (raw 16 / 0x10). ADDRESS 0x15004D, 8-bit."
 stock (5JCZSJ10 values),0x15004C,constant,Ignition :: Ignition Gear/Mode Select table element #1,Ignition,"TRACED (v9.3, confidence MEDIUM): Part of a table the code reads by index.
@@ -11028,10 +11028,10 @@ stock (5JCZSJ10 values),0x154441,constant,Launch Control :: FUN_2BE96 debounce/t
 CODE FUN_2BE96: if ((bVar2 == true) && (((DAT_ram_fef009c5 & 1) == 0 || ((DAT_ram_fef028c1 & 1) == 1)))) { if (DAT_ram_00154441 <= DAT_ram_fef009c4) { bVar2
 
 STOCK (5JCZSJ10): 15 raw (raw 15 / 0xF). ADDRESS 0x154441, 8-bit."
-stock (5JCZSJ10 values),0x1826DF,constant,Launch Control :: FUN_4B91C parameter #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_4B91C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1826DF,constant,Launch Control :: FUN_4B91C parameter #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_4B91C (launch control). Per-level launch parameter (param_1 selects level 0-3). Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1826DF, 8-bit."
-stock (5JCZSJ10 values),0x18EF6A,constant,Launch Control :: FUN_73A3E temperature threshold #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_73A3E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock. The displayed unit was inferred earlier and is NOT confirmed by this trace.
+stock (5JCZSJ10 values),0x18EF6A,constant,Launch Control :: FUN_73A3E temperature threshold #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_73A3E (launch control). Temperature threshold (raw x256) gating launch (0xFEF026C3 / 0xFEF026C5). Leave stock.
 
 STOCK (5JCZSJ10): 30.0 deg C (raw 64 / 0x40). ADDRESS 0x18EF6A, 16-bit."
 stock (5JCZSJ10 values),0x18EF66,constant,Launch Control :: FUN_73B00 threshold vs fef024dc #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Compared with RAM fef024dc, whose meaning is not identified yet (written by FUN_73AC4 (expr of fef0258c,fef0258e)).
@@ -11789,7 +11789,7 @@ stock (5JCZSJ10 values),0x18DA2A,constant,Quickshifter :: FUN_6A424 threshold vs
 CODE FUN_6A424: if ((iVar4 == 1) && (uVar5 <= uVar7)) { bVar8 = uVar7 < uVar3
 
 STOCK (5JCZSJ10): 250 raw (raw 250 / 0xFA). ADDRESS 0x18DA2A, 16-bit."
-stock (5JCZSJ10 values),0x18DAF0,constant,Quickshifter :: FUN_6A554 parameter #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence LOW): Read by FUN_6A554; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DAF0,constant,Quickshifter :: FUN_6A554 parameter #1,"Limiters, Launch & Shift","TRACED (v9.3, confidence MEDIUM): Read by FUN_6A554 (quickshifter). Per-gear parameter (gear 0xFEF0208F selects a bit). Leave stock.
 
 STOCK (5JCZSJ10): 28 raw (raw 28 / 0x1C). ADDRESS 0x18DAF0, 16-bit."
 stock (5JCZSJ10 values),0x18DADE,constant,Quickshifter :: FUN_6A616 speed threshold #2,"Limiters, Launch & Shift","TRACED (v9.3, confidence HIGH): Compared with fef0263c = Rear wheel speed (averaged) (meaning verified from the code that writes it).
@@ -16551,7 +16551,7 @@ stock (5JCZSJ10 values),0x18F07A,constant,Other ETV Maps :: FUN_79F6A debounce/t
 CODE FUN_79F6A: if (((((iVar6 == 0) && (iVar6 = FUN_ram_00036a0e(), iVar6 == 0)) && (iVar6 = FUN_ram_0007a86e(), iVar6 == 1)) && ((DAT_ram_fef02634 == 0 && 
 
 STOCK (5JCZSJ10): 1000 raw (raw 1000 / 0x3E8). ADDRESS 0x18F07A, 16-bit."
-stock (5JCZSJ10 values),0x18F17C,constant,Other ETV Maps :: FUN_79F6A parameter #3,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_79F6A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18F17C,constant,Other ETV Maps :: FUN_79F6A parameter #3,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_79F6A (ETV). Parameter in an ETV computation. Leave stock.
 
 STOCK (5JCZSJ10): 1 raw (raw 1 / 0x1). ADDRESS 0x18F17C, 8-bit."
 stock (5JCZSJ10 values),0x18F07C,constant,Other ETV Maps :: FUN_79F6A threshold (computed input) #2,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with a value computed inside the function (not a single RAM variable).
@@ -16785,7 +16785,7 @@ stock (5JCZSJ10 values),0x18F133,constant,Ride Mode C | Field 6 - likely engine-
 stock (5JCZSJ10 values),0x18F134,constant,Ride Mode C | Field 7 (unconfirmed),Throttle & Ride Modes,"Factory preset for ride mode C, loaded by FUN_6D57A into the active-mode settings (PW -> 0xFEF026D2, TC -> 0xFEF026D4, field 3 -> 0xFEF026D5, field 4 -> 0xFEF026D6, LF -> 0xFEF026D7, field 6 -> 0xFEF026D8). Modes U1-U3 take these values from the rider settings in RAM instead. Stock A = 1,1,0,0,1,1,0; B = 2,5,0,0,5,1,0; C = 3,10,0,0,10,2,0. PW and TC/LF roles confirmed by which code reads them; fields 3/4/6/7 not yet traced."
 stock (5JCZSJ10 values),0x18F12E,constant,Ride Mode C | Power mode (PW 1-3),Throttle & Ride Modes,"Factory preset for ride mode C, loaded by FUN_6D57A into the active-mode settings (PW -> 0xFEF026D2, TC -> 0xFEF026D4, field 3 -> 0xFEF026D5, field 4 -> 0xFEF026D6, LF -> 0xFEF026D7, field 6 -> 0xFEF026D8). Modes U1-U3 take these values from the rider settings in RAM instead. Stock A = 1,1,0,0,1,1,0; B = 2,5,0,0,5,1,0; C = 3,10,0,0,10,2,0. PW and TC/LF roles confirmed by which code reads them; fields 3/4/6/7 not yet traced."
 stock (5JCZSJ10 values),0x18F12F,constant,Ride Mode C | TC level (1-10),Throttle & Ride Modes,"Factory preset for ride mode C, loaded by FUN_6D57A into the active-mode settings (PW -> 0xFEF026D2, TC -> 0xFEF026D4, field 3 -> 0xFEF026D5, field 4 -> 0xFEF026D6, LF -> 0xFEF026D7, field 6 -> 0xFEF026D8). Modes U1-U3 take these values from the rider settings in RAM instead. Stock A = 1,1,0,0,1,1,0; B = 2,5,0,0,5,1,0; C = 3,10,0,0,10,2,0. PW and TC/LF roles confirmed by which code reads them; fields 3/4/6/7 not yet traced."
-stock (5JCZSJ10 values),0x18B789,constant,Ride Mode Presets :: FUN_507DE parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_507DE; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B789,constant,Ride Mode Presets :: FUN_507DE parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_507DE (ride-mode). Rate-limit/ramp step applied to 0xFEF01574. Leave stock.
 
 STOCK (5JCZSJ10): 3 raw (raw 3 / 0x3). ADDRESS 0x18B789, 8-bit."
 stock (5JCZSJ10 values),0x18B674,constant,Ride Mode Presets :: FUN_509A2 value written to fef015b4 #2,Throttle & Ride Modes,"TRACED (v9.3, confidence HIGH): Written directly into RAM fef015b4 (initial, fallback or target value). Writer of fef015b4: FUN_509A2 (expr).
@@ -16800,14 +16800,14 @@ stock (5JCZSJ10 values),0x18B676,constant,Ride Mode Presets :: FUN_509A2 value w
 CODE FUN_509A2: DAT_ram_fef015b6 = DAT_ram_0018b676
 
 STOCK (5JCZSJ10): 26880 raw (raw 26880 / 0x6900). ADDRESS 0x18B676, 16-bit."
-stock (5JCZSJ10 values),0x18B67A,constant,Ride Mode Presets :: FUN_50ACA RPM threshold #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_50ACA; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock. The displayed unit was inferred earlier and is NOT confirmed by this trace.
+stock (5JCZSJ10 values),0x18B67A,constant,Ride Mode Presets :: FUN_50ACA RPM threshold #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_50ACA (ride-mode). RPM-scaled parameter (engine RPM 0xFEF0258C). Leave stock.
 
 STOCK (5JCZSJ10): 300 RPM (raw 768 / 0x300). ADDRESS 0x18B67A, 16-bit."
 stock (5JCZSJ10 values),0x18B785,constant,Ride Mode Presets :: FUN_50BA2 threshold (computed input) #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with a value computed inside the function (not a single RAM variable).
 CODE FUN_50BA2: } if (((cVar1 == -0x80) && (-1 < (uVar7 << 0x1b))) && (bVar9 == 1)) { if (cVar2 == -0x80) { if (uVar8 != 0) { for (uVar3 = 0
 
 STOCK (5JCZSJ10): 26 raw (raw 26 / 0x1A). ADDRESS 0x18B785, 8-bit."
-stock (5JCZSJ10 values),0x18DB12,constant,Ride Mode Presets :: FUN_6A82A parameter #3,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6A82A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DB12,constant,Ride Mode Presets :: FUN_6A82A parameter #3,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6A82A (ride-mode). Parameter selected by ride-mode flags 0xFEF02207. Leave stock.
 
 STOCK (5JCZSJ10): 3276 raw (raw 3276 / 0xCCC). ADDRESS 0x18DB12, 16-bit."
 stock (5JCZSJ10 values),0x18DB0E,constant,Ride Mode Presets :: FUN_6A82A threshold vs fef02202 #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef02202, whose meaning is not identified yet (written by FUN_6A82A (expr)).
@@ -16862,7 +16862,7 @@ stock (5JCZSJ10 values),0x18DBB0,constant,Ride Mode Presets :: FUN_6ABC6 thresho
 CODE FUN_6ABC6: if (cVar4 == '\0') { uVar6 = 0
 
 STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x18DBB0, 8-bit."
-stock (5JCZSJ10 values),0x18DAF8,constant,Ride Mode Presets :: FUN_6AD3C parameter #4,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6AD3C; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DAF8,constant,Ride Mode Presets :: FUN_6AD3C parameter #4,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6AD3C (ride-mode). Parameter in the ride-mode computation (0xFEF025D2). Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x18DAF8, 16-bit."
 stock (5JCZSJ10 values),0x18DAF2,constant,Ride Mode Presets :: FUN_6AD3C threshold vs fef02204 #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef02204, whose meaning is not identified yet (written by FUN_6AD3C (expr)).
@@ -16893,10 +16893,10 @@ stock (5JCZSJ10 values),0x18DB26,constant,Ride Mode Presets :: FUN_6AF48 RPM thr
 CODE FUN_6AF48: if (DAT_ram_0018db26 < DAT_ram_fef0258c) { DAT_ram_fef0220c = DAT_ram_fef0220c | 1
 
 STOCK (5JCZSJ10): 1000 RPM (raw 2560 / 0xA00). ADDRESS 0x18DB26, 16-bit."
-stock (5JCZSJ10 values),0x18DBCC,constant,Ride Mode Presets :: FUN_6AF66 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6AF66; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DBCC,constant,Ride Mode Presets :: FUN_6AF66 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6AF66 (ride-mode). Threshold (raw x256) compared against 0xFEF02674 to trigger a ride-mode action (flag 0xFEF0220C bit0). Leave stock.
 
 STOCK (5JCZSJ10): 49 raw (raw 49 / 0x31). ADDRESS 0x18DBCC, 8-bit."
-stock (5JCZSJ10 values),0x18DBCE,constant,Ride Mode Presets :: FUN_6AFA2 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6AFA2; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DBCE,constant,Ride Mode Presets :: FUN_6AFA2 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6AFA2 (ride-mode). Threshold (raw x256) compared against 0xFEF02674 to trigger a ride-mode action (flag 0xFEF0220C bit1). Leave stock.
 
 STOCK (5JCZSJ10): 29 raw (raw 29 / 0x1D). ADDRESS 0x18DBCE, 8-bit."
 stock (5JCZSJ10 values),0x18DBCD,constant,Ride Mode Presets :: FUN_6AFFA threshold vs fef0220d #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef0220d, whose meaning is not identified yet (written by FUN_6AFFA (expr)).
@@ -16943,7 +16943,7 @@ stock (5JCZSJ10 values),0x18DBCA,constant,Ride Mode Presets :: FUN_6B352 thresho
 CODE FUN_6B352: } if (iVar7 == 1) { bVar12 = DAT_ram_fef0222c < bVar3
 
 STOCK (5JCZSJ10): 60 raw (raw 60 / 0x3C). ADDRESS 0x18DBCA, 8-bit."
-stock (5JCZSJ10 values),0x18DB1A,constant,Ride Mode Presets :: FUN_6B51A parameter #2,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B51A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DB1A,constant,Ride Mode Presets :: FUN_6B51A parameter #2,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B51A (ride-mode). Parameter in the ride-mode computation. Leave stock.
 
 STOCK (5JCZSJ10): 4 raw (raw 4 / 0x4). ADDRESS 0x18DB1A, 16-bit."
 stock (5JCZSJ10 values),0x18DB18,constant,Ride Mode Presets :: FUN_6B51A raw-ADC threshold #1,Throttle & Ride Modes,"TRACED (v9.3, confidence HIGH): Compared with fef02668 = copy of ADC ch33 raw (unidentified sensor) (meaning verified from the code that writes it).
@@ -16970,7 +16970,7 @@ stock (5JCZSJ10 values),0x18DBBD,constant,Ride Mode Presets :: FUN_6B70E factor 
 CODE FUN_6B70E: } if (uVar4 < uVar5) { DAT_ram_fef0221e = FUN_ram_00091a92(uVar4,DAT_ram_0018dbbd)
 
 STOCK (5JCZSJ10): 5 raw (raw 5 / 0x5). ADDRESS 0x18DBBD, 8-bit."
-stock (5JCZSJ10 values),0x18DBBF,constant,Ride Mode Presets :: FUN_6B70E parameter #4,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B70E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DBBF,constant,Ride Mode Presets :: FUN_6B70E parameter #4,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B70E (ride-mode). Parameter in a ride-mode computation (enabled by 0xFEF02233 bit5). Leave stock.
 
 STOCK (5JCZSJ10): 26 raw (raw 26 / 0x1A). ADDRESS 0x18DBBF, 8-bit."
 stock (5JCZSJ10 values),0x18DBBE,constant,Ride Mode Presets :: FUN_6B70E threshold vs fef02221 #3,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef02221, whose meaning is not identified yet (written by FUN_6B70E (expr)).
@@ -16985,14 +16985,14 @@ stock (5JCZSJ10 values),0x18DB20,constant,Ride Mode Presets :: FUN_6B8AE voltage
 CODE FUN_6B8AE: if (((DAT_ram_fef02233 & 0x40) != 0) && (iVar6 == 0)) { if ((DAT_ram_fef025a0 < DAT_ram_0018db20) && (DAT_ram_fef025a6 < DAT_ram_0018db20)) 
 
 STOCK (5JCZSJ10): 9.04 V (raw 463 / 0x1CF). ADDRESS 0x18DB20, 16-bit."
-stock (5JCZSJ10 values),0x18DBC7,constant,Ride Mode Presets :: FUN_6B9BC parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6B9BC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DBC7,constant,Ride Mode Presets :: FUN_6B9BC parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6B9BC (ride-mode). Parameter in a ride-mode computation (0xFEF02219 / 0xFEF0221A). Leave stock.
 
 STOCK (5JCZSJ10): 20 raw (raw 20 / 0x14). ADDRESS 0x18DBC7, 8-bit."
 stock (5JCZSJ10 values),0x18DBC8,constant,Ride Mode Presets :: FUN_6B9BC threshold vs fef02219 #2,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef02219, whose meaning is not identified yet (written by FUN_6B9BC (alias of fef02219)).
 CODE FUN_6B9BC: if (((DAT_ram_fef02229 == '\0') && (uVar4 = FUN_ram_00091a92(uVar4,1), uVar5 = param_1, cVar3 = cVar1, (param_2 & 0xff) < param_1 )) && (uVa
 
 STOCK (5JCZSJ10): 40 raw (raw 40 / 0x28). ADDRESS 0x18DBC8, 8-bit."
-stock (5JCZSJ10 values),0x18DBC5,constant,Ride Mode Presets :: FUN_6BA2E parameter #2,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_6BA2E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18DBC5,constant,Ride Mode Presets :: FUN_6BA2E parameter #2,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_6BA2E (ride-mode). Parameter in the ride-mode computation. Leave stock.
 
 STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x18DBC5, 8-bit."
 stock (5JCZSJ10 values),0x18DBC4,constant,Ride Mode Presets :: FUN_6BA2E value written to fef020b8 #1,Throttle & Ride Modes,"TRACED (v9.3, confidence HIGH): Written directly into RAM fef020b8 (initial, fallback or target value). Writer of fef020b8: FUN_6B1F0 (expr).
@@ -17365,7 +17365,7 @@ stock (5JCZSJ10 values),0x1AD8B2,constant,Throttle By Wire :: ETV Position Monit
 CODE FUN_7ADA0: DAT_ram_fef02a32 = FUN_ram_00091a82(((uVar1 - 0x8000) * uVar2) / 0x20 + 0x8000,DAT_ram_001ad8b2, DAT_ram_001ad8b0)
 
 STOCK (5JCZSJ10): 65535 raw (raw 65535 / 0xFFFF). ADDRESS 0x1AD8B2, 16-bit."
-stock (5JCZSJ10 values),0x1AD900,constant,Throttle By Wire :: ETV Position Monitor parameter #12,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_7ADA0; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1AD900,constant,Throttle By Wire :: ETV Position Monitor parameter #12,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7ADA0 (ETV position monitor). Threshold/count in the throttle-position monitor (0xFEF02A1A). Leave stock.
 
 STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x1AD900, 8-bit."
 stock (5JCZSJ10 values),0x1AD903,constant,Throttle By Wire :: ETV Position Monitor parameter #15,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7AE64 (ETV position monitor). Threshold/debounce byte in the throttle-position plausibility monitor (position signals 0xFEF02A1E / 0xFEF02A1A). Leave stock.
@@ -17447,7 +17447,7 @@ stock (5JCZSJ10 values),0x1AD8E6,constant,Throttle By Wire :: ETV Position-Rate 
 CODE FUN_7B1B0: DAT_ram_fef02a4c = uVar2
 
 STOCK (5JCZSJ10): 35337 raw (raw 35337 / 0x8A09). ADDRESS 0x1AD8E6, 16-bit."
-stock (5JCZSJ10 values),0x1AD8DE,constant,Throttle By Wire :: FUN_7ABE0 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_7ABE0; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1AD8DE,constant,Throttle By Wire :: FUN_7ABE0 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7ABE0 (ETV). Default/init parameter for the throttle-position registers (0xFEF02A3x). Leave stock.
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1AD8DE, 16-bit."
 stock (5JCZSJ10 values),0x1AD8AE,constant,Throttle By Wire :: FUN_7AD00 factor in fef02a28 #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Used in the expression that computes RAM fef02a28 (gain, offset or per-case value).
@@ -17494,7 +17494,7 @@ stock (5JCZSJ10 values),0x1AD8D4,constant,Throttle By Wire :: FUN_7B134 factor i
 CODE FUN_7B134: DAT_ram_fef02a34 = FUN_ram_00091a82(((DAT_ram_fef02a28 - 0x8000) * DAT_ram_001ad907) / 0x100 + ((uVar2 - uVar4) * iVar3) / 4 + 0x8000,DAT_ra
 
 STOCK (5JCZSJ10): 180.0 deg TP (raw 65535 / 0xFFFF). ADDRESS 0x1AD8D4, 16-bit."
-stock (5JCZSJ10 values),0x1AD908,constant,Throttle By Wire :: FUN_7B134 parameter #4,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_7B134; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1AD908,constant,Throttle By Wire :: FUN_7B134 parameter #4,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7B134 (ETV). Value selected by comparing 0xFEF025FE against 0xFEF02A58. Leave stock.
 
 STOCK (5JCZSJ10): 40 raw (raw 40 / 0x28). ADDRESS 0x1AD908, 8-bit."
 stock (5JCZSJ10 values),0x1AD909,constant,Throttle By Wire :: FUN_7B134 value written to fef02a5d #5,Throttle & Ride Modes,"TRACED (v9.3, confidence HIGH): Written directly into RAM fef02a5d (initial, fallback or target value). Writer of fef02a5d: FUN_7B134 (expr).
@@ -17509,7 +17509,7 @@ stock (5JCZSJ10 values),0x1AD8EA,constant,Throttle By Wire :: FUN_7B42E factor i
 CODE FUN_7B42E: DAT_ram_fef02a3c = FUN_ram_00091a82(((uVar5 - 0x8000) * (iVar4 >> 8)) / 8 + 0x8000,uVar2,uVar1)
 
 STOCK (5JCZSJ10): 65535 raw (raw 65535 / 0xFFFF). ADDRESS 0x1AD8EA, 16-bit."
-stock (5JCZSJ10 values),0x1AD8EC,constant,Throttle By Wire :: FUN_7B4E6 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_7B4E6; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1AD8EC,constant,Throttle By Wire :: FUN_7B4E6 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7B4E6 (ETV). State-selected ETV parameter. Leave stock.
 
 STOCK (5JCZSJ10): 28322 raw (raw 28322 / 0x6EA2). ADDRESS 0x1AD8EC, 16-bit."
 stock (5JCZSJ10 values),0x1AD8EE,constant,Throttle By Wire :: FUN_7B4E6 value written to fef02a24 #2,Throttle & Ride Modes,"TRACED (v9.3, confidence HIGH): Written directly into RAM fef02a24 (initial, fallback or target value). Writer of fef02a24: FUN_7B4E6 (expr).
@@ -17552,7 +17552,7 @@ stock (5JCZSJ10 values),0x1AD87E,constant,Throttle By Wire :: FUN_7BC5E debounce
 CODE FUN_7BC5E: LAB_ram_0007bd34: if (uVar2 <= DAT_ram_fef02a7c) { cVar8 = '\x04'
 
 STOCK (5JCZSJ10): 10 raw (raw 10 / 0xA). ADDRESS 0x1AD87E, 16-bit."
-stock (5JCZSJ10 values),0x1AD876,constant,Throttle By Wire :: FUN_7BC5E parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_7BC5E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1AD876,constant,Throttle By Wire :: FUN_7BC5E parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7BC5E (ETV). Parameter in the ETV computation (0xFEF02A14 / state 0xFEF02A22). Leave stock.
 
 STOCK (5JCZSJ10): 48588 raw (raw 48588 / 0xBDCC). ADDRESS 0x1AD876, 16-bit."
 stock (5JCZSJ10 values),0x1AD87C,constant,Throttle By Wire :: FUN_7BC5E threshold vs fef02a14 #4,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef02a14, whose meaning is not identified yet (written by FUN_7BC5E (expr)).
@@ -17563,7 +17563,7 @@ stock (5JCZSJ10 values),0x1AD8FC,constant,Throttle By Wire :: FUN_7BD7E debounce
 CODE FUN_7BD7E: if (((uVar2 < uVar5) || (uVar6 < uVar9)) && (DAT_ram_fef02a9f < bVar3)) goto LAB_ram_0007be76
 
 STOCK (5JCZSJ10): 13 raw (raw 13 / 0xD). ADDRESS 0x1AD8FC, 8-bit."
-stock (5JCZSJ10 values),0x1AD884,constant,Throttle By Wire :: FUN_7BD7E parameter #3,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_7BD7E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1AD884,constant,Throttle By Wire :: FUN_7BD7E parameter #3,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7BD7E (ETV). Parameter in the ETV computation (0xFEF02610 / 0xFEF02A96). Leave stock.
 
 STOCK (5JCZSJ10): 51026 raw (raw 51026 / 0xC752). ADDRESS 0x1AD884, 16-bit."
 stock (5JCZSJ10 values),0x1AD880,constant,Throttle By Wire :: FUN_7BD7E threshold (computed input) #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with a value computed inside the function (not a single RAM variable).
@@ -17578,7 +17578,7 @@ stock (5JCZSJ10 values),0x1AD882,constant,Throttle By Wire :: FUN_7BD7E threshol
 CODE FUN_7BD7E: if ((uVar10 < uVar8) || (uVar7 < uVar10)) { FUN_ram_0007b8ec(1)
 
 STOCK (5JCZSJ10): 46229 raw (raw 46229 / 0xB495). ADDRESS 0x1AD882, 16-bit."
-stock (5JCZSJ10 values),0x1AD888,constant,Throttle By Wire :: FUN_7BEAC parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_7BEAC; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1AD888,constant,Throttle By Wire :: FUN_7BEAC parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7BEAC (ETV state machine). Config/pointer used when ETV state 0xFEF02A22 == 3. Leave stock.
 
 STOCK (5JCZSJ10): 48818 raw (raw 48818 / 0xBEB2). ADDRESS 0x1AD888, 16-bit."
 stock (5JCZSJ10 values),0x1AD88E,constant,Throttle By Wire :: FUN_7BF48 debounce/timer count #2,Throttle & Ride Modes,"TRACED (v9.3, confidence HIGH): Compared with fef02a82, a counter the code steps by 1 each cycle, so this is a cycle count (debounce/delay), not a sensor value.
@@ -17673,7 +17673,7 @@ stock (5JCZSJ10 values),0x1AD858,constant,Throttle By Wire :: FUN_7CE5C threshol
 CODE FUN_7CE5C: if ((DAT_ram_fef02ae6 < DAT_ram_001ad858) && (DAT_ram_001ad85a <= (DAT_ram_fef02a0e - DAT_ram_fef02ae6))) { uVar1 = FUN_ram_00091a82(DAT_ram
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x1AD858, 16-bit."
-stock (5JCZSJ10 values),0x1AD86C,constant,Throttle By Wire :: FUN_7CEA6 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence LOW): Read by FUN_7CEA6; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x1AD86C,constant,Throttle By Wire :: FUN_7CEA6 parameter #1,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7CEA6 (ETV). Parameter in the ETV computation. Leave stock.
 
 STOCK (5JCZSJ10): 36700 raw (raw 36700 / 0x8F5C). ADDRESS 0x1AD86C, 16-bit."
 stock (5JCZSJ10 values),0x1AD8F9,constant,Throttle By Wire :: FUN_7CEA6 threshold (computed input) #2,Throttle & Ride Modes,"TRACED (v9.3, confidence MEDIUM): Compared with a value computed inside the function (not a single RAM variable).
@@ -17763,7 +17763,7 @@ stock (5JCZSJ10 values),0x154344,constant,Anti-Lift Control :: FUN_29D6A factor 
 CODE FUN_29D6A: DAT_ram_fef00958 = FUN_ram_00091aca(DAT_ram_fef00956,DAT_ram_00154344)
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x154344, 16-bit."
-stock (5JCZSJ10 values),0x154484,constant,Anti-Lift Control :: FUN_29D6A parameter #4,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_29D6A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x154484,constant,Anti-Lift Control :: FUN_29D6A parameter #4,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_29D6A (anti-lift). Coefficient in the anti-lift computation (slip 0xFEF009D0 / 0xFEF009E8). Leave stock.
 
 STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x154484, 8-bit."
 stock (5JCZSJ10 values),0x154346,constant,Anti-Lift Control :: FUN_29D6A value written to fef0095c #2,Traction & Chassis,"TRACED (v9.3, confidence HIGH): Written directly into RAM fef0095c (initial, fallback or target value). Writer of fef0095c: FUN_29D6A (alias of fef00956). The displayed unit was inferred earlier and is NOT confirmed by this trace.
@@ -17778,7 +17778,7 @@ stock (5JCZSJ10 values),0x154486,constant,Anti-Lift Control :: FUN_29FD2 filter 
 CODE FUN_29FD2: FUN_ram_00091826(&DAT_ram_fef009ce,(-DAT_ram_00154486 & 0xff) << 8,uVar6)
 
 STOCK (5JCZSJ10): 128 raw (raw 128 / 0x80). ADDRESS 0x154486, 8-bit."
-stock (5JCZSJ10 values),0x154350,constant,Anti-Lift Control :: FUN_29FD2 parameter #3,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_29FD2; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x154350,constant,Anti-Lift Control :: FUN_29FD2 parameter #3,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_29FD2 (anti-lift). Parameter in the anti-lift computation (enabled by 0xFEF026D7). Leave stock.
 
 STOCK (5JCZSJ10): 52428 raw (raw 52428 / 0xCCCC). ADDRESS 0x154350, 16-bit."
 stock (5JCZSJ10 values),0x15434C,constant,Anti-Lift Control :: FUN_29FD2 speed threshold #1,Traction & Chassis,"Calibration value read by FUN_29FD2.
@@ -18294,7 +18294,7 @@ stock (5JCZSJ10 values),0x18EF82,constant,IMU / Wheel Speed :: FUN_75570 RPM thr
 CODE FUN_75570: if ((((bVar4) && (DAT_ram_0018f0e9 == -0x80)) && (DAT_ram_0018ef82 <= DAT_ram_fef0258e)) && (iVar2 == 1)) { bVar1 = true
 
 STOCK (5JCZSJ10): 1500 RPM (raw 3840 / 0xF00). ADDRESS 0x18EF82, 16-bit."
-stock (5JCZSJ10 values),0x18EF84,constant,IMU / Wheel Speed :: FUN_75644 parameter #1,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_75644; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EF84,constant,IMU / Wheel Speed :: FUN_75644 parameter #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_75644 (IMU/wheel-speed). Parameter in the wheel-speed/IMU computation (0xFEF02730 / 0xFEF02734). Leave stock.
 
 STOCK (5JCZSJ10): 1000 raw (raw 1000 / 0x3E8). ADDRESS 0x18EF84, 16-bit."
 stock (5JCZSJ10 values),0x18EF86,constant,IMU / Wheel Speed :: FUN_75644 voltage threshold vs fef025ce #2,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef025ce, whose meaning is not identified yet (written by FUN_7522E (expr of fef02572)). The displayed unit was inferred earlier and is NOT confirmed by this trace.
@@ -18325,7 +18325,7 @@ stock (5JCZSJ10 values),0x18F0FA,constant,IMU / Wheel Speed :: FUN_77474 thresho
 CODE FUN_77474: } else { iVar7 = (bVar3 <= bVar6) + iVar7 * (bVar3 > bVar6)
 
 STOCK (5JCZSJ10): 25 raw (raw 25 / 0x19). ADDRESS 0x18F0FA, 8-bit."
-stock (5JCZSJ10 values),0x18EFEC,constant,IMU / Wheel Speed :: FUN_77568 parameter #1,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_77568; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EFEC,constant,IMU / Wheel Speed :: FUN_77568 parameter #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_77568 (IMU/wheel-speed). Parameter in the wheel-speed processing (0xFEF027B8 / 0xFEF027C6). Leave stock.
 
 STOCK (5JCZSJ10): 2560 raw (raw 2560 / 0xA00). ADDRESS 0x18EFEC, 16-bit."
 stock (5JCZSJ10 values),0x18EF56,constant,IMU / Wheel Speed :: FUN_77636 speed threshold #1,Traction & Chassis,"Calibration value read by FUN_77636.
@@ -18336,7 +18336,7 @@ COMPARED WITH: fef02634 = Front wheel speed (verified from code, v9.2).
 
 STOCK (5JCZSJ10): 10.0 km/h (raw 1280 / 0x500). ADDRESS 0x18EF56, 16-bit.
 CONFIDENCE: VERIFIED (v9.2) - the compared RAM variable and the unit were checked against the code."
-stock (5JCZSJ10 values),0x18F0D1,constant,IMU / Wheel Speed :: FUN_7772E parameter #3,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_7772E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18F0D1,constant,IMU / Wheel Speed :: FUN_7772E parameter #3,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7772E (IMU/wheel-speed). Scaling parameter in the wheel-speed processing (0xFEF027C5). Leave stock.
 
 STOCK (5JCZSJ10): 5 raw (raw 5 / 0x5). ADDRESS 0x18F0D1, 8-bit."
 stock (5JCZSJ10 values),0x18EF52,constant,IMU / Wheel Speed :: FUN_7772E threshold vs fef0264a #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Compared with RAM fef0264a, whose meaning is not identified yet (written by FUN_7772E (expr of fef02636,fef027ba)).
@@ -18375,7 +18375,7 @@ stock (5JCZSJ10 values),0x18F178,constant,IMU / Wheel Speed :: FUN_7A328 filter 
 CODE FUN_7A328: FUN_ram_00091826(&uStack_22,(-uVar1 & 0xff) << 8,DAT_ram_fef0295c)
 
 STOCK (5JCZSJ10): 5 raw (raw 5 / 0x5). ADDRESS 0x18F178, 8-bit."
-stock (5JCZSJ10 values),0x18F17D,constant,IMU / Wheel Speed :: FUN_7A5C8 parameter #1,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_7A5C8; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18F17D,constant,IMU / Wheel Speed :: FUN_7A5C8 parameter #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_7A5C8 (wheel-speed). Validity threshold for the wheel-speed signals (0xFEF02634 / 0xFEF02636). Leave stock.
 
 STOCK (5JCZSJ10): 255 raw (raw 255 / 0xFF). ADDRESS 0x18F17D, 8-bit."
 stock (5JCZSJ10 values),0x18F07E,constant,IMU / Wheel Speed :: FUN_7A638 factor in fef0268a #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Used in the expression that computes RAM fef0268a (gain, offset or per-case value).
@@ -18507,7 +18507,7 @@ stock (5JCZSJ10 values),0x18DA16,constant,IMU / Wheel Speed :: Wheel-Speed Proce
 CODE FUN_5ED1A: if (DAT_ram_0018da10 < DAT_ram_fef0258e) { if (DAT_ram_0018da12 < DAT_ram_fef0258e) { if (DAT_ram_0018da14 < DAT_ram_fef0258e) { uVar2 = DAT
 
 STOCK (5JCZSJ10): 9000 RPM (raw 23040 / 0x5A00). ADDRESS 0x18DA16, 16-bit."
-stock (5JCZSJ10 values),0x18DA1E,constant,IMU / Wheel Speed :: Wheel-Speed Processing RPM threshold #8,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_5ED1A; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock. The displayed unit was inferred earlier and is NOT confirmed by this trace.
+stock (5JCZSJ10 values),0x18DA1E,constant,IMU / Wheel Speed :: Wheel-Speed Processing RPM threshold #8,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_5ED1A (wheel-speed processing). Parameter in the wheel-speed processing (RPM-gated, 0xFEF0258E). Leave stock.
 
 STOCK (5JCZSJ10): 703 RPM (raw 1800 / 0x708). ADDRESS 0x18DA1E, 16-bit."
 stock (5JCZSJ10 values),0x18DA66,constant,IMU / Wheel Speed :: Wheel-Speed Processing threshold (computed input) #10,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Compared with a value computed inside the function (not a single RAM variable).
@@ -18868,7 +18868,7 @@ COMPARED WITH: fef01562 = Traction-control slip error (actual - target slip) (ve
 
 STOCK (5JCZSJ10): 32768 raw (raw 32768 / 0x8000). ADDRESS 0x15433A, 16-bit.
 CONFIDENCE: VERIFIED (v9.2) - the compared RAM variable and the unit were checked against the code."
-stock (5JCZSJ10 values),0x15447B,constant,Pitch Control :: FUN_2937E parameter #1,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_2937E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x15447B,constant,Pitch Control :: FUN_2937E parameter #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_2937E (pitch control). Threshold/gain on the pitch signal 0xFEF009E4 (zeroed when enable 0x15447C is 0). Leave stock.
 
 STOCK (5JCZSJ10): 98 raw (raw 98 / 0x62). ADDRESS 0x15447B, 8-bit."
 stock (5JCZSJ10 values),0x15447C,constant,Pitch Control :: FUN_2937E threshold (computed input) #2,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Compared with a value computed inside the function (not a single RAM variable).
@@ -19050,7 +19050,7 @@ stock (5JCZSJ10 values),0x18F0E9,constant,SWITCH IMU / Wheel Speed :: FUN_75570 
 CODE FUN_75570: if ((((bVar4) && (DAT_ram_0018f0e9 == -0x80)) && (DAT_ram_0018ef82 <= DAT_ram_fef0258e)) && (iVar2 == 1)) { bVar1 = true
 
 STOCK (5JCZSJ10): 128 raw (raw 128 / 0x80). ADDRESS 0x18F0E9, 8-bit."
-stock (5JCZSJ10 values),0x18B7C0,constant,SWITCH Traction Control :: FUN_4CA4E option byte (0x80 = on) #1,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_4D11C, FUN_4CA4E; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18B7C0,constant,SWITCH Traction Control :: FUN_4CA4E option byte (0x80 = on) #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_4D11C (traction control). Option bitmask - its highest set bit selects the TC level written to 0xFEF013B7. Leave stock.
 
 STOCK (5JCZSJ10): 126 raw (raw 126 / 0x7E). ADDRESS 0x18B7C0, 8-bit."
 stock (5JCZSJ10 values),0x18B7C1,constant,SWITCH Traction Control :: FUN_4CBD2 option byte (0x80 = on) #1,Traction & Chassis,"TRACED (v9.3, confidence HIGH): Tested for 0x80: 0x80 = function ON, anything else = OFF.
@@ -21072,14 +21072,14 @@ stock (5JCZSJ10 values),0x18F0F6,constant,Traction Control :: FUN_76D84 debounce
 CODE FUN_76D84: if (DAT_ram_fef027c2 < bVar1) { bVar2 = DAT_ram_fef027c7 & 0xfd
 
 STOCK (5JCZSJ10): 25 raw (raw 25 / 0x19). ADDRESS 0x18F0F6, 8-bit."
-stock (5JCZSJ10 values),0x18EFE6,constant,Traction Control :: FUN_76DE6 parameter #2,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_76DE6; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EFE6,constant,Traction Control :: FUN_76DE6 parameter #2,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_76DE6 (traction control). Parameter in the TC computation (lean angle 0xFEF0268E). Leave stock.
 
 STOCK (5JCZSJ10): 5874 raw (raw 5874 / 0x16F2). ADDRESS 0x18EFE6, 16-bit."
 stock (5JCZSJ10 values),0x18EFD4,constant,Traction Control :: FUN_76DE6 value written to fef027a8 #1,Traction & Chassis,"TRACED (v9.3, confidence HIGH): Written directly into RAM fef027a8 (initial, fallback or target value). Writer of fef027a8: FUN_76DE6 (expr).
 CODE FUN_76DE6: DAT_ram_fef027a8 = uVar5
 
 STOCK (5JCZSJ10): 5830 raw (raw 5830 / 0x16C6). ADDRESS 0x18EFD4, 16-bit."
-stock (5JCZSJ10 values),0x18EFD6,constant,Traction Control :: FUN_76EA0 parameter #1,Traction & Chassis,"TRACED (v9.3, confidence LOW): Read by FUN_76EA0; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+stock (5JCZSJ10 values),0x18EFD6,constant,Traction Control :: FUN_76EA0 parameter #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Read by FUN_76EA0 (traction control). Scale applied to a lean-indexed (0xFEF0268E) TC value. Leave stock.
 
 STOCK (5JCZSJ10): 6084 raw (raw 6084 / 0x17C4). ADDRESS 0x18EFD6, 16-bit."
 stock (5JCZSJ10 values),0x18EFDA,constant,Traction Control :: FUN_76F44 argument to FUN_184A0 #1,Traction & Chassis,"TRACED (v9.3, confidence MEDIUM): Passed as an argument to FUN_184A0.

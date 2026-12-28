@@ -739,7 +739,7 @@ address,name,references_in_notes
 0x4C9BA,Traction Control reader,4
 0x4C9EC,Traction Control reader,2
 0x4CA10,Traction Control reader,2
-0x4CA4E,SWITCH Traction Control reader,2
+0x4CA4E,SWITCH Traction Control reader,1
 0x4CA72,Traction Control reader,2
 0x4CAA4,Traction Control reader,2
 0x4CBD2,SWITCH Traction Control reader,2
