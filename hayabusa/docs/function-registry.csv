@@ -1491,7 +1491,7 @@ address,name,references_in_notes
 0x8D37A,OBD/CAN diagnostics,6
 0x8D5FC,OBD/CAN diagnostics,5
 0x8D652,OBD/CAN diagnostics,2
-0x8D7FA,OBD/CAN diagnostics,3
+0x8D7FA,OBD/CAN diagnostics,5
 0x8D84E,OBD/CAN diagnostics,171
 0x8D8E4,ADC channel selector,66
 0x8E210,OBD/CAN diagnostics,4
@@ -1532,7 +1532,7 @@ address,name,references_in_notes
 0x90DE2,OBD/CAN diagnostics,4
 0x90E0A,OBD/CAN diagnostics,4
 0x9104E,OBD/CAN diagnostics,4
-0x91320,OBD/CAN diagnostics,8
+0x91320,OBD/CAN diagnostics,6
 0x91826,sensor/ECU helper,100
 0x9191C,unidentified,1
 0x91954,unidentified,12
@@ -1541,14 +1541,14 @@ address,name,references_in_notes
 0x919B6,unidentified,20
 0x919C2,Fuel reader,59
 0x919D6,unidentified,1
-0x91A30,unidentified,14
+0x91A30,unidentified,18
 0x91A46,unidentified,2
 0x91A6C,unidentified,3
 0x91A82,unidentified,108
 0x91A92,unidentified,19
 0x91AA4,unidentified,2
 0x91AB6,unidentified,17
-0x91ACA,unidentified,6
+0x91ACA,unidentified,8
 0x91D8A,unidentified,6
 0x91DDE,unidentified,3
 0x9236E,unidentified,2
@@ -1595,8 +1595,8 @@ address,name,references_in_notes
 0x9A65A,OBD/CAN diagnostics,5
 0x9A752,unidentified,1
 0x9B3F4,OBD/CAN diagnostics,4
-0x9B4AC,OBD/CAN diagnostics,1
-0x9B4F4,SWITCH Diagnostics - OBD / Communi reader,1
+0x9B4AC,OBD/CAN diagnostics,0
+0x9B4F4,SWITCH Diagnostics - OBD / Communi reader,0
 0x9B9A6,unidentified,4
 0x9BF20,OBD/CAN diagnostics,4
 0x9BFD8,OBD/CAN diagnostics,8
@@ -1660,7 +1660,7 @@ address,name,references_in_notes
 0xA6310,O2 closed-loop reader,1
 0xAA8B2,OBD/CAN diagnostics,4
 0xAA982,OBD/CAN diagnostics,2
-0xAA9FA,OBD/CAN diagnostics,2
+0xAA9FA,OBD/CAN diagnostics,1
 0xAAA84,OBD/CAN diagnostics,3
 0xAAB6E,OBD/CAN diagnostics,2
 0xAB16C,OBD/CAN diagnostics,6

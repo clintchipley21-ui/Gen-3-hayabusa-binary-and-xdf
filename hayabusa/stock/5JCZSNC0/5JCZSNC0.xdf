@@ -40883,12 +40883,11 @@ Confidence LOW. @0x15004D - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x200F3" flags="0x0">
     <title>ECU Info :: parameter #1</title>
-    <description>Read by ECU Info reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ECU info). Byte of a 20-byte info/ID block copied to RAM 0xFEF01AA3. Leave stock.
 STOCK (5JCZSNC0): 69 raw (raw 69 / 0x45).
-Confidence LOW. @0x150050 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x150050 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x150050" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -40901,12 +40900,11 @@ Confidence LOW. @0x150050 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x200F4" flags="0x0">
     <title>ECU Info :: parameter #2</title>
-    <description>Read by ECU Info reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ECU info). Byte of a 20-byte info/ID block copied to RAM 0xFEF01AA3. Leave stock.
 STOCK (5JCZSNC0): 67 raw (raw 67 / 0x43).
-Confidence LOW. @0x150051 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x150051 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x150051" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -41872,12 +41870,11 @@ Confidence HIGH. @0x154330 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2012D" flags="0x0">
     <title>Anti-Lift Control :: parameter #1</title>
-    <description>Read by Anti-Lift Control reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (anti-lift). Clamp limit (lo/hi) applied to the anti-lift signal 0xFEF009D6 via FUN_91A30 -&gt; 0xFEF00946. Leave stock.
 STOCK (5JCZSNC0): 65535 raw (raw 65535 / 0xFFFF).
-Confidence LOW. @0x154332 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x154332 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="6" />
     <CATEGORYMEM index="1" category="24" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154332" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -41890,12 +41887,11 @@ Confidence LOW. @0x154332 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2012E" flags="0x0">
     <title>Anti-Lift Control :: parameter #2</title>
-    <description>Read by Anti-Lift Control reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (anti-lift). Clamp limit (lo/hi) applied to the anti-lift signal 0xFEF009D6 via FUN_91A30 -&gt; 0xFEF00946. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
-Confidence LOW. @0x154334 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x154334 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="6" />
     <CATEGORYMEM index="1" category="24" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154334" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -42829,12 +42825,11 @@ Confidence MEDIUM. @0x1543C0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20165" flags="0x0">
     <title>Cruise Control :: parameter #1</title>
-    <description>Read by cruise-control logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (cruise control). Coefficient in the cruise computation (0xFEF00A5E / 0xFEF00A60). Leave stock.
 STOCK (5JCZSNC0): 128 raw (raw 128 / 0x80).
-Confidence LOW. @0x1543C2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1543C2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="26" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1543C2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -42864,12 +42859,11 @@ Confidence MEDIUM. @0x1543C4 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20167" flags="0x0">
     <title>Cruise Control :: parameter #1</title>
-    <description>Read by cruise-control logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (cruise control). Coefficient in the cruise computation (0xFEF00A72 / 0xFEF00A86). Leave stock.
 STOCK (5JCZSNC0): 640 raw (raw 640 / 0x280).
-Confidence LOW. @0x1543C6 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1543C6 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="26" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1543C6" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -42933,12 +42927,11 @@ Confidence MEDIUM. @0x1543CC - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2016B" flags="0x0">
     <title>Cruise Control :: parameter #2</title>
-    <description>Read by cruise-control logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (cruise control). Coefficient in the cruise computation (0xFEF00A5E / 0xFEF00A60). Leave stock.
 STOCK (5JCZSNC0): 128 raw (raw 128 / 0x80).
-Confidence LOW. @0x1543CE - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1543CE - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="26" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1543CE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -42968,12 +42961,11 @@ Confidence MEDIUM. @0x1543D0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2016D" flags="0x0">
     <title>Cruise Control :: parameter #2</title>
-    <description>Read by cruise-control logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (cruise control). Coefficient in the cruise computation (0xFEF00A72 / 0xFEF00A86). Leave stock.
 STOCK (5JCZSNC0): 640 raw (raw 640 / 0x280).
-Confidence LOW. @0x1543D2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1543D2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="26" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1543D2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -43667,12 +43659,11 @@ Confidence MEDIUM. @0x154422 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20196" flags="0x0">
     <title>Cruise Control :: parameter #1</title>
-    <description>Read by cruise-control logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (cruise control). Threshold/coefficient compared against 0xFEF02A0A / 0xFEF00AC2 in the cruise computation. Leave stock.
 STOCK (5JCZSNC0): 4 raw (raw 4 / 0x4).
-Confidence LOW. @0x154424 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x154424 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="26" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154424" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -43685,12 +43676,11 @@ Confidence LOW. @0x154424 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20197" flags="0x0">
     <title>Cruise Control :: parameter #2</title>
-    <description>Read by cruise-control logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (cruise control). Threshold/coefficient compared against 0xFEF02A0A / 0xFEF00AC2 in the cruise computation. Leave stock.
 STOCK (5JCZSNC0): 10 raw (raw 10 / 0xA).
-Confidence LOW. @0x154426 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x154426 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="26" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x154426" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -44115,12 +44105,11 @@ Confidence HIGH. @0x15444D - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x201B0" flags="0x0">
     <title>Limiters :: parameter #1</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter). RPM threshold (raw x256 = engine RPM 0xFEF0258C) bounding a limiter stage. Leave stock.
 STOCK (5JCZSNC0): 63 raw (raw 63 / 0x3F).
-Confidence LOW. @0x15444E - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x15444E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x15444E" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -44133,12 +44122,11 @@ Confidence LOW. @0x15444E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x201B1" flags="0x0">
     <title>Limiters :: parameter #2</title>
-    <description>Read by limiter logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (limiter). RPM threshold (raw x256 = engine RPM 0xFEF0258C) bounding a limiter stage. Leave stock.
 STOCK (5JCZSNC0): 65 raw (raw 65 / 0x41).
-Confidence LOW. @0x15444F - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x15444F - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="20" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x15444F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -45138,12 +45126,11 @@ Confidence HIGH. @0x15449A - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x201F8" flags="0x0">
     <title>Cruise Control :: parameter #1</title>
-    <description>Read by cruise-control logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (cruise control). Coefficient in the cruise computation (uses 0xFEF00A50). Leave stock.
 STOCK (5JCZSNC0): 4 raw (raw 4 / 0x4).
-Confidence LOW. @0x15449B - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x15449B - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="26" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x15449B" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -45173,12 +45160,11 @@ Confidence HIGH. @0x15449C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x201FA" flags="0x0">
     <title>Cruise Control :: parameter #3</title>
-    <description>Read by cruise-control logic; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (cruise control). Coefficient in the cruise computation (uses 0xFEF00A50). Leave stock.
 STOCK (5JCZSNC0): 25 raw (raw 25 / 0x19).
-Confidence LOW. @0x15449D - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x15449D - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="26" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x15449D" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -52061,12 +52047,11 @@ Confidence MEDIUM. @0x1825DE - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2038D" flags="0x0">
     <title>HO2 / Closed Loop :: parameter #1</title>
-    <description>Read by HO2 / Closed Loop reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (HO2 closed loop). Constant in the closed-loop fuel computation. Leave stock.
 STOCK (5JCZSNC0): 34734 raw (raw 34734 / 0x87AE).
-Confidence LOW. @0x1825E0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1825E0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="15" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1825E0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -52079,12 +52064,11 @@ Confidence LOW. @0x1825E0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2038E" flags="0x0">
     <title>HO2 / Closed Loop :: parameter #2</title>
-    <description>Read by HO2 / Closed Loop reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (HO2 closed loop). Constant in the closed-loop fuel computation. Leave stock.
 STOCK (5JCZSNC0): 32783 raw (raw 32783 / 0x800F).
-Confidence LOW. @0x1825E2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1825E2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="15" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1825E2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -53970,12 +53954,11 @@ Confidence LOW. @0x182713 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203FB" flags="0x0">
     <title>Ignition :: Per-Gear Retard parameter #1</title>
-    <description>Read by ignition map reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ignition per-gear retard). Per-mode retard selection (mode byte 0xFEF026C2). Leave stock.
 STOCK (5JCZSNC0): 1590020 raw (raw 1590020 / 0x184304).
-Confidence LOW. @0x184358 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x184358 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="3" />
     <CATEGORYMEM index="1" category="17" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x184358" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -53988,12 +53971,11 @@ Confidence LOW. @0x184358 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x203FC" flags="0x0">
     <title>Ignition :: Per-Gear Retard parameter #2</title>
-    <description>Read by ignition map reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ignition per-gear retard). Per-mode retard selection (mode byte 0xFEF026C2). Leave stock.
 STOCK (5JCZSNC0): 1590076 raw (raw 1590076 / 0x18433C).
-Confidence LOW. @0x184360 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x184360 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="3" />
     <CATEGORYMEM index="1" category="17" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x184360" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -55690,12 +55672,11 @@ Confidence MEDIUM. @0x18B71E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20460" flags="0x0">
     <title>Ignition :: Dwell / Coil Control parameter #2</title>
-    <description>Read by ignition map reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ignition dwell/coil). Dwell/coil control parameter gated by an RPM threshold (0xFEF0258E&gt;&gt;8). Leave stock.
 STOCK (5JCZSNC0): 2 raw (raw 2 / 0x2).
-Confidence LOW. @0x18B71F - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B71F - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="3" />
     <CATEGORYMEM index="1" category="17" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B71F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -55725,12 +55706,11 @@ Confidence MEDIUM. @0x18B720 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20462" flags="0x0">
     <title>Ignition :: Dwell / Coil Control parameter #4</title>
-    <description>Read by ignition map reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ignition dwell/coil). Dwell/coil control parameter gated by an RPM threshold (0xFEF0258E&gt;&gt;8). Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
-Confidence LOW. @0x18B721 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B721 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="3" />
     <CATEGORYMEM index="1" category="17" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B721" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -55918,12 +55898,11 @@ Confidence MEDIUM. @0x18B72B - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2046D" flags="0x0">
     <title>Ignition :: parameter #1</title>
-    <description>Read by ignition map reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ignition). Control byte for the ignition output state. Leave stock.
 STOCK (5JCZSNC0): 7 raw (raw 7 / 0x7).
-Confidence LOW. @0x18B72C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B72C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="3" />
     <CATEGORYMEM index="1" category="17" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B72C" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -55936,12 +55915,11 @@ Confidence LOW. @0x18B72C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2046E" flags="0x0">
     <title>Ignition :: parameter #2</title>
-    <description>Read by ignition map reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ignition). Control byte for the ignition output state. Leave stock.
 STOCK (5JCZSNC0): 255 raw (raw 255 / 0xFF).
-Confidence LOW. @0x18B72D - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18B72D - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="3" />
     <CATEGORYMEM index="1" category="17" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B72D" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -58595,12 +58573,11 @@ Confidence MEDIUM. @0x18C47E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20508" flags="0x0">
     <title>Idle Control :: parameter #1</title>
-    <description>Read by Idle Control reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (idle control). Parameter in the idle-control computation (0xFEF02594 / 0xFEF016EA). Leave stock.
 STOCK (5JCZSNC0): 32640 raw (raw 32640 / 0x7F80).
-Confidence LOW. @0x18C480 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18C480 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="27" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18C480" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -58613,12 +58590,11 @@ Confidence LOW. @0x18C480 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20509" flags="0x0">
     <title>Idle Control :: parameter #2</title>
-    <description>Read by Idle Control reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (idle control). Parameter in the idle-control computation (0xFEF02594 / 0xFEF016EA). Leave stock.
 STOCK (5JCZSNC0): 32896 raw (raw 32896 / 0x8080).
-Confidence LOW. @0x18C482 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18C482 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="27" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18C482" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -58818,12 +58794,11 @@ Confidence MEDIUM. @0x18C498 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20515" flags="0x0">
     <title>Idle Control :: Idle Ignition Control Parameter parameter #7</title>
-    <description>Read by Idle Control reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (idle ignition control). Coefficient in the idle ignition-timing computation. Leave stock.
 STOCK (5JCZSNC0): 16 raw (raw 16 / 0x10).
-Confidence LOW. @0x18C49A - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18C49A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="27" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18C49A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -58853,12 +58828,11 @@ Confidence MEDIUM. @0x18C49C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20517" flags="0x0">
     <title>Idle Control :: Idle Ignition Control Parameter parameter #9</title>
-    <description>Read by Idle Control reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (idle ignition control). Coefficient in the idle ignition-timing computation. Leave stock.
 STOCK (5JCZSNC0): 2097 raw (raw 2097 / 0x831).
-Confidence LOW. @0x18C49E - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18C49E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="7" />
     <CATEGORYMEM index="1" category="27" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18C49E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60105,12 +60079,11 @@ Confidence MEDIUM. @0x18C50E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20560" flags="0x0">
     <title>ECU Info :: parameter #3</title>
-    <description>Read by ECU Info reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ECU info/status). Parameter/threshold in the ECU status computation. Leave stock.
 STOCK (5JCZSNC0): 20 raw (raw 20 / 0x14).
-Confidence LOW. @0x18C50F - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18C50F - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18C50F" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60123,12 +60096,11 @@ Confidence LOW. @0x18C50F - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20561" flags="0x0">
     <title>ECU Info :: parameter #4</title>
-    <description>Read by ECU Info reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ECU info/status). Parameter/threshold in the ECU status computation. Leave stock.
 STOCK (5JCZSNC0): 30 raw (raw 30 / 0x1E).
-Confidence LOW. @0x18C510 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18C510 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18C510" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60854,12 +60826,11 @@ Confidence MEDIUM. @0x18CBBC - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2058A" flags="0x0">
     <title>ECU Settings :: parameter #1</title>
-    <description>Read by ECU Settings reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ECU settings). Pointer/constant (0xC350 = 50000) used in an ECU setting computation. Leave stock.
 STOCK (5JCZSNC0): 50000 raw (raw 50000 / 0xC350).
-Confidence LOW. @0x18D9F8 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18D9F8 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18D9F8" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -60872,12 +60843,11 @@ Confidence LOW. @0x18D9F8 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2058B" flags="0x0">
     <title>ECU Settings :: parameter #2</title>
-    <description>Read by ECU Settings reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (ECU settings). Pointer/constant (0xC350 = 50000) used in an ECU setting computation. Leave stock.
 STOCK (5JCZSNC0): 50000 raw (raw 50000 / 0xC350).
-Confidence LOW. @0x18D9FC - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18D9FC - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x18D9FC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -61214,12 +61184,11 @@ Confidence MEDIUM. @0x18DA24 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2059F" flags="0x0">
     <title>Quickshifter :: parameter #2</title>
-    <description>Read by quickshifter control; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (quickshifter). Scaling parameter in a quickshifter computation (0xFEF021D4). Leave stock.
 STOCK (5JCZSNC0): 12 raw (raw 12 / 0xC).
-Confidence LOW. @0x18DA26 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18DA26 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="22" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18DA26" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -61266,12 +61235,11 @@ Confidence MEDIUM. @0x18DA2A - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x205A2" flags="0x0">
     <title>Quickshifter :: parameter #4</title>
-    <description>Read by quickshifter control; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (quickshifter). Scaling parameter in a quickshifter computation (0xFEF021D4). Leave stock.
 STOCK (5JCZSNC0): 12 raw (raw 12 / 0xC).
-Confidence LOW. @0x18DA2C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18DA2C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="5" />
     <CATEGORYMEM index="1" category="22" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18DA2C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -61558,12 +61526,11 @@ Confidence MEDIUM. @0x18DA4C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x205B3" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: parameter #1</title>
-    <description>Read by Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor scaling). Clamp limit (lo/hi) applied to sensor signal 0xFEF02A16 via FUN_91A30 -&gt; 0xFEF01E76/1E78. Leave stock.
 STOCK (5JCZSNC0): 46229 raw (raw 46229 / 0xB495).
-Confidence LOW. @0x18DA4E - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18DA4E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18DA4E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -61576,12 +61543,11 @@ Confidence LOW. @0x18DA4E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x205B4" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: parameter #2</title>
-    <description>Read by Sensors / Ride Mode / Comms reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor scaling). Clamp limit (lo/hi) applied to sensor signal 0xFEF02A16 via FUN_91A30 -&gt; 0xFEF01E76/1E78. Leave stock.
 STOCK (5JCZSNC0): 51026 raw (raw 51026 / 0xC752).
-Confidence LOW. @0x18DA50 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18DA50 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18DA50" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66631,12 +66597,11 @@ Confidence MEDIUM. @0x18EF7C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206D8" flags="0x0">
     <title>Sensor Scaling (MAP/baro) :: parameter #1</title>
-    <description>Read by Sensor Scaling (MAP/baro) reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (MAP/baro sensor scaling). Scale/limit constant converting sensor 0xFEF025FA -&gt; 0xFEF0247A (FUN_91ACA/919C2). Leave stock.
 STOCK (5JCZSNC0): 52105 raw (raw 52105 / 0xCB89).
-Confidence LOW. @0x18EF7E - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EF7E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF7E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -66649,12 +66614,11 @@ Confidence LOW. @0x18EF7E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206D9" flags="0x0">
     <title>Sensor Scaling (MAP/baro) :: parameter #2</title>
-    <description>Read by Sensor Scaling (MAP/baro) reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by (MAP/baro sensor scaling). Scale/limit constant converting sensor 0xFEF025FA -&gt; 0xFEF0247A (FUN_91ACA/919C2). Leave stock.
 STOCK (5JCZSNC0): 60201 raw (raw 60201 / 0xEB29).
-Confidence LOW. @0x18EF80 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EF80 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF80" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -67212,12 +67176,11 @@ Confidence MEDIUM. @0x18EFC0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206FA" flags="0x0">
     <title>ECU Settings :: Sensor Supply / Option parameter #5</title>
-    <description>Read by ECU Settings reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ECU Settings reader (sensor-supply monitor). Threshold in the sensor-supply voltage check. Leave stock.
 STOCK (5JCZSNC0): 126 raw (raw 126 / 0x7E).
-Confidence LOW. @0x18EFC2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EFC2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EFC2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -67230,12 +67193,11 @@ Confidence LOW. @0x18EFC2 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206FB" flags="0x0">
     <title>ECU Settings :: Sensor Supply / Option parameter #6</title>
-    <description>Read by ECU Settings reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ECU Settings reader (sensor-supply monitor). Threshold in the sensor-supply voltage check. Leave stock.
 STOCK (5JCZSNC0): 157 raw (raw 157 / 0x9D).
-Confidence LOW. @0x18EFC4 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EFC4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EFC4" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -67299,12 +67261,11 @@ Confidence MEDIUM. @0x18EFCE - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206FF" flags="0x0">
     <title>ECU Settings :: parameter #1</title>
-    <description>Read by ECU Settings reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ECU Settings reader (sensor scaling). Scale/limit constant converting sensor 0xFEF025E8 -&gt; 0xFEF02794. Leave stock.
 STOCK (5JCZSNC0): 5112 raw (raw 5112 / 0x13F8).
-Confidence LOW. @0x18EFD0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EFD0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EFD0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -67317,12 +67278,11 @@ Confidence LOW. @0x18EFD0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20700" flags="0x0">
     <title>ECU Settings :: parameter #2</title>
-    <description>Read by ECU Settings reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ECU Settings reader (sensor scaling). Scale/limit constant converting sensor 0xFEF025E8 -&gt; 0xFEF02794. Leave stock.
 STOCK (5JCZSNC0): 9437 raw (raw 9437 / 0x24DD).
-Confidence LOW. @0x18EFD2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18EFD2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EFD2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -69682,12 +69642,11 @@ Confidence MEDIUM. @0x18F0ED - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20789" flags="0x0">
     <title>ECU Settings :: Sensor Supply / Option gear mask #9</title>
-    <description>Read by ECU Settings reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ECU Settings reader (sensor-supply monitor). Threshold in the sensor-supply voltage check. Leave stock.
 STOCK (5JCZSNC0): 1 gear bit (raw 1 / 0x1).
-Confidence LOW. @0x18F0EE - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18F0EE - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18F0EE" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>gear bit</units>
     <decimalpl>0</decimalpl>
@@ -69700,12 +69659,11 @@ Confidence LOW. @0x18F0EE - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2078A" flags="0x0">
     <title>ECU Settings :: Sensor Supply / Option gear mask #10</title>
-    <description>Read by ECU Settings reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by ECU Settings reader (sensor-supply monitor). Threshold in the sensor-supply voltage check. Leave stock.
 STOCK (5JCZSNC0): 1 gear bit (raw 1 / 0x1).
-Confidence LOW. @0x18F0EF - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18F0EF - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="29" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18F0EF" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>gear bit</units>
     <decimalpl>0</decimalpl>
@@ -71178,12 +71136,11 @@ Confidence HIGH. @0x18F178 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x207DF" flags="0x0">
     <title>Other ETV Maps :: parameter #1</title>
-    <description>Read by Other ETV Maps reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Other ETV Maps reader (ETV). Parameter in an ETV computation (0xFEF02694). Leave stock.
 STOCK (5JCZSNC0): 50 raw (raw 50 / 0x32).
-Confidence LOW. @0x18F179 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18F179 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="18" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18F179" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -71196,12 +71153,11 @@ Confidence LOW. @0x18F179 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x207E0" flags="0x0">
     <title>Other ETV Maps :: parameter #2</title>
-    <description>Read by Other ETV Maps reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by Other ETV Maps reader (ETV). Parameter in an ETV computation (0xFEF02694). Leave stock.
 STOCK (5JCZSNC0): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x18F17A - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x18F17A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="18" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18F17A" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -72816,12 +72772,11 @@ Confidence LOW. @0x1AD8DE - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2083E" flags="0x0">
     <title>Throttle By Wire :: ETV Position-Rate Monitor parameter #5</title>
-    <description>Read by SWITCH Throttle By Wire reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by SWITCH Throttle By Wire reader (ETV position monitor). Threshold/limit in the throttle-position monitor. Leave stock.
 STOCK (5JCZSNC0): 56 raw (raw 56 / 0x38).
-Confidence LOW. @0x1AD8E0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1AD8E0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="18" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1AD8E0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -72834,12 +72789,11 @@ Confidence LOW. @0x1AD8E0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2083F" flags="0x0">
     <title>Throttle By Wire :: ETV Position-Rate Monitor parameter #6</title>
-    <description>Read by SWITCH Throttle By Wire reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by SWITCH Throttle By Wire reader (ETV position monitor). Threshold/limit in the throttle-position monitor. Leave stock.
 STOCK (5JCZSNC0): 35337 raw (raw 35337 / 0x8A09).
-Confidence LOW. @0x1AD8E2 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1AD8E2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="4" />
     <CATEGORYMEM index="1" category="18" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1AD8E2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -74954,12 +74908,11 @@ Confidence MEDIUM. @0x1B6F68 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208B8" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD status). Mask/constant in the OBD status-word assembly (0xFEF032xx). Leave stock.
 STOCK (5JCZSNC0): 128 raw (raw 128 / 0x80).
-Confidence LOW. @0x1B6F6A - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1B6F6A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1B6F6A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -74972,12 +74925,11 @@ Confidence LOW. @0x1B6F6A - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208B9" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #2</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD status). Mask/constant in the OBD status-word assembly (0xFEF032xx). Leave stock.
 STOCK (5JCZSNC0): 40 raw (raw 40 / 0x28).
-Confidence LOW. @0x1B6F6C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1B6F6C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1B6F6C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -75556,12 +75508,11 @@ Confidence LOW. @0x1B902C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208DB" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics, OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD comms). Pointer/mask in the comms bit computation (0xFEF05154). Leave stock.
 STOCK (5JCZSNC0): -10420212 raw (raw -10420212 / 0xFF61000C).
-Confidence LOW. @0x1B906C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1B906C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x1B906C" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -75574,12 +75525,11 @@ Confidence LOW. @0x1B906C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208DC" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #2</title>
-    <description>Read by OBD/CAN diagnostics, OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD comms). Pointer/mask in the comms bit computation (0xFEF05154). Leave stock.
 STOCK (5JCZSNC0): 4096 raw (raw 4096 / 0x1000).
-Confidence LOW. @0x1B9070 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1B9070 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1B9070" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -75833,12 +75783,11 @@ Confidence MEDIUM. @0x1B90AD - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208EB" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD comms). Pointer/constant (timeout/config) selected for the comms handler OBD/CAN diagnostics by 0xFEF050A0. Leave stock.
 STOCK (5JCZSNC0): 20000 raw (raw 20000 / 0x4E20).
-Confidence LOW. @0x1B90B0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1B90B0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x1B90B0" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -75851,12 +75800,11 @@ Confidence LOW. @0x1B90B0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208EC" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #2</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD comms). Pointer/constant (timeout/config) selected for the comms handler OBD/CAN diagnostics by 0xFEF050A0. Leave stock.
 STOCK (5JCZSNC0): 24000 raw (raw 24000 / 0x5DC0).
-Confidence LOW. @0x1B90B4 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1B90B4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x1B90B4" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -79415,12 +79363,11 @@ Confidence MEDIUM. @0x1B9476 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209BD" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD response). Configuration byte for an OBD response builder. Leave stock.
 STOCK (5JCZSNC0): 40 raw (raw 40 / 0x28).
-Confidence LOW. @0x1B9477 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1B9477 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1B9477" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -80023,12 +79970,11 @@ Confidence LOW. @0x1BA1DD - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209E0" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #2</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD response). Configuration byte for an OBD response builder. Leave stock.
 STOCK (5JCZSNC0): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x1BA1DE - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BA1DE - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BA1DE" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -80178,12 +80124,11 @@ Confidence LOW. @0x1BA1FE - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209E9" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #4</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD PID lookup). Entry in the OBD PID/service table (matched against param_1; gated by 0xFEF06BDA). Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
-Confidence LOW. @0x1BA206 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BA206 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BA206" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -80196,12 +80141,11 @@ Confidence LOW. @0x1BA206 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209EA" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #5</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD PID lookup). Entry in the OBD PID/service table (matched against param_1; gated by 0xFEF06BDA). Leave stock.
 STOCK (5JCZSNC0): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x1BA216 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BA216 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BA216" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -80820,12 +80764,11 @@ Confidence LOW. @0x1BAFD8 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A0E" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #26</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD command dispatch). Entry in the command dispatch table ([match byte + handler index]). Leave stock.
 STOCK (5JCZSNC0): 1 raw (raw 1 / 0x1).
-Confidence LOW. @0x1BAFDC - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BAFDC - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BAFDC" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -80838,12 +80781,11 @@ Confidence LOW. @0x1BAFDC - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A0F" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD Service Config parameter #27</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD command dispatch). Entry in the command dispatch table ([match byte + handler index]). Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
-Confidence LOW. @0x1BAFDD - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BAFDD - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BAFDD" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -81186,12 +81128,11 @@ Confidence LOW. @0x1BC030 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A23" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics, OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD status). Bit-field mask applied to the OBD status array 0xFEF0762C. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
-Confidence LOW. @0x1BC060 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BC060 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BC060" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -81204,13 +81145,12 @@ Confidence LOW. @0x1BC060 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A24" flags="0x0">
     <title>SWITCH Diagnostics - OBD / Communication :: OBD/CAN diagnostics option byte (0x80 = on) #2</title>
-    <description>Read by OBD/CAN diagnostics, SWITCH Diagnostics - OBD / Communi reader; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD status). Bit-field mask applied to the OBD status array 0xFEF0762C. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
-Confidence LOW. @0x1BC061 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BC061 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
-    <CATEGORYMEM index="3" category="36" />
+    <CATEGORYMEM index="2" category="36" />
 
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BC061" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -81313,12 +81253,11 @@ Confidence LOW. @0x1BC22E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A2A" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD message parser). Configuration constant for the message parser. Leave stock.
 STOCK (5JCZSNC0): 14 raw (raw 14 / 0xE).
-Confidence LOW. @0x1BC230 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BC230 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BC230" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -81348,12 +81287,11 @@ Confidence MEDIUM. @0x1BC232 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A2C" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD service). Table constant indexed by the service id (param_1). Leave stock.
 STOCK (5JCZSNC0): 65535 raw (raw 65535 / 0xFFFF).
-Confidence LOW. @0x1BC234 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BC234 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BC234" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -81578,12 +81516,11 @@ Confidence MEDIUM. @0x1BC2CC - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A39" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #3</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD message parser). Configuration constant for the message parser. Leave stock.
 STOCK (5JCZSNC0): 1819168 raw (raw 1819168 / 0x1BC220).
-Confidence LOW. @0x1BC2D0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BC2D0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x1BC2D0" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -81722,12 +81659,11 @@ Confidence LOW. @0x1BC360 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A41" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #2</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD service). Table constant indexed by the service id (param_1). Leave stock.
 STOCK (5JCZSNC0): 1819188 raw (raw 1819188 / 0x1BC234).
-Confidence LOW. @0x1BC364 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BC364 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x1BC364" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -82138,12 +82074,11 @@ Confidence MEDIUM. @0x1BC836 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A59" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #3</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD lookup). Entry in a lookup table (match param_1 -&gt; value; index stored at 0xFEF07C7A). Leave stock.
 STOCK (5JCZSNC0): 129 raw (raw 129 / 0x81).
-Confidence LOW. @0x1BC83C - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BC83C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BC83C" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -82156,12 +82091,11 @@ Confidence LOW. @0x1BC83C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A5A" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #4</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD lookup). Entry in a lookup table (match param_1 -&gt; value; index stored at 0xFEF07C7A). Leave stock.
 STOCK (5JCZSNC0): 27 raw (raw 27 / 0x1B).
-Confidence LOW. @0x1BC83E - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BC83E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1BC83E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -82382,12 +82316,11 @@ Confidence LOW. @0x1BCDD8 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A67" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics, OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD state machine). Entry in a handler table (data + function pointer) iterated until -1. Leave stock.
 STOCK (5JCZSNC0): 699454 raw (raw 699454 / 0xAAC3E).
-Confidence LOW. @0x1BCDDC - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BCDDC - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x1BCDDC" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
@@ -82400,12 +82333,11 @@ Confidence LOW. @0x1BCDDC - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A68" flags="0x0">
     <title>Diagnostics - OBD / Communication :: OBD/CAN diagnostics parameter #1</title>
-    <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
+    <description>Read by OBD/CAN diagnostics (OBD state machine). Entry in a handler table (data + function pointer) iterated until -1. Leave stock.
 STOCK (5JCZSNC0): 699498 raw (raw 699498 / 0xAAC6A).
-Confidence LOW. @0x1BCDE0 - full notes: docs/xdf-notes.csv</description>
+Confidence MEDIUM. @0x1BCDE0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="34" />
-    <CATEGORYMEM index="2" category="35" />
     <EMBEDDEDDATA mmedtypeflags="0x03" mmedaddress="0x1BCDE0" mmedelementsizebits="32" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
     <decimalpl>0</decimalpl>
