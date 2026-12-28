@@ -289,3 +289,57 @@ address,name,subsystem,confidence,evidence
 0x086F80,Sensor: gear-ratio-from-speed computation (speed 0xFEBF63F0 x RPM; consts 0x17437C/7E),Sensor Scaling,MEDIUM,decompile 0x86F80
 0x086FFA,Sensor: scaling computation (const 0x17438A; input 0xFEBF63FC; fef02728),Sensor Scaling,LOW,decompile 0x86FFA
 0x08A118,IMU: lean x wheel-speed map lookup (map 0x1731BC Helper 1),Sensor Scaling,MEDIUM,decompile 0x8A118
+0x028B84,Engine Brake: enable/entry logic (flag fef00524; FUN_00050FCC),Engine Brake,MEDIUM,decompile 0x28B84
+0x028BF0,Engine Brake: active gate (const 0x154E15; gear/speed; flag fef00524),Engine Brake,MEDIUM,decompile 0x28BF0
+0x028DA0,Engine Brake: condition check (FUN_00037122/37106),Engine Brake,LOW,decompile 0x28DA0
+0x028DE0,Engine Brake: throttle-opening lookup (map Engine Brake Control Throttle Opening vs RPM x EB Level),Engine Brake,HIGH,decompile 0x28DE0
+0x028E86,Engine Brake: flag getter 0xFEBF5E6B bit0,Engine Brake,MEDIUM,decompile 0x28E86
+0x028E90,Engine Brake: flag setter 0xFEBF5E6B bit0,Engine Brake,MEDIUM,decompile 0x28E90
+0x028EAC,Engine Brake: flag setter 0xFEBF5E6B bit1,Engine Brake,MEDIUM,decompile 0x28EAC
+0x02963C,Engine Brake: flag getter fef00541 bit0,Engine Brake,MEDIUM,decompile 0x2963C
+0x02A2BA,Engine Brake: curve reader (map 0x151490/0x1514A0 by RPM x gear),Engine Brake,LOW,decompile 0x2A2BA
+0x036B54,flag getter 0xFEBF5ED6 bit3 (Engine Brake),Engine Brake,MEDIUM,decompile 0x36B54
+0x036B70,flag getter 0xFEBF5ED6 bit4 (Engine Brake),Engine Brake,MEDIUM,decompile 0x36B70
+0x037106,flag getter 0xFEBF5EDC bit2 (shared; EB/anti-lift),Engine Brake,MEDIUM,decompile 0x37106
+0x037122,flag getter 0xFEBF5EDC bit3 (shared; EB/anti-lift),Engine Brake,MEDIUM,decompile 0x37122
+0x02BF72,Speed Monitor: computation (consts 0x174487/0x1743C8),Speed Monitor,LOW,decompile 0x2BF72
+0x02FF50,Speed Monitor: computation (ECT/IAT/RPM; consts 0x172F0D/0x17116B),Speed Monitor,LOW,decompile 0x2FF50
+0x049E92,Speed Monitor: computation (input febf601a; const 0x17448E),Speed Monitor,LOW,decompile 0x49E92
+0x0782CC,Speed Monitor: enable gate (const 0x172F2E),Speed Monitor,MEDIUM,decompile 0x782CC
+0x078FFC,Speed Monitor: gate (const 0x155C93; flag 0xFEBF62EF bit0),Speed Monitor,LOW,decompile 0x78FFC
+0x07A96E,Speed Monitor: curve reader (map 0x171B10/0x171B50 by RPM),Speed Monitor,LOW,decompile 0x7A96E
+0x07AA60,Speed Monitor: curve reader (map 0x171524),Speed Monitor,LOW,decompile 0x7AA60
+0x07ABF8,Speed Monitor: map reader (map 0x171EB0/0x1721F8 10x14 by RPM),Speed Monitor,LOW,decompile 0x7ABF8
+0x02CC0A,Cruise: throttle feed-forward lookup (map Throttle Feed-Forward vs Target Angle),Cruise Control,HIGH,decompile 0x2CC0A
+0x02D118,Cruise: set-speed default lookup (map Set-Speed Default vs Gear),Cruise Control,HIGH,decompile 0x2D118
+0x02EFE4,Cruise: speedometer-correction lookup (map Speedometer Correction per mille vs Speed),Cruise Control,HIGH,decompile 0x2EFE4
+0x02F6B4,Cruise: cancel-switch plausibility check (maps Cancel-Switch Low/High vs Speed),Cruise Control,HIGH,decompile 0x2F6B4
+0x05CE7C,EVAP: enable gate (const 0x172EEE),EVAP Purge,MEDIUM,decompile 0x5CE7C
+0x06660C,EVAP: enable-map lookup (map EVAP Purge Enable Map vs TP x RPM),EVAP Purge,HIGH,decompile 0x6660C
+0x066868,EVAP: purge computation (fef01fee; FUN_00065674),EVAP Purge,LOW,decompile 0x66868
+0x066AEE,EVAP: purge control (flag 0xFEBF6499; fef01fec),EVAP Purge,MEDIUM,decompile 0x66AEE
+0x04318C,IMU/Wheel-speed: validity stage (const 0x172F0D; FUN_0007AD5E),IMU / Wheel Speed,LOW,decompile 0x4318C
+0x04323E,IMU/Wheel-speed: computation (consts 0x172F0D/0x155B6C; RPM),IMU / Wheel Speed,LOW,decompile 0x4323E
+0x04A054,IMU/Wheel-speed: computation (consts 0x17448E/0x174487),IMU / Wheel Speed,LOW,decompile 0x4A054
+0x05CDF6,IMU/Wheel-speed: enable/validity gate (consts 0x174487/8E; gear; FUN_00036D6E),IMU / Wheel Speed,MEDIUM,decompile 0x5CDF6
+0x0BB4F8,IMU/Wheel-speed: computation (consts 0x174487/0x17113E/0x17112E; GP/gear),IMU / Wheel Speed,LOW,decompile 0xBB4F8
+0x0BBFA0,IMU/Wheel-speed: computation (consts 0x174487/0x172F10/0x171160; ECT/gear),IMU / Wheel Speed,LOW,decompile 0xBBFA0
+0x028FA0,Anti-Lift: throttle-based pitch-limit lookup (map Pitch Control Throttle-Based Pitch Limit),Anti-Lift Control,HIGH,decompile 0x28FA0
+0x029A56,Anti-Lift: pitch-angle reference lookup stage 1 (map Anti-Lift Pitch-Angle Reference stage 1),Anti-Lift Control,HIGH,decompile 0x29A56
+0x02FD42,Cruise: speed-limit gain lookup (map Speed-Limit Gain vs Speed Error),Cruise Control,HIGH,decompile 0x2FD42
+0x04A8B6,HO2: rich-to-lean proportional-step lookup (map vs RPM; Bank 1/2),HO2 / Closed Loop,HIGH,decompile 0x4A8B6
+0x04A9F8,HO2: lean-to-rich proportional-step lookup (map vs RPM; Bank 1/2),HO2 / Closed Loop,HIGH,decompile 0x4A9F8
+0x0599D8,Idle: dashpot/decel-airflow lookup (maps Dashpot vs ECT + Decel Airflow vs RPM),Idle Control,HIGH,decompile 0x599D8
+0x05A2EA,Idle: correction-curve A lookup,Idle Control,MEDIUM,decompile 0x5A2EA
+0x05A720,Idle: flag setter fef011c5 bit0,Idle Control,MEDIUM,decompile 0x5A720
+0x05AD08,Idle: feedback-step lookup (maps Feedback Step RPM Above/Below Target),Idle Control,HIGH,decompile 0x5AD08
+0x05AF24,Idle: airflow-map lookup (map Airflow Map vs RPM x ECT Set 1/2),Idle Control,HIGH,decompile 0x5AF24
+0x05B4CC,Idle: load-airflow lookup (maps Load Airflow Curve A/B),Idle Control,HIGH,decompile 0x5B4CC
+0x078942,EXCV: gear-index helper (channel/gear -> table index),Exhaust Control Valve (EXCV),MEDIUM,decompile 0x78942
+0x079124,EXCV: control stage (const 0x172F46; sensor 0xFEBF62E5),Exhaust Control Valve (EXCV),LOW,decompile 0x79124
+0x07919A,Ride Mode: throttle-threshold map lookup (map Ride Mode Threshold vs Throttle x RPM),Throttle By Wire,HIGH,decompile 0x7919A
+0x09033C,ETV air/torque model map reader (map 0x1969D4 10x21),Throttle By Wire,MEDIUM,decompile 0x9033C
+0x0903BE,ETV air/torque model map reader (map 0x1973AC 10x21),Throttle By Wire,MEDIUM,decompile 0x903BE
+0x0A1A94,Core: scale/interpolation helper,Core,MEDIUM,decompile 0xA1A94
+0x05C5E0,Meter: fuel-consumption scaling (maps RPM Factor + IAT Factor),Meter / Dash,HIGH,decompile 0x5C5E0
+0x02C350,Rev Limiter: hot-engine limiter-delay lookup (map Hot-Engine Limiter Delay vs ECT),Limiters,HIGH,decompile 0x2C350
