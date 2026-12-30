@@ -36,3 +36,33 @@ ram_address,name,meaning,display_unit,conversion,confidence
 0xFEF0256C,APS raw E,Accelerator sensor ADC ch2B (12-bit),raw,X,medium
 0xFEF0256E,TP raw A,Throttle sensor ADC ch0B (12-bit),raw,X,medium
 0xFEF02570,TP raw B,Throttle sensor ADC ch2C (12-bit),raw,X,medium
+0xFEF026D4,TC level,"Active traction-control level 1-10, set by ride-mode preset/user mode; selects TC curves",level,,high
+0xFEF00702,Launch-control flags,"Launch-control status byte (bit0 armed/active, bit2 state copy, bit6 LC map select)",bitfield,,high
+0xFEF0510E,Cycle counter,Free-running loop counter stepped +1 each cycle (debounce / delay timing),count,,high
+0xFEF026D2,Power mode (active),Active power/throttle mode copied from the ride-mode preset,mode,,high
+0xFEF026D3,Throttle slot (active),"Active throttle slot / power mode; indexes ETV map table (0=PWR1,1=PWR2,2=PWR3)",slot,,high
+0xFEF00A13,Anti-lift stage A step,Anti-lift (wheelie) stage-A step counter 1-4,step,,high
+0xFEF00A14,Anti-lift stage B step,Anti-lift (wheelie) stage-B step counter 1-4,step,,high
+0xFEF026D7,Anti-lift level,Active anti-lift (wheelie-control) level 0-10,level,,high
+0xFEF026D6,Engine-brake level,Active engine-brake (EB) level,level,,medium
+0xFEF026D5,Ride-mode field 3,"Ride-mode preset field 3 (map index, looked up by FUN_29438)",index,,medium
+0xFEF026D8,Quickshift mode,Active quickshift (QS) mode,mode,,medium
+0xFEF025CE,Gear-position sensor,Gear-position sensor voltage (raw ADC),ADC,,high
+0xFEF02604,Throttle opening rate,Throttle opening rate (TP now minus TP 4 samples ago),,,high
+0xFEF02600,Throttle valve position,Throttle valve (ETV) position,,,high
+0xFEF025D2,Throttle/grip angle,Throttle or grip angle (selected),,,high
+0xFEF025A6,Supply voltage,Supply voltage (ADC ch03),V,,high
+0xFEF025A8,Supply voltage (filtered),Filtered copy of supply voltage,V,,high
+0xFEF02594,RPM,Engine speed (variant),RPM,X/2.56,high
+0xFEF0263C,Rear wheel speed,Rear wheel speed (averaged),,,high
+0xFEF0263A,Front wheel speed,Front wheel speed,,,high
+0xFEF009F2,Rear wheel speed (filtered),Filtered copy of rear wheel speed,,,high
+0xFEF026BE,Coolant temperature,Engine coolant temperature,,,high
+0xFEF026C5,Intake air temperature,Intake air temperature,,,high
+0xFEF025BE,Atmospheric pressure,Atmospheric / barometric pressure,,,medium
+0xFEF009E2,Throttle opening request,Throttle-valve opening request,,,medium
+0xFEF01202,Injector timing (primary),Primary injector timing,,,medium
+0xFEF0257A,ADC ch33 raw,Raw ADC channel 0x33,ADC,,medium
+0xFEF026BC,ADC ch2A raw,Raw ADC channel 0x2A,ADC,,medium
+0xFEF0257C,Temperature ch00 raw,Raw ADC temperature channel 0x00,ADC,,medium
+0xFEF0258A,ADC ch0E raw,Raw ADC channel 0x0E,ADC,,medium
