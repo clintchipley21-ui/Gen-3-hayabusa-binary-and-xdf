@@ -61773,7 +61773,7 @@ Confidence MEDIUM. @0x18DA96 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x205D6" flags="0x0">
-    <title>EVAP Purge :: FUN_5CF3A threshold vs fef01f54 #1</title>
+    <title>EVAP Purge :: evap_purge_reset threshold vs fef01f54 #1</title>
     <description>Compared with RAM fef01f54, whose meaning is not identified yet (written by EVAP Purge reader (expr)).
 STOCK (5JCZSNC0): 8 raw (raw 8 / 0x8).
 Confidence MEDIUM. @0x18DA98 - full notes: docs/xdf-notes.csv</description>
@@ -61790,7 +61790,7 @@ Confidence MEDIUM. @0x18DA98 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x205D7" flags="0x0">
-    <title>EVAP Purge :: FUN_5CF3A threshold vs fef01f54 #2</title>
+    <title>EVAP Purge :: evap_purge_reset threshold vs fef01f54 #2</title>
     <description>Compared with RAM fef01f54, whose meaning is not identified yet (written by EVAP Purge reader (expr)).
 STOCK (5JCZSNC0): 248 raw (raw 248 / 0xF8).
 Confidence MEDIUM. @0x18DA9A - full notes: docs/xdf-notes.csv</description>
@@ -70016,7 +70016,7 @@ Confidence MEDIUM. @0x18F11C - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x207B4" flags="0x0">
-    <title>Sensors / Ride Mode / Comms :: FUN_63E02 value written to fef084b0 #1</title>
+    <title>Sensors / Ride Mode / Comms :: snapshot_sensor_block value written to fef084b0 #1</title>
     <description>Written directly into RAM fef084b0 (initial, fallback or target value). Writer of fef084b0: Sensors / Ride Mode / Comms reader (alias of fef01f8a).
 STOCK (5JCZSNC0): 1 raw (raw 1 / 0x1).
 Confidence HIGH. @0x18F11D - full notes: docs/xdf-notes.csv</description>
@@ -70050,7 +70050,7 @@ Confidence HIGH. @0x18F11E - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x207B6" flags="0x0">
-    <title>Sensors / Ride Mode / Comms :: FUN_63E02 value written to fef084ae #2</title>
+    <title>Sensors / Ride Mode / Comms :: snapshot_sensor_block value written to fef084ae #2</title>
     <description>Written directly into RAM fef084ae (initial, fallback or target value). Writer of fef084ae: Sensors / Ride Mode / Comms reader (alias of fef01f89).
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence HIGH. @0x18F11F - full notes: docs/xdf-notes.csv</description>
@@ -70067,7 +70067,7 @@ Confidence HIGH. @0x18F11F - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x207B7" flags="0x0">
-    <title>Cruise Control :: FUN_2EFAE value written to fef026da #1</title>
+    <title>Cruise Control :: state_machine_FEF00A18 value written to fef026da #1</title>
     <description>Written directly into RAM fef026da (initial, fallback or target value). Writer of fef026da: cruise-control logic (expr).
 STOCK (5JCZSNC0): 15 raw (raw 15 / 0xF).
 Confidence HIGH. @0x18F135 - full notes: docs/xdf-notes.csv</description>
@@ -74860,7 +74860,7 @@ Confidence MEDIUM. @0x1B6F90 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CB" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: parameter #1</title>
-    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
+    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by unpack_record. Leave stock.
 STOCK (5JCZSNC0): -17846784 raw (raw -17846784 / 0xFEEFAE00).
 Confidence MEDIUM. @0x1B6F94 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -74877,7 +74877,7 @@ Confidence MEDIUM. @0x1B6F94 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CC" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: parameter #2</title>
-    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
+    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by unpack_record. Leave stock.
 STOCK (5JCZSNC0): -17844480 raw (raw -17844480 / 0xFEEFB700).
 Confidence MEDIUM. @0x1B6F98 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -74894,7 +74894,7 @@ Confidence MEDIUM. @0x1B6F98 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CD" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: parameter #3</title>
-    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
+    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by unpack_record. Leave stock.
 STOCK (5JCZSNC0): 67109120 raw (raw 67109120 / 0x4000100).
 Confidence MEDIUM. @0x1B6F9C - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -74911,7 +74911,7 @@ Confidence MEDIUM. @0x1B6F9C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CE" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: parameter #4</title>
-    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
+    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by unpack_record. Leave stock.
 STOCK (5JCZSNC0): -17845752 raw (raw -17845752 / 0xFEEFB208).
 Confidence MEDIUM. @0x1B6FA0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -74928,7 +74928,7 @@ Confidence MEDIUM. @0x1B6FA0 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208CF" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: parameter #5</title>
-    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
+    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by unpack_record. Leave stock.
 STOCK (5JCZSNC0): -17843456 raw (raw -17843456 / 0xFEEFBB00).
 Confidence MEDIUM. @0x1B6FA4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -74945,7 +74945,7 @@ Confidence MEDIUM. @0x1B6FA4 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208D0" flags="0x0">
     <title>ETV Monitor / Level-2 Safety :: parameter #6</title>
-    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by FUN_83E7A. Leave stock.
+    <description>Read by (ETV level-2 safety). Pointer triple for the ETV safety monitor - param_1 selects one of two sets (0x1B6F94 / 0x1B6FA0); each triple is checked by unpack_record. Leave stock.
 STOCK (5JCZSNC0): 67109120 raw (raw 67109120 / 0x4000100).
 Confidence MEDIUM. @0x1B6FA8 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -75496,7 +75496,7 @@ Confidence MEDIUM. @0x1B90BC - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x208F0" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #7</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 1031952 raw (raw 1031952 / 0xFBF10).
 Confidence MEDIUM. @0x1B9114 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -77693,7 +77693,7 @@ Confidence MEDIUM. @0x1B93FC - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20971" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #8</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1B9400 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -77710,7 +77710,7 @@ Confidence MEDIUM. @0x1B9400 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20972" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #9</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1B9402 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -77727,7 +77727,7 @@ Confidence MEDIUM. @0x1B9402 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20973" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #10</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1B9404 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -77744,7 +77744,7 @@ Confidence MEDIUM. @0x1B9404 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20974" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #11</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1B9406 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -77761,7 +77761,7 @@ Confidence MEDIUM. @0x1B9406 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20975" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #12</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1B9408 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -77778,7 +77778,7 @@ Confidence MEDIUM. @0x1B9408 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20976" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #13</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1B940A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -77795,7 +77795,7 @@ Confidence MEDIUM. @0x1B940A - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20977" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #14</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1B9412 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -77812,7 +77812,7 @@ Confidence MEDIUM. @0x1B9412 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20978" flags="0x0">
     <title>Diagnostics - OBD / Communication :: Diag Comms Parameter parameter #15</title>
-    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via FUN_220A0/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
+    <description>Read by OBD/CAN diagnostics (diagnostic comms). AND-mask applied to a hardware comms register (via gear_packed_table_get/220D8) to set or clear CAN/diagnostic bits on enable/disable. Leave stock.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1B9416 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
@@ -79007,7 +79007,7 @@ Confidence MEDIUM. @0x1B9477 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209BE" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_9951E debounce/timer count #1</title>
+    <title>Diagnostics - OBD / Communication :: dtc_scan_loop debounce/timer count #1</title>
     <description>Compared with fef06dca, a counter the code steps by 1 each cycle, so this is a cycle count (debounce/delay), not a sensor value.
 STOCK (5JCZSNC0): 4 raw (raw 4 / 0x4).
 Confidence HIGH. @0x1B9511 - full notes: docs/xdf-notes.csv</description>
@@ -79802,7 +79802,7 @@ Confidence MEDIUM. @0x1BA218 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209EC" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_98BBA table element #1</title>
+    <title>Diagnostics - OBD / Communication :: dtc_entry_check table element #1</title>
     <description>Part of a table the code reads by index.
 STOCK (5JCZSNC0): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x1BA21B - full notes: docs/xdf-notes.csv</description>
@@ -79887,7 +79887,7 @@ Confidence MEDIUM. @0x1BA224 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209F1" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_98016 threshold (computed input) #1</title>
+    <title>Diagnostics - OBD / Communication :: dtc_priority_compare threshold (computed input) #1</title>
     <description>Compared with a value computed inside the function (not a single RAM variable).
 STOCK (5JCZSNC0): 2 raw (raw 2 / 0x2).
 Confidence MEDIUM. @0x1BA226 - full notes: docs/xdf-notes.csv</description>
@@ -80115,7 +80115,7 @@ Confidence MEDIUM. @0x1BA330 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209FE" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_97B2A table element #1</title>
+    <title>Diagnostics - OBD / Communication :: clear_FEF06BD2_state table element #1</title>
     <description>Part of a table the code reads by index.
 STOCK (5JCZSNC0): 5 raw (raw 5 / 0x5).
 Confidence MEDIUM. @0x1BA336 - full notes: docs/xdf-notes.csv</description>
@@ -81546,7 +81546,7 @@ Confidence MEDIUM. @0x1BC66E - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A50" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_A3FAE parameter #1</title>
+    <title>Diagnostics - OBD / Communication :: app_table_dispatch parameter #1</title>
     <description>No code reads this address directly (only data/pointer references), so it is probably a field inside a structure. Purpose unknown - leave stock.
 STOCK (5JCZSNC0): 63 raw (raw 63 / 0x3F).
 Confidence LOW. @0x1BC6BC - full notes: docs/xdf-notes.csv</description>
@@ -81564,7 +81564,7 @@ Confidence LOW. @0x1BC6BC - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x20A51" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_A3FAE parameter #2</title>
+    <title>Diagnostics - OBD / Communication :: app_table_dispatch parameter #2</title>
     <description>No code reads this address directly (only data/pointer references), so it is probably a field inside a structure. Purpose unknown - leave stock.
 STOCK (5JCZSNC0): 63 raw (raw 63 / 0x3F).
 Confidence LOW. @0x1BC6BD - full notes: docs/xdf-notes.csv</description>

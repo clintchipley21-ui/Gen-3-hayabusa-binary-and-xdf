@@ -10,12 +10,12 @@ address,name,references_in_notes
 0x1B9FA,ECU Settings reader,6
 0x1BB2E,ECU Settings reader,8
 0x219F6,input selector dispatch,4
-0x220A0,unidentified,9
-0x25710,unidentified,1
+0x220A0,gear_packed_table_get,9
+0x25710,check_sign_match,1
 0x26A5E,OBD/CAN diagnostics,4
 0x26A9E,OBD/CAN diagnostics,3
-0x27478,unidentified,2
-0x28000,unidentified,1
+0x27478,event_callback_dispatch,2
+0x28000,wrapper_FUN_1A198,1
 0x28508,Pitch Control reader,6
 0x28582,Pitch Control reader,4
 0x28618,launch-control logic,6
@@ -144,7 +144,7 @@ address,name,references_in_notes
 0x2D2F0,cruise-control logic,8
 0x2D3B6,cruise-control logic,11
 0x2D538,cruise-control logic,9
-0x2D67A,unidentified,2
+0x2D67A,check_mode_conditions,2
 0x2D724,cruise-control logic,4
 0x2D7A4,cruise-control logic,2
 0x2D96C,cruise-control logic,12
@@ -176,7 +176,7 @@ address,name,references_in_notes
 0x2EC1E,cruise-control logic,4
 0x2ECBC,cruise-control logic,2
 0x2EF00,cruise-control logic,4
-0x2EFAE,unidentified,1
+0x2EFAE,state_machine_FEF00A18,1
 0x2F046,cruise-control logic,4
 0x2F17E,get_FEF00A90_b0,1
 0x2F1A4,get_FEF00A90_b1,2
@@ -311,12 +311,12 @@ address,name,references_in_notes
 0x343D6,Diagnostics - Monitors reader,2
 0x34544,O2 closed-loop reader,1
 0x34592,O2 closed-loop reader,1
-0x346CA,unidentified,1
+0x346CA,set_FEF00C8E_ch_b4b5,1
 0x347F8,DTC monitor,9
 0x34A06,Diagnostics - Monitors reader,2
 0x34B1C,O2 closed-loop reader,1
 0x34B64,O2 closed-loop reader,1
-0x34CAC,unidentified,1
+0x34CAC,set_FEF00C9C_ch_b4b6,1
 0x34F8C,Diagnostics - Monitors reader,2
 0x3502C,Diagnostics - Monitors reader,2
 0x35094,Diagnostics - Monitors reader,2
@@ -331,7 +331,7 @@ address,name,references_in_notes
 0x362FA,get_FEF00CD7_b3,1
 0x36320,get_FEF00CD7_b4,1
 0x365B8,decel-fuel-cut logic,3
-0x36810,unidentified,3
+0x36810,get_FEF00CDB_b4b5,3
 0x36976,Fuel Blend reader,1
 0x36A0E,get_FEF00CDD_b2,3
 0x36A34,get_FEF00CDD_b3,1
@@ -435,12 +435,12 @@ address,name,references_in_notes
 0x3C9E2,O2 closed-loop reader,1
 0x3CAAE,O2 closed-loop reader,1
 0x3CB2A,O2 closed-loop reader,1
-0x3CCD8,unidentified,1
+0x3CCD8,set_FEF00DBD_ch_b1b5,1
 0x3CE94,Diagnostics - Monitors reader,2
 0x3CECC,Diagnostics - Monitors reader,2
 0x3CFF0,O2 closed-loop reader,1
 0x3D038,O2 closed-loop reader,1
-0x3D1CE,unidentified,1
+0x3D1CE,set_FEF00DC9_ch_b3,1
 0x3D46C,Diagnostics - Monitors reader,4
 0x3D51A,HO2 / Closed Loop reader,2
 0x3D5AC,O2 closed-loop reader,1
@@ -841,7 +841,7 @@ address,name,references_in_notes
 0x5171C,ignition map reader,15
 0x517B4,ignition map reader,21
 0x518EC,ignition map reader,6
-0x51A38,unidentified,1
+0x51A38,set_FEF0165C_sw,1
 0x51A90,ignition gear/mode select,2
 0x51B02,ignition map reader,13
 0x51B8E,ignition map reader,4
@@ -1023,7 +1023,7 @@ address,name,references_in_notes
 0x5CD5A,EVAP Purge reader,3
 0x5CDEC,Cooling Fan reader,2
 0x5CF20,EVAP Purge reader,3
-0x5CF3A,unidentified,2
+0x5CF3A,evap_purge_reset,2
 0x5CF6E,EVAP Purge reader,4
 0x5CFB0,EVAP Purge reader,6
 0x5D1B4,EVAP Purge reader,4
@@ -1081,7 +1081,7 @@ address,name,references_in_notes
 0x63AAE,Sensors / Ride Mode / Comms reader,6
 0x63BDA,Sensors / Ride Mode / Comms reader,14
 0x63D6C,Sensors / Ride Mode / Comms reader,2
-0x63E02,unidentified,2
+0x63E02,snapshot_sensor_block,2
 0x646EC,Sensors / Ride Mode / Comms reader,3
 0x682D6,Sensors / Ride Mode / Comms reader,3
 0x69972,Sensors / Ride Mode / Comms reader,7
@@ -1093,7 +1093,7 @@ address,name,references_in_notes
 0x69C02,Sensors / Ride Mode / Comms reader,8
 0x69CC6,Sensors / Ride Mode / Comms reader,3
 0x69DD2,Sensors / Ride Mode / Comms reader,6
-0x69F02,unidentified,1
+0x69F02,state_update_FEF0208B,1
 0x69F9E,Sensors / Ride Mode / Comms reader,2
 0x6A000,Sensors / Ride Mode / Comms reader,2
 0x6A156,Sensors / Ride Mode / Comms reader,1
@@ -1145,7 +1145,7 @@ address,name,references_in_notes
 0x6D158,Sensor Scaling (MAP/baro) reader,2
 0x6D184,Sensor Scaling (MAP/baro) reader,7
 0x6D226,Sensor Scaling (MAP/baro) reader,2
-0x6D270,unidentified,1
+0x6D270,compute_FEF025AE_scaled,1
 0x6D29C,sensor scaling,4
 0x6D2C0,Sensor Scaling (MAP/baro) reader,4
 0x6D348,SWITCH Sensor Scaling (MAP/baro) reader,2
@@ -1206,7 +1206,7 @@ address,name,references_in_notes
 0x736B2,SWITCH Sensor Scaling (MAP/baro) reader,2
 0x73714,sensor scaling,10
 0x7386A,Sensor Scaling (MAP/baro) reader,2
-0x738BC,unidentified,1
+0x738BC,set_FEF025D0_scaled,1
 0x73902,Sensor Scaling (MAP/baro) reader,8
 0x73988,SWITCH Sensor Scaling (MAP/baro) reader,2
 0x73A3E,launch-control logic,2
@@ -1361,7 +1361,7 @@ address,name,references_in_notes
 0x7BEAC,Throttle By Wire reader,2
 0x7BF48,Throttle By Wire reader,6
 0x7C024,Throttle By Wire reader,6
-0x7C0F0,unidentified,1
+0x7C0F0,is_FEF025F8_above_cal,1
 0x7C108,Throttle By Wire reader,11
 0x7C214,Throttle By Wire reader,6
 0x7C4CE,ETV power-mode throttle-map selector,84
@@ -1393,7 +1393,7 @@ address,name,references_in_notes
 0x7DE20,ETV Monitor / Level-2 Safety reader,4
 0x7E02A,ETV Monitor / Level-2 Safety reader,2
 0x7E18A,ETV Monitor / Level-2 Safety reader,4
-0x7E4E0,unidentified,1
+0x7E4E0,set_FEF02E80_sw,1
 0x7E9DC,ETV safety monitor,4
 0x7EB02,ETV Monitor / Level-2 Safety reader,4
 0x7EC02,ETV Monitor / Level-2 Safety reader,2
@@ -1461,7 +1461,7 @@ address,name,references_in_notes
 0x83166,ETV Monitor / Level-2 Safety reader,7
 0x83880,SWITCH ETV Monitor / Level-2 Safet reader,2
 0x83CEA,ETV Monitor / Level-2 Safety reader,2
-0x83E7A,unidentified,6
+0x83E7A,unpack_record,6
 0x83F98,ETV Monitor / Level-2 Safety reader,12
 0x85C44,ETV Monitor / Level-2 Safety reader,4
 0x85DB2,ETV Monitor / Level-2 Safety reader,2
@@ -1500,11 +1500,11 @@ address,name,references_in_notes
 0x8E3DE,OBD/CAN diagnostics,8
 0x8E4FE,OBD/CAN diagnostics,2
 0x8E5C4,OBD/CAN diagnostics,7
-0x8E6D2,unidentified,1
+0x8E6D2,wrapper_1B3D4_1B36C,1
 0x8E6F2,OBD/CAN diagnostics,8
 0x8E76C,OBD/CAN diagnostics,3
 0x8EA52,OBD/CAN diagnostics,8
-0x8EFA2,unidentified,1
+0x8EFA2,tick_counter_FEF0510C,1
 0x8F0F0,OBD/CAN diagnostics,32
 0x8F3BA,OBD/CAN diagnostics,4
 0x8F632,OBD/CAN diagnostics,2
@@ -1554,7 +1554,7 @@ address,name,references_in_notes
 0x91DDE,table_interp_2d,3
 0x91FA2,interp_kernel_2d,0
 0x92104,table_interp_2d_v2,0
-0x9236E,unidentified,2
+0x9236E,get_inverted_flag,2
 0x924AE,OBD/CAN diagnostics,2
 0x924B8,OBD/CAN diagnostics,2
 0x93464,Diagnostics - DTC Lamp Control reader,4
@@ -1571,32 +1571,32 @@ address,name,references_in_notes
 0x97726,OBD/CAN diagnostics,2
 0x97856,OBD/CAN diagnostics,2
 0x978FC,OBD/CAN diagnostics,1
-0x97B2A,unidentified,1
+0x97B2A,clear_FEF06BD2_state,1
 0x97C6C,OBD/CAN diagnostics,3
 0x97CAA,OBD/CAN diagnostics,3
 0x97D5E,OBD/CAN diagnostics,1
 0x97E0A,OBD/CAN diagnostics,1
 0x97EF2,OBD/CAN diagnostics,2
-0x98016,unidentified,1
+0x98016,dtc_priority_compare,1
 0x980B2,OBD/CAN diagnostics,2
 0x987FA,OBD/CAN diagnostics,3
 0x988C0,OBD/CAN diagnostics,2
 0x988E0,OBD/CAN diagnostics,4
-0x98BBA,unidentified,1
+0x98BBA,dtc_entry_check,1
 0x98C6C,OBD/CAN diagnostics,1
 0x98D6C,OBD/CAN diagnostics,2
 0x9901A,OBD/CAN diagnostics,8
-0x991AE,unidentified,1
+0x991AE,dtc_dispatch,1
 0x992E4,OBD/CAN diagnostics,1
 0x99394,OBD/CAN diagnostics,6
-0x9951E,unidentified,1
+0x9951E,dtc_scan_loop,1
 0x997F6,Diagnostics - DTC Lamp Control reader,1
 0x999F0,Diagnostics - DTC Lamp Control reader,3
 0x99AAA,Diagnostics - DTC Lamp Control reader,2
 0x99CF4,Diagnostics - DTC Lamp Control reader,3
 0x99E2A,DTC monitor,120
 0x9A65A,OBD/CAN diagnostics,5
-0x9A752,unidentified,1
+0x9A752,dtc_queue_entry,1
 0x9B3F4,OBD/CAN diagnostics,4
 0x9B4AC,OBD/CAN diagnostics,0
 0x9B4F4,SWITCH Diagnostics - OBD / Communi reader,0
@@ -1607,12 +1607,12 @@ address,name,references_in_notes
 0x9C9A2,OBD/CAN diagnostics,1
 0x9CB3C,OBD/CAN diagnostics,4
 0x9CC1A,OBD/CAN diagnostics,2
-0x9D1D0,unidentified,2
+0x9D1D0,eval_condition_4arg,2
 0x9D548,OBD/CAN diagnostics,1
 0x9DA94,Diagnostics - DTC Lamp Control reader,1
 0x9DB60,OBD/CAN diagnostics,2
 0x9DC02,OBD/CAN diagnostics,1
-0x9E0DA,unidentified,1
+0x9E0DA,compare_u16_vs_130,1
 0x9E3B0,OBD/CAN diagnostics,1
 0x9E826,memcpy_bytes,0
 0x9F3E8,OBD/CAN diagnostics,4
@@ -1626,18 +1626,18 @@ address,name,references_in_notes
 0x9FBB8,OBD/CAN diagnostics,1
 0x9FEC6,OBD/CAN diagnostics,1
 0xA0068,OBD/CAN diagnostics,1
-0xA00BE,unidentified,1
+0xA00BE,dtc_state_step,1
 0xA06DE,OBD/CAN diagnostics,2
 0xA0B86,OBD/CAN diagnostics,2
 0xA1AC4,OBD/CAN diagnostics,2
-0xA1E40,unidentified,2
+0xA1E40,dtc_state_bit_test,2
 0xA2124,OBD/CAN diagnostics,2
-0xA2180,unidentified,1
+0xA2180,wrapper_FUN_A2174,1
 0xA2242,OBD/CAN diagnostics,10
 0xA257C,OBD/CAN diagnostics,3
 0xA25BC,OBD/CAN diagnostics,8
-0xA2604,unidentified,1
-0xA27DE,unidentified,4
+0xA2604,action_dispatch_A3794,1
+0xA27DE,trigger_on_nibble_1to0,4
 0xA29D8,OBD/CAN diagnostics,6
 0xA2A3E,unidentified,2
 0xA2C66,OBD/CAN diagnostics,2
@@ -1652,7 +1652,7 @@ address,name,references_in_notes
 0xA36F2,OBD/CAN diagnostics,3
 0xA397A,OBD/CAN diagnostics,7
 0xA3C4A,ECU Settings reader,1
-0xA3FAE,unidentified,2
+0xA3FAE,app_table_dispatch,2
 0xA40DE,OBD/CAN diagnostics,3
 0xA41D8,OBD/CAN diagnostics,2
 0xA424A,OBD/CAN diagnostics,4

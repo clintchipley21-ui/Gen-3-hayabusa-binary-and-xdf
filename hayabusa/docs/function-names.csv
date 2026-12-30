@@ -1639,3 +1639,40 @@ address,name,subsystem,confidence,evidence
 0X77D5C,get_FEF02852_b1,accessor,HIGH,Reads bit 1 of RAM 0xFEF02852
 0X77DA8,get_FEF02852_b3,accessor,HIGH,Reads bit 3 of RAM 0xFEF02852
 0X943D2,no_op_943d2,util,HIGH,Empty function (no operation)
+0X346CA,set_FEF00C8E_ch_b4b5,mutator,HIGH,"hand-read: arg(channel,value) sets/clears bit 4 or 5 of RAM 0xFEF00C8E"
+0X34CAC,set_FEF00C9C_ch_b4b6,mutator,HIGH,"hand-read: arg(channel,value) sets/clears bit 4 or 6 of RAM 0xFEF00C9C"
+0X3CCD8,set_FEF00DBD_ch_b1b5,mutator,HIGH,"hand-read: arg(channel,value) sets/clears bit 1 or 5 of RAM 0xFEF00DBD"
+0X51A38,set_FEF0165C_sw,mutator,HIGH,hand-read: switch(channel) sets/clears bits of RAM 0xFEF0165C
+0X7E4E0,set_FEF02E80_sw,mutator,HIGH,hand-read: switch(channel) sets/clears bits of RAM 0xFEF02E80
+0X36810,get_FEF00CDB_b4b5,accessor,HIGH,hand-read: returns bit 4 (arg 0) or bit 5 (arg 1) of RAM 0xFEF00CDB
+0X27478,event_callback_dispatch,dispatch,MEDIUM,hand-read: descriptor-driven dispatcher; indirect-calls the handler at descriptor+4 when the tag byte matches
+0X5CF3A,evap_purge_reset,evap,MEDIUM,hand-read: clears EVAP purge flags (0xFEF020C6/CE/D3) and calls the EVAP purge routine
+0X8EFA2,tick_counter_FEF0510C,timing,MEDIUM,hand-read: increments 0xFEF0510C (saturating) each time the free-running timer advances ~4000 units
+0X9E0DA,compare_u16_vs_130,util,MEDIUM,hand-read: sets *out = (in <= 130) and returns (in > 130)
+0X7C0F0,is_FEF025F8_above_cal,util,MEDIUM,hand-read: returns (cal 0x1AD874) < RAM 0xFEF025F8
+0X97B2A,clear_FEF06BD2_state,diag,MEDIUM,hand-read: clears DTC-state 0xFEF06BD2 when a sub-check returns 1 and the state is 0x11 or 0x22
+0X2EFAE,state_machine_FEF00A18,state,MEDIUM,hand-read: updates state byte 0xFEF00A18 from 0xFEF00A17 and sub-input results via a switch
+0X63E02,snapshot_sensor_block,state,MEDIUM,hand-read: copies the 0xFEF026Exx sensor block into the 0xFEF01F74 shadow block (gated by 0xFEF021A7 bit 3)
+0X83E7A,unpack_record,util,MEDIUM,hand-read: decodes a tagged record descriptor (header byte 1; length/field bytes at +4..+6) into the output buffer
+0X220A0,gear_packed_table_get,table,MEDIUM,hand-read: reads a bit-packed per-gear table (UNK_FFFF89AC) with a computed mask
+0X6D270,compute_FEF025AE_scaled,sensor,MEDIUM,hand-read: 0xFEF025AE = 0xFEF0257C << 6 when two sub-checks are both zero
+0X738BC,set_FEF025D0_scaled,sensor,MEDIUM,"hand-read: 0xFEF025D0 = arg << 6, gated by 0xFEF00C60 flag bits"
+0X98016,dtc_priority_compare,diag,MEDIUM,hand-read: compares a DTC entry priority against current (0xFEF06BDC) using the 0x1BA1EF table
+0X98BBA,dtc_entry_check,diag,MEDIUM,hand-read: validates a DTC entry against 0xFEF06BDA/BDB state and the 0x1BA21B table
+0X9951E,dtc_scan_loop,diag,MEDIUM,hand-read: loops the DTC id list (0x1BC02C) reading each via FUN_9E0F8 and collecting status
+0XA1E40,dtc_state_bit_test,diag,MEDIUM,hand-read: tests a bit of DTC state index 0xFEF07B85 against the argument mask
+0XA3FAE,app_table_dispatch,dispatch,MEDIUM,hand-read: jump-table dispatch by index into the 0x1BC674 handler table / app-entry tables
+0X25710,check_sign_match,util,LOW,hand-read: returns (FUN_2208C(arg) == sign-bit of arg)
+0X9236E,get_inverted_flag,util,LOW,hand-read: returns inverted bit 0 of the value fetched by FUN_99102
+0X9D1D0,eval_condition_4arg,util,LOW,hand-read: 4-argument boolean gate on bit masks
+0X2D67A,check_mode_conditions,state,LOW,hand-read: large AND-chain of flag/sub-check conditions (enable evaluator)
+0X991AE,dtc_dispatch,diag,LOW,hand-read: 7-arg DTC handler dispatch via the 0x1BA1B4 pointer table
+0X9A752,dtc_queue_entry,diag,LOW,hand-read: stages DTC parameters on the stack (gated by 0xFEF06DE2) for a sub-handler
+0XA00BE,dtc_state_step,diag,LOW,hand-read: steps DTC state machine indexed by 0xFEF07B85 over the 0x1BA228 table
+0XA27DE,trigger_on_nibble_1to0,dispatch,LOW,hand-read: fires event_callback_dispatch on a high-nibble 1->0 transition of its two args
+0X69F02,state_update_FEF0208B,state,LOW,hand-read: updates counter/state 0xFEF0208B from 0xFEF021D2 flags and cal defaults
+0X3D1CE,set_FEF00DC9_ch_b3,mutator,HIGH,"hand-read: arg(channel,value) sets/clears bit 3 of RAM 0xFEF00DC9"
+0X28000,wrapper_FUN_1A198,wrapper,LOW,"hand-read: thin wrapper, calls FUN_1A198(3)"
+0X8E6D2,wrapper_1B3D4_1B36C,wrapper,LOW,hand-read: calls FUN_1B3D4(arg2) then FUN_1B36C(arg1-0x8000)
+0XA2180,wrapper_FUN_A2174,wrapper,LOW,"hand-read: thin wrapper, calls FUN_A2174()"
+0XA2604,action_dispatch_A3794,dispatch,LOW,hand-read: calls FUN_A3794 with a selector (4 if entry==1 else 2)
