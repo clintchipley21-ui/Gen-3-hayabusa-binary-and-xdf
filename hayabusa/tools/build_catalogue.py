@@ -99,6 +99,67 @@ for el in root:
 
 tables.sort(key=lambda r: (r[1], r[0])); scalars.sort(key=lambda r: (r[1], r[0])); flags.sort(key=lambda r: (r[1], r[0]))
 
+# ---- Axes tab: per-table X/Y axis breakpoint address, type (units), runtime input variable, readers, sharing ----
+ramname = {}
+with open(RAMVARS, newline='', encoding='utf-8') as f:
+    for row in csv.DictReader(f):
+        a = (row.get('ram_address') or '').strip().upper().replace('0X', '')
+        if a: ramname[a] = clean(row.get('name'))
+
+def ax_meta(el, axid):
+    """Return (address, units, size) for axis x or y, or None if absent/degenerate."""
+    for ax in el.findall('XDFAXIS'):
+        if ax.get('id') == axid:
+            ed = ax.find('EMBEDDEDDATA')
+            if ed is None: return None
+            addr = ed.get('mmedaddress') or ''
+            cnt = ed.get('mmedcolcount') or ed.get('mmedrowcount') or ''
+            u = ax.find('units'); u = (u.text.strip() if (u is not None and u.text) else '')
+            if not addr or addr == '0x0': return None
+            return addr, u, cnt
+    return None
+
+def axis_input(desc, axid):
+    """The runtime RAM variable that indexes this axis, read only from explicit traced note forms:
+    "X input = <name> (RAM 0x...)", "map(Xvar, Yvar)", or "X = 0x...". The loose "looked up by ..."
+    form is deliberately NOT used - it names the reader, not reliably the axis variable."""
+    d = html.unescape(desc)
+    mm = re.search(r'\b%s\s*input\s*=\s*[^.(]*\(RAM\s+0x(fef[0-9a-f]{4,5})\)' % axid, d, re.I)
+    if mm: return mm.group(1)
+    mm = re.search(r'map\(\s*(?:0x)?(fef[0-9a-f]{4,5})\s*,\s*(?:0x)?(fef[0-9a-f]{4,5})', d, re.I)
+    if mm: return mm.group(1 if axid == 'x' else 2)
+    mm = re.search(r'\b%s\s*(?:input|axis)?\s*=\s*(?:RAM\s+)?0x(fef[0-9a-f]{4,5})' % axid, d, re.I)
+    if mm: return mm.group(1)
+    return ''
+
+def ram_label(a):
+    if not a: return ''
+    key = a.upper()
+    nm = ramname.get(key, '')
+    return ('0x%s (%s)' % (key, nm)) if nm else '0x%s' % key
+
+share = collections.Counter()
+for el in root:
+    if el.tag == 'XDFTABLE':
+        for axid in ('x', 'y'):
+            mt = ax_meta(el, axid)
+            if mt: share[mt[0].upper()] += 1
+axes_rows = []
+for el in root:
+    if el.tag != 'XDFTABLE': continue
+    desc = clean(el.findtext('description')); title = clean(el.findtext('title'))
+    reader = resolve_funcs(desc); cs = cats_of(el)
+    xm = ax_meta(el, 'x'); ym = ax_meta(el, 'y')
+    xa, xu, xc = xm if xm else ('', '', '')
+    ya, yu, yc = ym if ym else ('', '', '')
+    xin = ram_label(axis_input(desc, 'x')) if xm else ''
+    yin = ram_label(axis_input(desc, 'y')) if ym else ''
+    sh = share.get(xa.upper(), 0) if xa else 0
+    axes_rows.append([title, cs[0] if cs else '', xa, xu, xin, ya, yu, yin,
+                      ('%s shared' % sh) if sh > 1 else '', reader])
+axes_rows.sort(key=lambda r: (r[1], r[0]))
+axis_in_known = sum(1 for r in axes_rows if r[4] or r[7])
+
 # ---- Functions tab: every named/referenced routine, with subsystem, confidence, evidence and ref count ----
 refcnt = {}
 with open(FUNIDX, newline='', encoding='utf-8') as f:
@@ -181,6 +242,7 @@ info = [
     ('Total items', str(len(tables) + len(scalars) + len(flags))),
     ('Functions indexed', '%d  (%d named)' % (len(func_rows), named_funcs)),
     ('RAM variables named', str(len(ram_rows))),
+    ('Axes', '%d tables; axis input variable traced for %d' % (len(axes_rows), axis_in_known)),
     ('', ''),
     ('Confidence tags', 'HIGH = role read directly from a code comparison / axis / switch;  MEDIUM = role known, other operand or exact field unresolved;  LOW = referenced but use not fully resolved;  untagged = hand-named / no trace note.'),
     ('Functions column', 'Decompiled routine(s) that read the item. Readable name shown where identified, else the raw FUN_<addr> handle.'),
@@ -208,8 +270,12 @@ style_sheet(ws, ['Function','Name','Subsystem','Confidence','References in notes
 ws = wb.create_sheet('RAM Variables')
 style_sheet(ws, ['RAM Address','Name','Meaning','Unit','Conversion','Confidence','References in notes'],
     ram_rows, [14,26,52,8,14,11,16], desc_col=3)
+ws = wb.create_sheet('Axes')
+style_sheet(ws, ['Table','Folder','X breakpoints @','X type','X input (RAM var)','Y breakpoints @','Y type','Y input (RAM var)','Shared','ECU routine(s)'],
+    axes_rows, [44,22,14,18,26,14,14,26,10,34], desc_col=10)
 
 wb.save(OUT)
 print('wrote', OUT)
 print('tables', len(tables), '| scalars', len(scalars), '| flags', len(flags),
-      '| functions', len(func_rows), '(named %d)' % named_funcs, '| ram', len(ram_rows))
+      '| functions', len(func_rows), '(named %d)' % named_funcs, '| ram', len(ram_rows),
+      '| axes', len(axes_rows), '(input traced %d)' % axis_in_known)
