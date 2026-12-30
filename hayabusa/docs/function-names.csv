@@ -1514,8 +1514,6 @@ address,name,subsystem,confidence,evidence
 0x91AA4,sub_floor0_u8,math-helper,HIGH,"hand-verified: max(a-b,0) unsigned 8-bit"
 0x91AB6,add_sat_u16,math-helper,HIGH,"hand-verified: saturating add, clamp to 0xFFFF"
 0x91ACA,sub_floor0_u16,math-helper,HIGH,"hand-verified: max(a-b,0) unsigned 16-bit"
-0x91D8A,value-processing dispatch,signal,MEDIUM,"hand-read: descriptor-struct (flags byte) processed via FUN_91C06, result stored back"
-0x91DDE,value-processing dispatch,signal,MEDIUM,hand-read: 3-input variant of FUN_91D8A
 0x778E8,get_fef0284c_bit5,signal,MEDIUM,hand-read: returns bit5 of RAM 0xFEF0284C
 0x778C2,get_fef0284c_bit4,signal,MEDIUM,hand-read: returns bit4 of RAM 0xFEF0284C
 0x711C2,get_fef023bf_bit7,signal,MEDIUM,hand-read: returns bit7 of RAM 0xFEF023BF
@@ -1524,3 +1522,9 @@ address,name,subsystem,confidence,evidence
 0x7B8A0,set_fef02a75_bit0,signal,MEDIUM,hand-read: sets/clears bit0 (0x01) of RAM 0xFEF02A75 from arg
 0x7B8C6,set_fef02a75_bit1,signal,MEDIUM,hand-read: sets/clears bit1 (0x02) of RAM 0xFEF02A75 from arg
 0x219F6,input selector dispatch,signal,MEDIUM,hand-read: selects 0/FUN_1da7a/FUN_1da82/FUN_1da8c by arg 0-3
+0x91D8A,table_interp_1d,table,HIGH,"hand-verified: interp(&descriptor,input); descriptor +4=breakpoints +8=data; 1-input curve lookup"
+0x91DDE,table_interp_2d,table,HIGH,"hand-verified: interp(&descriptor,Xin,Yin); descriptor +4=X-bp +8=Y-bp +0xC=data; 2-input map lookup"
+0x92104,table_interp_2d_v2,table,MEDIUM,hand-read: descriptor-driven 2-input interpolation via FUN_91fa2 (variant of table_interp_2d)
+0x9E826,memcpy_bytes,util,HIGH,"hand-verified: byte copy loop, len param_2, src param_1 -> dst param_3"
+0x91C06,interp_kernel_1d,table,MEDIUM,hand-read: 1D interpolation kernel called by table_interp_1d
+0x91FA2,interp_kernel_2d,table,MEDIUM,hand-read: 2D interpolation kernel called by table_interp_2d_v2

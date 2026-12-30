@@ -1549,8 +1549,11 @@ address,name,references_in_notes
 0x91AA4,sub_floor0_u8,2
 0x91AB6,add_sat_u16,17
 0x91ACA,sub_floor0_u16,8
-0x91D8A,value-processing dispatch,6
-0x91DDE,value-processing dispatch,3
+0x91C06,interp_kernel_1d,0
+0x91D8A,table_interp_1d,6
+0x91DDE,table_interp_2d,3
+0x91FA2,interp_kernel_2d,0
+0x92104,table_interp_2d_v2,0
 0x9236E,unidentified,2
 0x924AE,OBD/CAN diagnostics,2
 0x924B8,OBD/CAN diagnostics,2
@@ -1611,6 +1614,7 @@ address,name,references_in_notes
 0x9DC02,OBD/CAN diagnostics,1
 0x9E0DA,unidentified,1
 0x9E3B0,OBD/CAN diagnostics,1
+0x9E826,memcpy_bytes,0
 0x9F3E8,OBD/CAN diagnostics,4
 0x9F4E4,OBD/CAN diagnostics,6
 0x9F56C,OBD/CAN diagnostics,4
