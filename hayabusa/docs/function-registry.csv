@@ -19,7 +19,7 @@ address,name,references_in_notes
 0x28508,Pitch Control reader,6
 0x28582,Pitch Control reader,4
 0x28618,launch-control logic,6
-0x2868A,unidentified,1
+0x2868A,get_FEF00702_b4,1
 0x28730,set_FEF00703_b0,3
 0x2883E,Launch reader,1
 0x2888C,launch-control logic,10
@@ -179,7 +179,7 @@ address,name,references_in_notes
 0x2EFAE,unidentified,1
 0x2F046,cruise-control logic,4
 0x2F17E,get_FEF00A90_b0,1
-0x2F1A4,unidentified,2
+0x2F1A4,get_FEF00A90_b1,2
 0x2F2E0,cruise-control logic,6
 0x2F330,cruise-control logic,4
 0x2F39C,cruise-control logic,5
@@ -328,13 +328,13 @@ address,name,references_in_notes
 0x35FA0,DTC monitor,2
 0x360AA,Diagnostics - Monitors reader,2
 0x36142,Diagnostics - Monitors reader,2
-0x362FA,unidentified,1
-0x36320,unidentified,1
+0x362FA,get_FEF00CD7_b3,1
+0x36320,get_FEF00CD7_b4,1
 0x365B8,decel-fuel-cut logic,3
 0x36810,unidentified,3
 0x36976,Fuel Blend reader,1
-0x36A0E,unidentified,3
-0x36A34,unidentified,1
+0x36A0E,get_FEF00CDD_b2,3
+0x36A34,get_FEF00CDD_b3,1
 0x376AA,Diagnostics - Monitors reader,2
 0x37718,Diagnostics - Monitors reader,2
 0x37998,Diagnostics - Monitors reader,2
@@ -978,7 +978,7 @@ address,name,references_in_notes
 0x5B488,ECU Settings reader,19
 0x5B702,ECU Settings reader,1
 0x5B74C,ECU Settings reader,5
-0x5B7A6,unidentified,1
+0x5B7A6,get_FEF01C66_b1,1
 0x5B83E,ECU Settings reader,2
 0x5B9B0,ECU Settings reader,2
 0x5BA0A,ECU Settings reader,2
@@ -1150,7 +1150,7 @@ address,name,references_in_notes
 0x6D2C0,Sensor Scaling (MAP/baro) reader,4
 0x6D348,SWITCH Sensor Scaling (MAP/baro) reader,2
 0x6D3B4,Sensor Scaling (MAP/baro) reader,8
-0x6D508,unidentified,1
+0x6D508,get_FEF02280_b4,1
 0x6D57A,throttle/ETV logic,29
 0x6DB2A,Ride Mode Presets reader,6
 0x6DC42,Sensors / Ride Mode / Comms reader,2
@@ -1228,7 +1228,7 @@ address,name,references_in_notes
 0x746B6,ETV Monitor / Level-2 Safety reader,4
 0x7472E,launch-control logic,3
 0x747B6,Idle Control reader,2
-0x74B4A,unidentified,3
+0x74B4A,get_FEF02725_b1,3
 0x74D12,DTC monitor,1
 0x75038,Sensor Scaling (MAP/baro) reader,2
 0x7522E,IMU / Wheel Speed reader,3
@@ -1280,12 +1280,12 @@ address,name,references_in_notes
 0x7772E,IMU / Wheel Speed reader,11
 0x777DE,IMU / Wheel Speed reader,2
 0x7782A,get_FEF0284C_b0,1
-0x77850,unidentified,1
-0x77876,unidentified,1
-0x7789C,unidentified,1
+0x77850,get_FEF0284C_b1,1
+0x77876,get_FEF0284C_b2,1
+0x7789C,get_FEF0284C_b3,1
 0x778C2,get_fef0284c_bit4,6
 0x778E8,get_fef0284c_bit5,7
-0x7790E,unidentified,2
+0x7790E,get_FEF0284C_b6,2
 0x77934,get_FEF0284C_fld,3
 0x77A72,Sensor Scaling (MAP/baro) reader,3
 0x77A98,Sensor Scaling (MAP/baro) reader,3
@@ -1293,8 +1293,8 @@ address,name,references_in_notes
 0x77AE4,Sensor Scaling (MAP/baro) reader,3
 0x77BC8,set_FEF0284F_b1,1
 0x77BEE,set_FEF0284F_b2,2
-0x77D5C,unidentified,1
-0x77DA8,unidentified,1
+0x77D5C,get_FEF02852_b1,1
+0x77DA8,get_FEF02852_b3,1
 0x77F24,Sensor Scaling (MAP/baro) reader,4
 0x7804E,Sensor Scaling (MAP/baro) reader,2
 0x780F6,Sensor Scaling (MAP/baro) reader,6
@@ -1562,7 +1562,7 @@ address,name,references_in_notes
 0x9393A,Diagnostics - DTC Lamp Control reader,10
 0x93E86,Diagnostics - DTC Lamp Control reader,4
 0x941AC,DTC monitor,120
-0x943D2,unidentified,1
+0x943D2,no_op_943d2,1
 0x9446E,Diagnostics - DTC Lamp Control reader,4
 0x95EDC,OBD/CAN diagnostics,2
 0x95F08,OBD/CAN diagnostics,4

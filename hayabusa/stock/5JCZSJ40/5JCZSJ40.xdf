@@ -79217,7 +79217,7 @@ Confidence LOW. @0x1B959C - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209CA" flags="0x0">
-    <title>Diagnostics - DTC Lamp Control :: FUN_943D2 parameter #1</title>
+    <title>Diagnostics - DTC Lamp Control :: no_op_943d2 parameter #1</title>
     <description>No code reads this address directly (only data/pointer references), so it is probably a field inside a structure. Purpose unknown - leave stock.
 STOCK (5JCZSJ40): 1 raw (raw 1 / 0x1).
 Confidence LOW. @0x1B963F - full notes: docs/xdf-notes.csv</description>

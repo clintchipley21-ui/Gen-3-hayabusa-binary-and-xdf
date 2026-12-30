@@ -1623,3 +1623,19 @@ address,name,subsystem,confidence,evidence
 0X7D014,set_FEF02B14_b0,mutator,HIGH,Sets/clears bit 0 of RAM 0xFEF02B14
 0X7D03A,set_FEF02B15_b0,mutator,HIGH,Sets/clears bit 0 of RAM 0xFEF02B15
 0X9B9A6,bit_scan_any_set,util,MEDIUM,"Scans a 16-bit value for a set bit (returns 1 if any qualifying bit is set, else 0)"
+0X2868A,get_FEF00702_b4,accessor,HIGH,Reads bit 4 of RAM 0xFEF00702 (Launch-control flags)
+0X2F1A4,get_FEF00A90_b1,accessor,HIGH,Reads bit 1 of RAM 0xFEF00A90
+0X362FA,get_FEF00CD7_b3,accessor,HIGH,Reads bit 3 of RAM 0xFEF00CD7
+0X36320,get_FEF00CD7_b4,accessor,HIGH,Reads bit 4 of RAM 0xFEF00CD7
+0X36A0E,get_FEF00CDD_b2,accessor,HIGH,Reads bit 2 of RAM 0xFEF00CDD
+0X36A34,get_FEF00CDD_b3,accessor,HIGH,Reads bit 3 of RAM 0xFEF00CDD
+0X5B7A6,get_FEF01C66_b1,accessor,HIGH,Reads bit 1 of RAM 0xFEF01C66
+0X6D508,get_FEF02280_b4,accessor,HIGH,Reads bit 4 of RAM 0xFEF02280
+0X74B4A,get_FEF02725_b1,accessor,HIGH,Reads bit 1 of RAM 0xFEF02725
+0X77850,get_FEF0284C_b1,accessor,HIGH,Reads bit 1 of RAM 0xFEF0284C
+0X77876,get_FEF0284C_b2,accessor,HIGH,Reads bit 2 of RAM 0xFEF0284C
+0X7789C,get_FEF0284C_b3,accessor,HIGH,Reads bit 3 of RAM 0xFEF0284C
+0X7790E,get_FEF0284C_b6,accessor,HIGH,Reads bit 6 of RAM 0xFEF0284C
+0X77D5C,get_FEF02852_b1,accessor,HIGH,Reads bit 1 of RAM 0xFEF02852
+0X77DA8,get_FEF02852_b3,accessor,HIGH,Reads bit 3 of RAM 0xFEF02852
+0X943D2,no_op_943d2,util,HIGH,Empty function (no operation)
