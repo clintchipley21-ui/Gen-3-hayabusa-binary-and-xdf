@@ -138,6 +138,15 @@ def ram_label(a):
     nm = ramname.get(key, '')
     return ('0x%s (%s)' % (key, nm)) if nm else '0x%s' % key
 
+# decompile-verified axis inputs (tools/..._trace produced docs/table-axis-inputs.csv)
+AXCSV = os.path.join(BASE, 'docs', 'table-axis-inputs.csv')
+verified_axis = {}
+if os.path.exists(AXCSV):
+    with open(AXCSV, newline='', encoding='utf-8') as f:
+        for row in csv.DictReader(f):
+            verified_axis[(row.get('table_uid') or '').strip()] = (
+                (row.get('x_input') or '').strip(), (row.get('y_input') or '').strip())
+
 share = collections.Counter()
 for el in root:
     if el.tag == 'XDFTABLE':
@@ -147,13 +156,19 @@ for el in root:
 axes_rows = []
 for el in root:
     if el.tag != 'XDFTABLE': continue
+    uid = el.get('uniqueid') or ''
     desc = clean(el.findtext('description')); title = clean(el.findtext('title'))
     reader = resolve_funcs(desc); cs = cats_of(el)
     xm = ax_meta(el, 'x'); ym = ax_meta(el, 'y')
     xa, xu, xc = xm if xm else ('', '', '')
     ya, yu, yc = ym if ym else ('', '', '')
-    xin = ram_label(axis_input(desc, 'x')) if xm else ''
-    yin = ram_label(axis_input(desc, 'y')) if ym else ''
+    vx, vy = verified_axis.get(uid, ('', ''))
+    # prefer the decompile-verified input; fall back to explicit note prose
+    xraw = (vx[2:] if vx[:2].lower() == '0x' else vx) or axis_input(desc, 'x')
+    yraw = (vy[2:] if vy[:2].lower() == '0x' else vy) or axis_input(desc, 'y')
+    vmark = ' \u2713' if (uid in verified_axis and (vx or vy)) else ''
+    xin = (ram_label(xraw) + (vmark if xraw and vx else '')) if (xm and xraw) else ''
+    yin = (ram_label(yraw) + (vmark if yraw and vy else '')) if (ym and yraw) else ''
     sh = share.get(xa.upper(), 0) if xa else 0
     axes_rows.append([title, cs[0] if cs else '', xa, xu, xin, ya, yu, yin,
                       ('%s shared' % sh) if sh > 1 else '', reader])

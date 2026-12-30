@@ -1,0 +1,306 @@
+table_uid,title,dims,x_input,x_units,y_input,y_units,bp_verified
+0x105C,Accel Enrichment :: Baro Factor,1d,0xFEF025C0,kPa,,,yes
+0x105B,Accel Enrichment :: ECT Factor,1d,0xFEF026BD,deg C,,,yes
+0x105E,Accel Enrichment :: IAT Factor,1d,0xFEF026C3,deg C,,,yes
+0x105D,Accel Enrichment :: RPM Factor,1d,0xFEF0258E,RPM,,,yes
+0x105A,Accel Enrichment :: TP Factor,1d,0xFEF025FE,deg (abs. TP angle),,,yes
+0x1059,Accel Enrichment :: TP-Change Factor,1d,0xFEF02604,deg/4 samples,,,yes
+0x101E,Anti-Lift :: Pitch-Angle Correction Curve (stage 2),1d,0xFEF00964,raw,,,yes
+0x101D,Anti-Lift :: Pitch-Angle Reference Curve (stage 1),1d,,raw,,,yes
+0x1231,Anti-Lift :: Pitch-Rate Gain Curve (vs fef0094E),1d,,raw,,,yes
+0x1052,Catalyst/HO2 Monitor :: Threshold vs fef026BE (flat 6000),1d,0xFEF026BE,raw,,,yes
+0x1063,Cranking Fuel :: Baro Correction,1d,0xFEF025C0,kPa,,,yes
+0x1060,Cranking Fuel :: Base Quantity vs ECT,1d,0xFEF026BD,deg C,,,yes
+0x1062,Cranking Fuel :: TP Correction (flat),1d,0xFEF025FE,deg (TP angle),,,yes
+0x1026,Cruise Control :: Accel Rate Gain vs Throttle Step (down),1d,0xFEF00A89,raw,,,yes
+0x1025,Cruise Control :: Accel Rate Gain vs Throttle Step (up),1d,0xFEF00A89,raw,,,yes
+0x1024,Cruise Control :: Cancel-Switch 2 Plausibility High Limit vs Speed (flat 65535),1d,0xFEF02634,km/h,,,yes
+0x1023,Cruise Control :: Cancel-Switch 2 Plausibility Low Limit vs Speed (flat),1d,0xFEF02634,km/h,,,yes
+0x1021,Cruise Control :: Cancel-Switch Plausibility High Limit vs Speed (flat),1d,0xFEF02634,km/h,,,yes
+0x1020,Cruise Control :: Cancel-Switch Plausibility Low Limit vs Speed (flat 0),1d,0xFEF02634,km/h,,,yes
+0x1022,Cruise Control :: Cancel-Switch Stuck Time Limit vs Speed (flat 65535),1d,0xFEF02634,km/h,,,yes
+0x1027,Cruise Control :: Max Set Speed vs Gear (flat),1d,0xFEF026C2,gear bit,,,yes
+0x1028,Cruise Control :: Min Set Speed vs Gear (flat),1d,0xFEF026C2,gear bit,,,yes
+0x102A,Cruise Control :: Set Speed Limit (unit B) vs Gear (flat),1d,0xFEF026C2,gear bit,,,yes
+0x1029,Cruise Control :: Set-Speed Default vs Gear (flat),1d,0xFEF026C2,gear bit,,,yes
+0x102B,Cruise Control :: Speed Correction (per mille) vs Set Speed,1d,0xFEF00A00,km/h,,,yes
+0x104E,Cruise Control :: Speed-Limit Gain vs Speed Error (flat),1d,,raw,,,yes
+0x104C,Cruise Control :: Speedometer Correction (per mille) vs Vehicle Speed,1d,0xFEF009F2,km/h,,,yes
+0x1045,Cruise Control :: Throttle Correction vs Speed Error (A),1d,,raw,,,yes
+0x1046,Cruise Control :: Throttle Correction vs Speed Error (B),1d,,raw,,,yes
+0x1047,Cruise Control :: Throttle Correction vs Speed Error (C),1d,,raw,,,yes
+0x1048,Cruise Control :: Throttle Correction vs Speed Error (D),1d,,raw,,,yes
+0x1049,"Cruise Control :: Throttle Correction vs Speed Error (E, corrected target)",1d,,raw,,,yes
+0x104D,Cruise Control :: Throttle Correction vs Vehicle Speed (flat 0),1d,0xFEF009F2,km/h,,,yes
+0x1043,Cruise Control :: Throttle Feed-Forward vs Target Angle,1d,0xFEF00A3E,raw,,,yes
+0x1075,Decel Fuel Cut :: Grip Angle Limit vs RPM (flat),1d,0xFEF0258E,RPM,,,yes
+0x1074,Decel Fuel Cut :: Per-Cylinder Cut Delay vs RPM,1d,0xFEF0258E,RPM,,,yes
+0x1076,Decel Fuel Cut :: Recovery RPM vs RPM (flat),1d,0xFEF0258E,RPM,,,yes
+0x106F,Decel Fuel Cut :: Vacuum Threshold vs RPM,1d,,RPM,,,yes
+0x1223,ETV :: Baro Airflow Factor,1d,0xFEF025C0,kPa,,,yes
+0x1238,"ETV :: Direction-Change Gain vs fef02A2E (Helper 6, flat)",1d,0xFEF02A2E,raw,,,yes
+0x1235,ETV :: ECT Factor (Helper 3),1d,0xFEF026BD,deg C,,,yes
+0x1237,ETV :: Gain vs fef025F8 (Helper 5),1d,0xFEF025F8,raw,,,yes
+0x1233,"ETV :: IMU Gain vs fef02690 (Helper 2, flat)",1d,0xFEF02690,raw,,,yes
+0x1230,ETV :: IMU Pitch/Lean Gain vs fef0268C,1d,0xFEF0094E,raw,,,yes
+0x1234,ETV :: QS RPM Scaling vs Ride Mode,1d,0xFEF026C2,gear bit,,,yes
+0x1236,"ETV :: Throttle Limit vs RPM (Helper 4, flat)",1d,0xFEF02590,RPM,,,yes
+0x1265,ETV Limit A | Spare (unreferenced),2d,0xFEF02AEA,deg (abs. accel angle),0xFEF02AEC,RPM,yes
+0x12E0,ETV Monitor :: Air/Torque Estimate vs IAP x RPM | Set 1 (flat),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12E1,ETV Monitor :: Air/Torque Estimate vs IAP x RPM | Set 2 (flat),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12E2,ETV Monitor :: Air/Torque Estimate vs IAP x RPM | Set 3 (flat),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12E3,ETV Monitor :: Air/Torque Estimate vs IAP x RPM | Set 4 (flat),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C1,ETV Monitor :: Air/Torque Map 1 | Cond 0 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12BF,ETV Monitor :: Air/Torque Map 1 | Cond 0 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C2,ETV Monitor :: Air/Torque Map 1 | Cond 1 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C0,ETV Monitor :: Air/Torque Map 1 | Cond 1 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C5,ETV Monitor :: Air/Torque Map 2 | Cond 0 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C3,ETV Monitor :: Air/Torque Map 2 | Cond 0 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C6,ETV Monitor :: Air/Torque Map 2 | Cond 1 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C4,ETV Monitor :: Air/Torque Map 2 | Cond 1 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C9,ETV Monitor :: Air/Torque Map 3 | Cond 0 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C7,ETV Monitor :: Air/Torque Map 3 | Cond 0 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12CA,ETV Monitor :: Air/Torque Map 3 | Cond 1 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12C8,ETV Monitor :: Air/Torque Map 3 | Cond 1 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12CD,ETV Monitor :: Air/Torque Map 4 | Cond 0 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12CB,ETV Monitor :: Air/Torque Map 4 | Cond 0 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12CE,ETV Monitor :: Air/Torque Map 4 | Cond 1 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12CC,ETV Monitor :: Air/Torque Map 4 | Cond 1 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D1,ETV Monitor :: Air/Torque Map 5 | Cond 0 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12CF,ETV Monitor :: Air/Torque Map 5 | Cond 0 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D2,ETV Monitor :: Air/Torque Map 5 | Cond 1 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D0,ETV Monitor :: Air/Torque Map 5 | Cond 1 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D5,ETV Monitor :: Air/Torque Map 6 | Cond 0 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D3,ETV Monitor :: Air/Torque Map 6 | Cond 0 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D6,ETV Monitor :: Air/Torque Map 6 | Cond 1 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D4,ETV Monitor :: Air/Torque Map 6 | Cond 1 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D9,ETV Monitor :: Air/Torque Map 7 | Cond 0 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D7,ETV Monitor :: Air/Torque Map 7 | Cond 0 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12DA,ETV Monitor :: Air/Torque Map 7 | Cond 1 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12D8,ETV Monitor :: Air/Torque Map 7 | Cond 1 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12DD,ETV Monitor :: Air/Torque Map 8 | Cond 0 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12DB,ETV Monitor :: Air/Torque Map 8 | Cond 0 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12DE,ETV Monitor :: Air/Torque Map 8 | Cond 1 | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12DC,ETV Monitor :: Air/Torque Map 8 | Cond 1 | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x1289,ETV Monitor :: Baro x RPM Reference,2d,0xFEF025C0,kPa,0xFEF02592,RPM,yes
+0x128D,ETV Monitor :: Count vs RPM (flat),1d,0xFEF02592,RPM,,,yes
+0x1287,ETV Monitor :: ECT Factor (flat),1d,0xFEF026BD,deg C,,,yes
+0x128A,ETV Monitor :: Fault Accumulation Rate vs IAP x RPM,2d,0xFEF02ED8,kPa,0xFEF02ED6,RPM,yes
+0x12ED,ETV Monitor :: Filtered Limit Map 1 | In Gear (flat 0),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12EC,ETV Monitor :: Filtered Limit Map 1 | Neutral/Clutch (flat 0),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12EB,ETV Monitor :: Filtered Limit Map 2 | In Gear (flat 0),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12EA,ETV Monitor :: Filtered Limit Map 2 | Neutral/Clutch (flat 0),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12E9,ETV Monitor :: Filtered Limit Map 3 | In Gear (flat 0),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12E8,ETV Monitor :: Filtered Limit Map 3 | Neutral/Clutch (flat 0),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12DF,ETV Monitor :: IAP Threshold vs RPM (flat),1d,0xFEF02592,RPM,,,yes
+0x1292,ETV Monitor :: Limit Map Group 1 | Output A | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x128F,ETV Monitor :: Limit Map Group 1 | Output A | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x1293,ETV Monitor :: Limit Map Group 1 | Output B | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x1290,ETV Monitor :: Limit Map Group 1 | Output B | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x1298,ETV Monitor :: Limit Map Group 2 | Output A | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x1295,ETV Monitor :: Limit Map Group 2 | Output A | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x1299,ETV Monitor :: Limit Map Group 2 | Output B | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x1296,ETV Monitor :: Limit Map Group 2 | Output B | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x129E,ETV Monitor :: Limit Map Group 3 | Output A | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x129B,ETV Monitor :: Limit Map Group 3 | Output A | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x129F,ETV Monitor :: Limit Map Group 3 | Output B | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x129C,ETV Monitor :: Limit Map Group 3 | Output B | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12A4,ETV Monitor :: Limit Map Group 4 | Output A | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12A1,ETV Monitor :: Limit Map Group 4 | Output A | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12A5,ETV Monitor :: Limit Map Group 4 | Output B | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12A2,ETV Monitor :: Limit Map Group 4 | Output B | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12AA,ETV Monitor :: Limit Map Group 5 | Output A | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12A7,ETV Monitor :: Limit Map Group 5 | Output A | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12AB,ETV Monitor :: Limit Map Group 5 | Output B | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12A8,ETV Monitor :: Limit Map Group 5 | Output B | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12B0,ETV Monitor :: Limit Map Group 6 | Output A | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12AD,ETV Monitor :: Limit Map Group 6 | Output A | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12B1,ETV Monitor :: Limit Map Group 6 | Output B | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12AE,ETV Monitor :: Limit Map Group 6 | Output B | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12B6,ETV Monitor :: Limit Map Group 7 | Output A | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12B3,ETV Monitor :: Limit Map Group 7 | Output A | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12B7,ETV Monitor :: Limit Map Group 7 | Output B | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12B4,ETV Monitor :: Limit Map Group 7 | Output B | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12BC,ETV Monitor :: Limit Map Group 8 | Output A | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12B9,ETV Monitor :: Limit Map Group 8 | Output A | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12BD,ETV Monitor :: Limit Map Group 8 | Output B | In Gear,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x12BA,ETV Monitor :: Limit Map Group 8 | Output B | Neutral/Clutch,2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x128C,ETV Monitor :: Limit vs IAP x RPM (flat),2d,0xFEF026A8,kPa,0xFEF02592,RPM,yes
+0x128E,ETV Monitor :: Ratio Factor vs RPM (flat),1d,0xFEF02592,RPM,,,yes
+0x128B,ETV Monitor :: Threshold vs RPM (flat),1d,0xFEF02592,RPM,,,yes
+0x1288,ETV Monitor :: fef030A0 Factor (flat),1d,0xFEF030A0,raw,,,yes
+0x1206,EVAP Purge :: Baro Factor (flat),1d,0xFEF025C0,kPa,,,yes
+0x1215,EVAP Purge :: Base Duty vs TP x RPM,2d,0xFEF02602,deg (abs. TP angle),0xFEF0258E,RPM,yes
+0x1205,EVAP Purge :: ECT Factor (flat),1d,0xFEF026BD,deg C,,,yes
+0x1208,EVAP Purge :: Enable Threshold Curve,1d,,raw,,,yes
+0x1207,EVAP Purge :: Ramp Factor (flat),1d,0xFEF020CA,raw,,,yes
+0x103A,Engine Brake Control :: Throttle Opening vs RPM x EB Level (neutral / clutch / decel-entry),2d,0xFEF0258E,RPM,0xFEF026D6,raw,yes
+0x103B,Engine Brake Control :: Throttle Opening vs RPM x Gear | EB Level 1,2d,0xFEF0264C,RPM,0xFEF0092C,gear bit,yes
+0x103C,Engine Brake Control :: Throttle Opening vs RPM x Gear | EB Level 2,2d,0xFEF0264C,RPM,0xFEF0092C,gear bit,yes
+0x103D,Engine Brake Control :: Throttle Opening vs RPM x Gear | EB Level 3,2d,0xFEF0264C,RPM,0xFEF0092C,gear bit,yes
+0x1056,Fuel :: Afterstart Enrichment vs ECT | Stage 1,1d,0xFEF026BD,deg C,,,yes
+0x1057,Fuel :: Afterstart Enrichment vs ECT | Stage 2,1d,0xFEF026BD,deg C,,,yes
+0x1058,Fuel :: Afterstart Enrichment vs ECT | Stage 3 (flat),1d,0xFEF026BD,deg C,,,yes
+0x1067,Fuel :: Baro Correction | Primary Injectors,1d,,raw,,,yes
+0x1066,Fuel :: Baro Correction | Secondary Injectors,1d,,raw,,,yes
+0x108C,Fuel :: Correction Map A (flat 0),2d,,raw,,RPM,yes
+0x108D,Fuel :: Correction Map B (flat 4096),2d,,raw,,RPM,yes
+0x1068,Fuel :: IAT Density Correction,1d,0xFEF026C3,deg C,,,yes
+0x10F2,"Fuel :: Primary Trim vs TP x fef020B9 (flat, inactive)",2d,,raw,0xFEF020B9,raw,yes
+0x10F3,"Fuel :: Secondary Trim vs TP x fef020B9 (flat, inactive)",2d,,raw,0xFEF020B9,raw,yes
+0x108B,Fuel :: Trim D Fuel Map vs TP x RPM,2d,0xFEF02602,deg (abs. TP angle),0xFEF0258E,RPM,yes
+0x1055,Fuel Blend - MAP-&gt;Throttle Threshold (vs RPM),1d,0xFEF0259C,RPM,,,yes
+0x1213,Fuel/Air Estimate :: TP x RPM Factor,2d,0xFEF02602,deg (abs. TP angle),0xFEF0258E,RPM,yes
+0x1204,Fuel/Air Estimate :: Vacuum Factor (flat),1d,0xFEF02628,vacuum kPa,,,yes
+0x1211,GP/Shift Window :: Lower Offset vs Ride Mode (flat),1d,0xFEF026C2,gear bit,,,yes
+0x1210,GP/Shift Window :: Upper Offset vs Ride Mode,1d,0xFEF026C2,gear bit,,,yes
+0x122C,Gear Ratio Table,1d,0xFEF026C2,gear bit,,,yes
+0x1227,Gear Ratio Window :: Limit A vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x1228,Gear Ratio Window :: Limit B vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x1077,HO2 Feedback :: Closed-Loop Enable Delay vs ECT,1d,0xFEF026BD,deg C,,,yes
+0x10A5,HO2 Feedback :: Cylinder-Balance Bias Map 1 (cyl 1 signal x RPM),2d,0xFEF02EDC,raw,0xFEF0258E,RPM,yes
+0x10A6,HO2 Feedback :: Cylinder-Balance Bias Map 2 (cyl 2 signal x RPM),2d,0xFEF02EDE,raw,0xFEF0258E,RPM,yes
+0x10A7,HO2 Feedback :: Cylinder-Balance Bias Map 3 (cyl 3 signal x RPM),2d,0xFEF02EE0,raw,0xFEF0258E,RPM,yes
+0x10A8,HO2 Feedback :: Cylinder-Balance Bias Map 4 (cyl 4 signal x RPM),2d,0xFEF02EE2,raw,0xFEF0258E,RPM,yes
+0x10A9,"HO2 Feedback :: Cylinder-Balance Bias Map 5 (cyl 1 signal x RPM, bank 2)",2d,0xFEF02EDC,raw,0xFEF0258E,RPM,yes
+0x10AA,"HO2 Feedback :: Cylinder-Balance Bias Map 6 (cyl 2 signal x RPM, bank 2)",2d,0xFEF02EDE,raw,0xFEF0258E,RPM,yes
+0x10AB,"HO2 Feedback :: Cylinder-Balance Bias Map 7 (cyl 3 signal x RPM, bank 2)",2d,0xFEF02EE0,raw,0xFEF0258E,RPM,yes
+0x10AC,"HO2 Feedback :: Cylinder-Balance Bias Map 8 (cyl 4 signal x RPM, bank 2)",2d,0xFEF02EE2,raw,0xFEF0258E,RPM,yes
+0x104F,HO2 Heater :: Duty Limit A vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x1050,HO2 Heater :: Duty Limit B vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x1053,HO2 Monitor :: Baro Correction vs Baro,1d,0xFEF025C0,kPa,,,yes
+0x1051,HO2 Monitor :: Enable Max Vacuum vs Baro x RPM (flat),2d,0xFEF025C0,kPa,0xFEF0258E,RPM,yes
+0x1054,HO2 Monitor :: IAT Correction vs IAT,1d,0xFEF026C3,deg C,,,yes
+0x11FC,ID :: Hardware Number (ASCII bytes),1d,,raw,,,yes
+0x11FD,ID :: Identification String A (ASCII bytes),1d,,raw,,,yes
+0x11FE,ID :: Identification String B (ASCII bytes),1d,,raw,,,yes
+0x1200,ID :: Identification String C (ASCII bytes),1d,,raw,,,yes
+0x11FF,ID :: Software Upgrade Number (ASCII bytes),1d,,raw,,,yes
+0x1117,IGN :: Trim B Enable Weight vs ECT,1d,0xFEF026BD,deg C,,,yes
+0x122E,IMU :: Axis Correction A vs fef0296A,1d,0xFEF0296A,raw,,,yes
+0x122F,IMU :: Axis Correction B vs fef0296C,1d,0xFEF0296C,raw,,,yes
+0x122A,IMU :: Lean Angle Calibration Curve A,1d,0xFEF0268E,deg (est.),,,yes
+0x1232,IMU :: Map vs Lean x Wheel Speed (Helper 1),2d,0xFEF0268C,raw,0xFEF02978,km/h,yes
+0x122D,IMU :: Wheel-Speed Correction vs Lean-Derived Value,1d,0xFEF027B8,RPM,,,yes
+0x11EA,Idle Control :: Base Airflow vs ECT,1d,0xFEF026BD,deg C,,,yes
+0x11DD,Idle Control :: Correction Curve A (flat 0),1d,,raw,,,yes
+0x11DE,Idle Control :: Correction Curve B (flat 0),1d,,raw,,,yes
+0x11EB,Idle Control :: Dashpot Threshold vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x11EC,Idle Control :: Dashpot Value vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x11F3,Idle Control :: ECT Curve 1,1d,0xFEF026BD,deg C,,,yes
+0x11F4,Idle Control :: ECT Curve 2,1d,0xFEF026BD,deg C,,,yes
+0x11F5,Idle Control :: ECT Curve 3,1d,0xFEF026BD,deg C,,,yes
+0x11F6,Idle Control :: ECT Curve 4,1d,0xFEF026BD,deg C,,,yes
+0x11E7,Idle Control :: Feedback Base vs ECT (flat 0),1d,0xFEF026BD,deg C,,,yes
+0x11E5,Idle Control :: High-RPM Threshold vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x11DC,Idle Control :: IAT Factor (flat),1d,0xFEF026C3,deg C,,,yes
+0x11F0,Idle Control :: Initial Value vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x11DF,Idle Control :: Limit vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x11E0,Idle Control :: Limit vs Engine Speed (flat),1d,0xFEF02594,RPM,,,yes
+0x11E1,Idle Control :: Load Airflow Curve A,1d,,raw,,,yes
+0x11E2,Idle Control :: Load Airflow Curve B,1d,,raw,,,yes
+0x11E3,Idle Control :: Load Airflow ECT Factor,1d,0xFEF026BD,deg C,,,yes
+0x11E4,Idle Control :: Low-RPM Threshold vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x11E6,Idle Control :: Neutral Delay vs ECT (flat),1d,0xFEF026BD,deg C,,,yes
+0x11F1,Idle Control :: Target Curve A,1d,,raw,,,yes
+0x11F2,Idle Control :: Target Curve B,1d,,raw,,,yes
+0x1069,Idle/Heat-Soak :: Correction Curve 1 vs fef0131E,1d,0xFEF0131E,raw,,,yes
+0x106A,Idle/Heat-Soak :: Correction Curve 2 vs fef0131E,1d,0xFEF0131E,raw,,,yes
+0x106B,Idle/Heat-Soak :: Correction Curve 3 vs fef0131E,1d,0xFEF0131E,raw,,,yes
+0x106C,Idle/Heat-Soak :: ECT Decay Curve 1,1d,0xFEF026BD,deg C,,,yes
+0x106D,Idle/Heat-Soak :: ECT Decay Curve 2,1d,0xFEF026BD,deg C,,,yes
+0x106E,Idle/Heat-Soak :: ECT Decay Curve 3,1d,0xFEF026BD,deg C,,,yes
+0x108E,Idle/Heat-Soak :: IAT Factor Map,2d,0xFEF026C3,deg C,0xFEF0131D,raw,yes
+0x1126,Ignition :: Afterstart Correction vs ECT (Correction-39),1d,0xFEF026BD,deg C,,,yes
+0x1125,Ignition :: Afterstart Hold Time vs ECT,1d,0xFEF026BD,deg C,,,yes
+0x1115,"Ignition :: Baro Advance, Idle Path (Correction-23)",1d,0xFEF025C0,kPa,,,yes
+0x1116,Ignition :: Cold-Start Advance vs ECT (Correction-24),1d,0xFEF026BD,deg C,,,yes
+0x1124,"Ignition :: ECT Ramp Target (Correction-38, flat)",1d,0xFEF026BD,deg C,,,yes
+0x1113,Ignition :: IAT Timing Correction (Correction-21),1d,0xFEF026C3,deg C,,,yes
+0x112B,Ignition :: IAT Weight Curve (Correction-44),1d,0xFEF026C3,deg C,,,yes
+0x113F,Ignition :: Idle-Path Timing vs ECT x RPM | Cyl 1/4,2d,0xFEF026BD,deg C,0xFEF02592,RPM,yes
+0x1140,Ignition :: Idle-Path Timing vs ECT x RPM | Cyl 2/3,2d,0xFEF026BD,deg C,0xFEF02592,RPM,yes
+0x1141,Ignition :: Idle-Path Weight vs ECT x RPM,2d,0xFEF026BD,deg C,0xFEF02592,RPM,yes
+0x110B,Ignition :: RPM Threshold vs RPM (Correction-14),1d,0xFEF0258E,RPM,,,yes
+0x1112,"Ignition :: Retard vs RPM (Correction-20, flat 0)",1d,0xFEF0258E,RPM,,,yes
+0x1114,Ignition :: Transient One-Shot Correction (Correction-22),1d,,RPM,,,yes
+0x1147,Ignition Retard :: ECT Factor (flat),1d,0xFEF026BD,deg C,,,yes
+0x1146,Ignition Retard :: Throttle Window High vs RPM,1d,0xFEF0258E,RPM,,,yes
+0x1145,Ignition Retard :: Throttle Window Low vs RPM,1d,0xFEF0258E,RPM,,,yes
+0x10FF,Ignition Transient :: Counter Limit vs RPM (Correction-3),1d,0xFEF0258E,RPM,,,yes
+0x10FD,Ignition Transient :: Decay Rate,1d,0xFEF026BD,deg C,,,yes
+0x10FB,Ignition Transient :: ECT Factor,1d,0xFEF026BD,deg C,,,yes
+0x10FC,Ignition Transient :: Input Factor (Correction-1),1d,0xFEF01340,RPM,,,yes
+0x1108,Ignition Transient :: Rate Curve (Correction-11),1d,0xFEF0258E,RPM,,,yes
+0x1109,Ignition Transient :: Rate Curve (Correction-12),1d,0xFEF0258E,RPM,,,yes
+0x110A,Ignition Transient :: Rate Curve (Correction-13),2d,0xFEF02602,deg (abs. TP angle),0xFEF0258E,RPM,yes
+0x1102,Ignition Transient :: Rate Curve (Correction-5),1d,0xFEF0258E,RPM,,,yes
+0x1105,Ignition Transient :: Rate Curve (Correction-8),1d,0xFEF0258E,RPM,,,yes
+0x10FE,Ignition Transient :: Target Map vs TP x RPM (Correction Map-1),1d,0xFEF0258E,RPM,,,yes
+0x10AD,Injection Timing :: Primary Injection Angle vs TP x RPM | Base (cold),2d,0xFEF02602,deg (abs. TP angle),0xFEF0258E,RPM,yes
+0x10AF,Injection Timing :: Primary Injection Angle vs TP x RPM | In Gear,2d,0xFEF02602,deg (abs. TP angle),0xFEF0258E,RPM,yes
+0x10B0,Injection Timing :: Secondary Injection Angle vs TP x RPM,2d,0xFEF02602,deg (abs. TP angle),0xFEF0258E,RPM,yes
+0x10F0,Injector Deadtime - Primary (vs battery voltage),1d,,V,,,yes
+0x10F1,Injector Deadtime - Secondary (vs battery voltage),1d,,V,,,yes
+0x1015,LF - Drag vs Vehicle Speed,1d,0xFEF02636,km/h,,,yes
+0x1035,LF - Engine Torque Estimate,2d,0xFEF025FE,deg (abs. TP angle),0xFEF0258E,RPM,yes
+0x1016,LF - Gear Delay Count,1d,0xFEF026C2,gear bit,,,yes
+0x101B,LF - Level Parameter 2 vs LF Level,1d,0xFEF026D7,raw,,,yes
+0x101C,LF - Level Parameter 3 vs LF Level,1d,0xFEF026D7,raw,,,yes
+0x101A,LF - Level Threshold vs LF Level,1d,0xFEF026D7,raw,,,yes
+0x1037,LF - Threshold Map,2d,0xFEF00938,raw,0xFEF02642,RPM,yes
+0x101F,LF - Threshold vs Vehicle Speed,1d,0xFEF02636,km/h,,,yes
+0x1277,LF - Throttle Limit | Special,2d,0xFEF02AD4,RPM,0xFEF01567,deg,yes
+0x126F,LF - Throttle Limit | Stage A Entry,2d,0xFEF02AD4,RPM,0xFEF01567,deg,yes
+0x1270,LF - Throttle Limit | Stage A Hold,2d,0xFEF02AD4,RPM,0xFEF01567,deg,yes
+0x1038,Launch Control :: Post-Launch RPM Margin (vs RPM),1d,0xFEF02642,RPM,,,yes
+0x1039,Launch Control :: Release Phase-Out Duration (vs launch counter x speed counter),2d,0xFEF00704,raw,0xFEF00716,raw,yes
+0x11FB,Meter Fuel Consumption :: IAT Factor,1d,0xFEF026C3,deg C,,,yes
+0x11FA,Meter Fuel Consumption :: RPM Factor,1d,0xFEF0258E,RPM,,,yes
+0x120F,Mode-Setting Limit :: Factor vs fef0268C,1d,0xFEF0268C,raw,,,yes
+0x1212,Mode-Setting Limit :: Scaling vs fef026B2,1d,0xFEF026B2,raw,,,yes
+0x1018,Pitch Control :: Gear Gain (flat 80),1d,0xFEF026C2,gear bit,,,yes
+0x104A,"Pitch Control :: Level Scaling vs SDMS Field-3 Level (0-10, all 0)",1d,0xFEF0093A,raw,,,yes
+0x1041,Pitch Control :: Lift-Detect Throttle Threshold vs Speed (A),1d,0xFEF02636,km/h,,,yes
+0x1042,Pitch Control :: Lift-Detect Throttle Threshold vs Speed (B),1d,0xFEF02636,km/h,,,yes
+0x104B,Pitch Control :: Pitch Signal Gain Curve (vs IMU pitch fef0268C),1d,0xFEF0268C,raw,,,yes
+0x1036,Pitch Control :: Setting Gain vs |Pitch| x SDMS Field-3 Level (flat 64),2d,,raw,0xFEF026D5,raw,yes
+0x1019,Pitch Control :: Speed Limit Curve (flat),1d,0xFEF02636,km/h,,,yes
+0x1017,Pitch Control :: Throttle-Based Pitch Limit Curve,1d,,deg (TP angle),,,yes
+0x100B,Quickshifter :: Downshift Enable RPM vs Gear (flat),1d,0xFEF026C2,gear bit,,,yes
+0x1032,Quickshifter :: Downshift Ignition Retard Phase 1 vs RPM x TP,2d,0xFEF0258E,RPM,0xFEF025FE,deg (abs. TP angle),yes
+0x1033,Quickshifter :: Downshift Ignition Retard Phase 2 vs RPM x TP,2d,0xFEF0258E,RPM,0xFEF025FE,deg (abs. TP angle),yes
+0x1034,Quickshifter :: Downshift Ignition Retard Phase 3 vs RPM x TP,2d,0xFEF0258E,RPM,0xFEF025FE,deg (abs. TP angle),yes
+0x102E,Quickshifter :: Downshift Max Duration vs RPM x Gear,2d,0xFEF0258E,RPM,0xFEF026C2,gear bit,yes
+0x100A,Quickshifter :: Downshift Minimum RPM vs Gear (flat),1d,0xFEF026C2,gear bit,,,yes
+0x1010,Quickshifter :: Downshift Phase Timeout vs RPM (flat),1d,0xFEF0258E,RPM,,,yes
+0x1013,Quickshifter :: Downshift Retard Ramp-Out Rate vs RPM (flat),1d,0xFEF0258E,RPM,,,yes
+0x1011,Quickshifter :: GP-Sensor Deviation Abort Threshold vs Gear (flat 65535),1d,0xFEF026C2,gear bit,,,yes
+0x100D,Quickshifter :: GP-Sensor Downshift Window A Offset vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x100E,Quickshifter :: GP-Sensor Downshift Window B Offset vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x100F,Quickshifter :: GP-Sensor Downshift Window C Offset vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x1001,Quickshifter :: GP-Sensor Upshift Window A Offset vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x1006,Quickshifter :: GP-Sensor Upshift Window B Offset vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x1007,Quickshifter :: GP-Sensor Upshift Window C Offset vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x102C,Quickshifter :: Max Load vs RPM x Final Ignition,2d,0xFEF0258E,RPM,0xFEF01567,deg,yes
+0x1008,Quickshifter :: Upshift Detect Reference vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x102F,Quickshifter :: Upshift Ignition Retard Phase 1 vs RPM x TP,2d,0xFEF0258E,RPM,0xFEF025FE,deg (abs. TP angle),yes
+0x1030,Quickshifter :: Upshift Ignition Retard Phase 2 vs RPM x TP,2d,0xFEF0258E,RPM,0xFEF025FE,deg (abs. TP angle),yes
+0x1031,Quickshifter :: Upshift Ignition Retard Phase 3 vs RPM x TP,2d,0xFEF0258E,RPM,0xFEF025FE,deg (abs. TP angle),yes
+0x102D,Quickshifter :: Upshift Max Duration vs RPM x Gear,2d,0xFEF0258E,RPM,0xFEF026C2,gear bit,yes
+0x1009,Quickshifter :: Upshift Minimum RPM vs Gear,1d,0xFEF026C2,gear bit,,,yes
+0x100C,Quickshifter :: Upshift Phase Timeout vs RPM (flat),1d,0xFEF0258E,RPM,,,yes
+0x1012,Quickshifter :: Upshift Retard Ramp-Out Rate vs RPM,1d,0xFEF0258E,RPM,,,yes
+0x1014,Rev Limiter :: Hot-Engine Limiter Delay vs ECT,1d,0xFEF026BD,deg C,,,yes
+0x1222,Sensor :: ADC fef0257C Conversion -&gt; fef026C0,1d,0xFEF0257C,raw,,,yes
+0x1226,Sensor :: IAT Conversion (ADC -&gt; deg C),1d,,raw,,,yes
+0x1203,Speed Monitor :: Hysteresis Threshold vs Rear Wheel Speed (flat),1d,0xFEF01F4E,km/h,,,yes
+0x1201,Speed Monitor :: Threshold vs Rear Wheel Speed,1d,0xFEF01F4E,km/h,,,yes
+0x1202,Speed Monitor :: Upper Threshold vs Rear Wheel Speed,1d,0xFEF01F4E,km/h,,,yes
+0x105F,Start Prime Pulse :: Base Quantity vs ECT,1d,0xFEF026BD,deg C,,,yes
+0x1061,Start Prime Pulse :: RPM Correction,1d,0xFEF0259C,raw,,,yes
+0x11C8,Traction Control :: Launch Value vs fef01564,1d,0xFEF01564,raw,,,yes
+0x118A,Traction Control :: Wheel-Speed Band vs fef02642,1d,0xFEF02642,RPM,,,yes
+0x1044,Wheel Speed :: Rear-Wheel Speed Correction vs Rear Speed,1d,0xFEF0263C,km/h,,,yes
+0x122B,Wheel Speed Lean Correction A,1d,0xFEF0268E,deg (est.),,,yes
+0x1229,Wheel Speed Lean Correction B,1d,0xFEF0268E,deg (est.),,,yes

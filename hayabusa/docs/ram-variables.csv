@@ -9,8 +9,8 @@ ram_address,name,meaning,display_unit,conversion,confidence
 0xFEF0258C,RPM,Engine speed (copy),RPM,X/2.56,medium
 0xFEF02602,TP,"Throttle valve position (from TP sensors, ADC ch0B/ch2C)",deg (abs. TP angle),X/364.08,high
 0xFEF025FE,TP,Throttle valve position (selected/fail-safe),deg (abs. TP angle),X/364.08,high
-0xFEF02634,TP,Throttle position (copy),deg (abs. TP angle),X/364.08,high
-0xFEF02636,TP,Throttle position (copy),deg (abs. TP angle),X/364.08,high
+0xFEF02634,Wheel speed,"Wheel speed (km/h = X/128); axis input, min of wheel-speed sensors",km/h,X/128,high
+0xFEF02636,Wheel speed,Vehicle/wheel speed (km/h = X/128); axis input for speed-based maps,km/h,X/128,high
 0xFEF025EC,APS,"Accelerator (grip) position (from APS sensors, ADC ch0F/ch2B)",deg (abs. accel angle),X/364.08,high
 0xFEF02AEA,APS,Accelerator (grip) position (ETV copy),deg (abs. accel angle),X/364.08,high
 0xFEF01562,Grip%,Grip opening 0-100 % (X/5),% grip,X/5,medium
@@ -66,3 +66,12 @@ ram_address,name,meaning,display_unit,conversion,confidence
 0xFEF026BC,ADC ch2A raw,Raw ADC channel 0x2A,ADC,,medium
 0xFEF0257C,Temperature ch00 raw,Raw ADC temperature channel 0x00,ADC,,medium
 0xFEF0258A,ADC ch0E raw,Raw ADC channel 0x0E,ADC,,medium
+0xFEF02642,RPM,Engine speed (axis input),RPM,X/2.56,medium
+0xFEF0092C,Gear,Gear position bitmask (axis input),gear bit,X,medium
+0xFEF00A00,Wheel speed,"Wheel/vehicle speed (axis input, km/h = X/128)",km/h,X/128,high
+0xFEF01340,RPM,Engine speed (axis input),RPM,X/2.56,medium
+0xFEF01F4E,Wheel speed,"Wheel/vehicle speed (axis input, km/h = X/128)",km/h,X/128,high
+0xFEF027B8,RPM,Engine speed (axis input),RPM,X/2.56,medium
+0xFEF02978,Wheel speed,"Wheel/vehicle speed (axis input, km/h = X/128)",km/h,X/128,high
+0xFEF02ED8,Pressure,Manifold/baro pressure (axis input),kPa,,medium
+0xFEF02ED6,RPM,Engine speed (axis input),RPM,X/2.56,medium
