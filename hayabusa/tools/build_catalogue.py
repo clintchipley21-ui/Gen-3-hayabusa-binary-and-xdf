@@ -223,6 +223,16 @@ with open(RAMVARS, newline='', encoding='utf-8') as f:
                          ram_ref.get(key, 0)])
 ram_rows.sort(key=lambda r: (-r[6], r[0]))
 
+# ---- RAM computed-intermediates: internal computed values, documented by write-op + writer (not tuning signals) ----
+COMPCSV = os.path.join(BASE, 'docs', 'ram-computed-intermediates.csv')
+comp_rows = []
+if os.path.exists(COMPCSV):
+    with open(COMPCSV, newline='', encoding='utf-8') as f:
+        for row in csv.DictReader(f):
+            comp_rows.append([clean(row.get('ram_address')), clean(row.get('write_op')),
+                              clean(row.get('primary_writer')), int(row.get('references') or 0)])
+comp_rows.sort(key=lambda r: (-r[3], r[0]))
+
 wb = openpyxl.Workbook()
 HEAD_FILL = PatternFill('solid', fgColor='1F3864'); HEAD_FONT = Font(color='FFFFFF', bold=True, size=11)
 TITLE_FONT = Font(bold=True, size=16, color='1F3864'); SUB_FONT = Font(italic=True, size=10, color='555555')
@@ -298,9 +308,24 @@ style_sheet(ws, ['RAM Address','Name','Meaning','Unit','Conversion','Confidence'
 ws = wb.create_sheet('Axes')
 style_sheet(ws, ['Table','Folder','X breakpoints @','X type','X input (RAM var)','Y breakpoints @','Y type','Y input (RAM var)','Shared','ECU routine(s)'],
     axes_rows, [44,22,14,18,26,14,14,26,10,34], desc_col=10)
+ws = wb.create_sheet('RAM - Computed')
+ws.append(['Internal computed/intermediate RAM values (not tuning signals): documented by the operation that '
+           'writes them and the primary writer function, for completeness and traceability.'])
+ws['A1'].font = SUB_FONT; ws['A1'].alignment = Alignment(wrap_text=True, vertical='top'); ws.merge_cells('A1:D1')
+ws.row_dimensions[1].height = 30
+hdr_r = 2
+ws.append(['RAM Address','Write operation','Primary writer','References in notes'])
+for ci in range(1, 5):
+    c = ws.cell(row=hdr_r, column=ci); c.fill = HEAD_FILL; c.font = HEAD_FONT
+    c.alignment = Alignment(vertical='center', horizontal='left'); c.border = BORDER
+for r in comp_rows: ws.append(r)
+for ri in range(hdr_r + 1, hdr_r + 1 + len(comp_rows)):
+    for ci in range(1, 5): ws.cell(row=ri, column=ci).border = BORDER
+for ci, w in enumerate([14, 18, 16, 16], 1): ws.column_dimensions[get_column_letter(ci)].width = w
+ws.freeze_panes = 'A3'; ws.auto_filter.ref = 'A2:D%d' % (hdr_r + len(comp_rows))
 
 wb.save(OUT)
 print('wrote', OUT)
 print('tables', len(tables), '| scalars', len(scalars), '| flags', len(flags),
       '| functions', len(func_rows), '(named %d)' % named_funcs, '| ram', len(ram_rows),
-      '| axes', len(axes_rows), '(input traced %d)' % axis_in_known)
+      '| computed', len(comp_rows), '| axes', len(axes_rows), '(input traced %d)' % axis_in_known)

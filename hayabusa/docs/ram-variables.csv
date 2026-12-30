@@ -317,3 +317,124 @@ ram_address,name,meaning,display_unit,conversion,confidence
 0xFEF02780,APS raw D-derived (copy),Copy of APS raw D-derived (0xFEF025E8),,,medium
 0xFEF02610,TP raw A-derived (copy),Copy of TP raw A-derived (0xFEF025FA),,,medium
 0xFEF02788,APS raw E-derived (copy),Copy of APS raw E-derived (0xFEF025EA),,,medium
+0xFEF016F4,Fuel :: FUN_52C1E value written to (live),"Working RAM copy of calibration ""Fuel :: FUN_52C1E value written to fef016f4 #1"" (0x18C4B8)",,,medium
+0xFEF015B4,Ride-Mode Variant :: RPM Threshold (live),"Working RAM copy of calibration ""Ride-Mode Variant :: RPM Threshold A"" (0x18B66C)",,,medium
+0xFEF015B6,Ride Mode Presets :: FUN_509A2 val (live),"Working RAM copy of calibration ""Ride Mode Presets :: FUN_509A2 value written to fef015b6 #1"" (0x18B66E)",,,medium
+0xFEF02ACC,Other ETV Maps :: ETV Mode State T (live),"Working RAM copy of calibration ""Other ETV Maps :: ETV Mode State Table value written to fef02acc #1"" (0x1AD85C)",,,medium
+0xFEF02AF3,Other ETV Maps :: ETV Mode State T (live),"Working RAM copy of calibration ""Other ETV Maps :: ETV Mode State Table value written to fef02af3 #6"" (0x1AD8F3)",,,medium
+0xFEF01232,Adaptive Fuel Trim :: Learn Set B  (live),"Working RAM copy of calibration ""Adaptive Fuel Trim :: Learn Set B - Param 3"" (0x182500)",,,medium
+0xFEF01234,Adaptive Fuel Trim :: Learn Set B  (live),"Working RAM copy of calibration ""Adaptive Fuel Trim :: Learn Set B - Param 2"" (0x182502)",,,medium
+0xFEF009CA,Quickshifter :: Phase Fuel Factor  (live),"Working RAM copy of calibration ""Quickshifter :: Phase Fuel Factor | During Spark Cut"" (0x15431A)",,,medium
+0xFEF009EE,Cruise Control :: FUN_2CFE4 value  (live),"Working RAM copy of calibration ""Cruise Control :: FUN_2CFE4 value written to fef009ee #1"" (0x15439E)",,,medium
+0xFEF0847C,Cruise Control :: FUN_2D538 value  (live),"Working RAM copy of calibration ""Cruise Control :: FUN_2D538 value written to fef0847c #1"" (0x154402)",,,medium
+0xFEF00AA0,Cruise Control :: FUN_2F598 value  (live),"Working RAM copy of calibration ""Cruise Control :: FUN_2F598 value written to fef00aa0 #1"" (0x15441A)",,,medium
+0xFEF00A10,Cruise Control :: FUN_2FF8E value  (live),"Working RAM copy of calibration ""Cruise Control :: FUN_2FF8E value written to fef00a10 #1"" (0x15443E)",,,medium
+0xFEF00AEC,Cruise Control :: FUN_2FF8E value  (live),"Working RAM copy of calibration ""Cruise Control :: FUN_2FF8E value written to fef00a10 #1"" (0x15443E)",,,medium
+0xFEF00E14,Diagnostics - Monitors :: Fuel-Tri (live),"Working RAM copy of calibration ""Diagnostics - Monitors :: Fuel-Trim Monitor Limits factor in fef00e14 #8"" (0x1548C6)",,,medium
+0xFEF00E0E,Diagnostics - Monitors :: Fuel-Tri (live),"Working RAM copy of calibration ""Diagnostics - Monitors :: Fuel-Trim Monitor Limits value written to fef00e0e #3"" (0x1548BC)",,,medium
+0xFEF00E10,Diagnostics - Monitors :: Fuel-Tri (live),"Working RAM copy of calibration ""Diagnostics - Monitors :: Fuel-Trim Monitor Limits value written to fef00e10 #4"" (0x1548BE)",,,medium
+0xFEF00E12,Diagnostics - Monitors :: Fuel-Tri (live),"Working RAM copy of calibration ""Diagnostics - Monitors :: Fuel-Trim Monitor Limits value written to fef00e12 #7"" (0x1548C4)",,,medium
+0xFEF01200,Fuel :: FUN_46DF2 value written to (live),"Working RAM copy of calibration ""Fuel :: FUN_46DF2 value written to fef01200 #1"" (0x182680)",,,medium
+0xFEF01207,Fuel :: FUN_46CFA value written to (live),"Working RAM copy of calibration ""Fuel :: FUN_46CFA value written to fef01207 #1"" (0x182687)",,,medium
+0xFEF0120B,Fuel :: FUN_46CFA value written to (live),"Working RAM copy of calibration ""Fuel :: FUN_46CFA value written to fef0120b #2"" (0x182688)",,,medium
+0xFEF01534,Ignition :: Dwell / Coil Control v (live),"Working RAM copy of calibration ""Ignition :: Dwell / Coil Control value written to fef01534 #9"" (0x18B727)",,,medium
+0xFEF08462,Idle Control :: FUN_53264 value wr (live),"Working RAM copy of calibration ""Idle Control :: FUN_53264 value written to fef08462 #1"" (0x18C48E)",,,medium
+0xFEF016AA,Idle Control :: FUN_53264 value wr (live),"Working RAM copy of calibration ""Idle Control :: FUN_53264 value written to fef08462 #1"" (0x18C48E)",,,medium
+0xFEF08466,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef08466 #1"" (0x18DA38)",,,medium
+0xFEF08468,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef08468 #2"" (0x18DA3A)",,,medium
+0xFEF0846E,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef0846e #3"" (0x18DA3C)",,,medium
+0xFEF08470,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef08470 #4"" (0x18DA3E)",,,medium
+0xFEF08472,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef08472 #5"" (0x18DA40)",,,medium
+0xFEF08474,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef08474 #6"" (0x18DA42)",,,medium
+0xFEF08476,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef08476 #7"" (0x18DA44)",,,medium
+0xFEF08478,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef08478 #8"" (0x18DA46)",,,medium
+0xFEF0847A,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef0847a #9"" (0x18DA48)",,,medium
+0xFEF01F5E,Quickshifter :: FUN_6A6AC value wr (live),"Working RAM copy of calibration ""Quickshifter :: FUN_6A6AC value written to fef01f5e #1"" (0x18DB02)",,,medium
+0xFEF0218E,IMU / Wheel Speed :: Wheel-Speed P (live),"Working RAM copy of calibration ""IMU / Wheel Speed :: Wheel-Speed Processing value written to fef0218e #15"" (0x18DB61)",,,medium
+0xFEF0218F,IMU / Wheel Speed :: Wheel-Speed P (live),"Working RAM copy of calibration ""IMU / Wheel Speed :: Wheel-Speed Processing value written to fef0218f #16"" (0x18DB62)",,,medium
+0xFEF0846A,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef0846a #11"" (0x18EF74)",,,medium
+0xFEF0846C,Sensors / Ride Mode / Comms :: EEP (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef0846c #12"" (0x18EF76)",,,medium
+0xFEF02481,Sensor Scaling (MAP/baro) :: FUN_7 (live),"Working RAM copy of calibration ""Sensor Scaling (MAP/baro) :: FUN_73322 value written to fef02481 #1"" (0x18F0E7)",,,medium
+0xFEF026DC,Ride Mode A | Field 3 (unconfirmed (live),"Working RAM copy of calibration ""Ride Mode A | Field 3 (unconfirmed)"" (0x18F122)",,,medium
+0xFEF026DD,Ride Mode A | Field 4 (unconfirmed (live),"Working RAM copy of calibration ""Ride Mode A | Field 4 (unconfirmed)"" (0x18F123)",,,medium
+0xFEF026DF,Ride Mode A | Field 6 - likely eng (live),"Working RAM copy of calibration ""Ride Mode A | Field 6 - likely engine-brake level"" (0x18F125)",,,medium
+0xFEF084B0,Sensors / Ride Mode / Comms :: FUN (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: FUN_63E02 value written to fef084b0 #1"" (0x18F11D)",,,medium
+0xFEF084AE,Sensors / Ride Mode / Comms :: FUN (live),"Working RAM copy of calibration ""Sensors / Ride Mode / Comms :: FUN_63E02 value written to fef084ae #2"" (0x18F11F)",,,medium
+0xFEF026FF,Ride Mode A | Field 7 (unconfirmed (live),"Working RAM copy of calibration ""Ride Mode A | Field 7 (unconfirmed)"" (0x18F126)",,,medium
+0xFEF03120,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_7F32A value written to fef03120 #1"" (0x1B6F1E)",,,medium
+0xFEF0311E,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_7F32A value written to fef0311e #2"" (0x1B6F20)",,,medium
+0xFEF02EE8,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_7FF78 value written to fef02ee8 #1"" (0x1B6F2E)",,,medium
+0xFEF031BF,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031bf #1"" (0x1B6F5D)",,,medium
+0xFEF031C0,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c0 #2"" (0x1B6F5E)",,,medium
+0xFEF031C3,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c3 #3"" (0x1B6F5F)",,,medium
+0xFEF031C1,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c1 #4"" (0x1B6F60)",,,medium
+0xFEF031C2,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c2 #5"" (0x1B6F61)",,,medium
+0xFEF031C4,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c4 #6"" (0x1B6F62)",,,medium
+0xFEF031C5,ETV Monitor / Level-2 Safety :: FU (live),"Working RAM copy of calibration ""ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c5 #7"" (0x1B6F63)",,,medium
+0xFEF009CE,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01174,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01278,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00F44,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00F2C,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00F48,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00F68,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00F5C,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01012,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01042,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01646,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01544,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0154C,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01704,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01A68,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01A73,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01714,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01A7F,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF011A8,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01554,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01270,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01268,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF010E4,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF011C0,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0117C,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0116C,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF010A6,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0109E,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF02294,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00495,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00490,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00A8,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00B02,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00C9E,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00CA2,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0118C,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00C89,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00DB4,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00BD8,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF011E6,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00F5E,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF011EC,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00F86,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF011A0,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF011EA,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF011A4,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01280,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF00FF1,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01540,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0165A,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01652,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF08379,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01F6,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF01C7,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF02770,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF02772,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0258,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF02326,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF02A3,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF02A70,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF02A6E,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF03489,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF035C1,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0C000,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0773,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF06BE8,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
+0xFEF0762C,Read-only input,No in-code writer found - a sensor/hardware input or externally set value,,,low
