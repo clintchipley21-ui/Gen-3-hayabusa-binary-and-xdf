@@ -9,7 +9,7 @@ address,name,references_in_notes
 0x19B90,unidentified,1
 0x1B9FA,ECU Settings reader,6
 0x1BB2E,ECU Settings reader,8
-0x219F6,unidentified,4
+0x219F6,input selector dispatch,4
 0x220A0,unidentified,9
 0x25710,unidentified,1
 0x26A5E,OBD/CAN diagnostics,4
@@ -131,7 +131,7 @@ address,name,references_in_notes
 0x2C8E2,gear-sensor window check,28
 0x2CA78,limiter logic,6
 0x2CB40,fuel logic,8
-0x2CC84,unidentified,4
+0x2CC84,set_fef00a30_bit3,4
 0x2CCAA,unidentified,1
 0x2CD56,Pitch Control reader,6
 0x2CE16,Pitch Control reader,18
@@ -1179,8 +1179,8 @@ address,name,references_in_notes
 0x6FA8A,Ride Mode Presets reader,2
 0x70262,Sensors / Ride Mode / Comms reader,2
 0x70A16,Sensors / Ride Mode / Comms reader,2
-0x711C2,unidentified,6
-0x71234,unidentified,6
+0x711C2,get_fef023bf_bit7,6
+0x71234,get_fef023c0_bit2,6
 0x71422,unidentified,1
 0x7195A,Sensors / Ride Mode / Comms reader,2
 0x71A42,Sensors / Ride Mode / Comms reader,4
@@ -1283,8 +1283,8 @@ address,name,references_in_notes
 0x77850,unidentified,1
 0x77876,unidentified,1
 0x7789C,unidentified,1
-0x778C2,unidentified,6
-0x778E8,unidentified,7
+0x778C2,get_fef0284c_bit4,6
+0x778E8,get_fef0284c_bit5,7
 0x7790E,unidentified,2
 0x77934,unidentified,3
 0x77A72,Sensor Scaling (MAP/baro) reader,3
@@ -1351,8 +1351,8 @@ address,name,references_in_notes
 0x7B558,Throttle By Wire reader,4
 0x7B582,Diagnostics - Monitors reader,2
 0x7B5D8,ETV throttle-map selector,5
-0x7B8A0,unidentified,4
-0x7B8C6,unidentified,4
+0x7B8A0,set_fef02a75_bit0,4
+0x7B8C6,set_fef02a75_bit1,4
 0x7B8EC,unidentified,1
 0x7BA02,Throttle By Wire reader,2
 0x7BB56,Throttle By Wire reader,4
@@ -1534,23 +1534,23 @@ address,name,references_in_notes
 0x9104E,OBD/CAN diagnostics,4
 0x91320,OBD/CAN diagnostics,6
 0x91826,sensor/ECU helper,100
-0x9191C,unidentified,1
-0x91954,unidentified,12
-0x91960,unidentified,3
-0x919AA,unidentified,1
-0x919B6,unidentified,20
-0x919C2,Fuel reader,59
-0x919D6,unidentified,1
-0x91A30,unidentified,18
-0x91A46,unidentified,2
-0x91A6C,unidentified,3
-0x91A82,unidentified,108
-0x91A92,unidentified,19
-0x91AA4,unidentified,2
-0x91AB6,unidentified,17
-0x91ACA,unidentified,8
-0x91D8A,unidentified,6
-0x91DDE,unidentified,3
+0x9191C,abs_s32,1
+0x91954,max_s16,12
+0x91960,max_s32,3
+0x919AA,min_u8,1
+0x919B6,min_u16,20
+0x919C2,min_u16,59
+0x919D6,max_s16,1
+0x91A30,clamp_u16,18
+0x91A46,clamp_u32,2
+0x91A6C,clamp_s16,3
+0x91A82,clamp_s32,108
+0x91A92,add_sat_u8,19
+0x91AA4,sub_floor0_u8,2
+0x91AB6,add_sat_u16,17
+0x91ACA,sub_floor0_u16,8
+0x91D8A,value-processing dispatch,6
+0x91DDE,value-processing dispatch,3
 0x9236E,unidentified,2
 0x924AE,OBD/CAN diagnostics,2
 0x924B8,OBD/CAN diagnostics,2

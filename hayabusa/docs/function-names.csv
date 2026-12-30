@@ -1399,7 +1399,6 @@ address,name,subsystem,confidence,evidence
 0x9104E,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - OBD / Communication
 0x91320,OBD/CAN diagnostics,Diagnostics,HIGH,reads 5 XDF items; families: Diagnostics - OBD / Communication
 0x91826,sensor/ECU helper,Sensors/ECU,LOW,reads 50 XDF items; families: IMU / Wheel Speed; Other ETV Maps; Cruise Control
-0x919C2,Fuel reader,Fuel,MEDIUM,reads 1 XDF items; families: Fuel
 0x924AE,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
 0x924B8,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
 0x93464,Diagnostics - DTC Lamp Control reader,Diagnostics,MEDIUM,reads 2 XDF items; families: Diagnostics - DTC Lamp Control
@@ -1500,3 +1499,28 @@ address,name,subsystem,confidence,evidence
 0xABBEA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
 0xABCFA,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
 0x15B4AC,OBD/CAN diagnostics,Diagnostics,MEDIUM,reads 1 XDF items; families: Diagnostics - OBD / Communication
+0x9191C,abs_s32,math-helper,HIGH,hand-verified: (x^(x>>31))-(x>>31) = absolute value (signed)
+0x91954,max_s16,math-helper,HIGH,"hand-verified: max(a,b) signed 16-bit"
+0x91960,max_s32,math-helper,HIGH,"hand-verified: max(a,b) signed 32-bit"
+0x919AA,min_u8,math-helper,HIGH,"hand-verified: min(a,b) unsigned 8-bit"
+0x919B6,min_u16,math-helper,HIGH,"hand-verified: min(a,b) unsigned 16-bit"
+0x919C2,min_u16,math-helper,HIGH,"hand-verified: min(a,b) unsigned 16-bit (was auto-mislabeled Fuel reader)"
+0x919D6,max_s16,math-helper,HIGH,"hand-verified: max(a,b) signed 16-bit"
+0x91A30,clamp_u16,math-helper,HIGH,"hand-verified: clamp(x,lo,hi) u16; args (x,hi,lo)"
+0x91A46,clamp_u32,math-helper,HIGH,"hand-verified: clamp(x,lo,hi) u32; args (x,hi,lo)"
+0x91A6C,clamp_s16,math-helper,HIGH,"hand-verified: clamp(x,lo,hi) s16; args (x,hi,lo)"
+0x91A82,clamp_s32,math-helper,HIGH,"hand-verified: clamp(x,lo,hi) s32; args (x,hi,lo)"
+0x91A92,add_sat_u8,math-helper,HIGH,"hand-verified: saturating add, clamp to 0xFF"
+0x91AA4,sub_floor0_u8,math-helper,HIGH,"hand-verified: max(a-b,0) unsigned 8-bit"
+0x91AB6,add_sat_u16,math-helper,HIGH,"hand-verified: saturating add, clamp to 0xFFFF"
+0x91ACA,sub_floor0_u16,math-helper,HIGH,"hand-verified: max(a-b,0) unsigned 16-bit"
+0x91D8A,value-processing dispatch,signal,MEDIUM,"hand-read: descriptor-struct (flags byte) processed via FUN_91C06, result stored back"
+0x91DDE,value-processing dispatch,signal,MEDIUM,hand-read: 3-input variant of FUN_91D8A
+0x778E8,get_fef0284c_bit5,signal,MEDIUM,hand-read: returns bit5 of RAM 0xFEF0284C
+0x778C2,get_fef0284c_bit4,signal,MEDIUM,hand-read: returns bit4 of RAM 0xFEF0284C
+0x711C2,get_fef023bf_bit7,signal,MEDIUM,hand-read: returns bit7 of RAM 0xFEF023BF
+0x71234,get_fef023c0_bit2,signal,MEDIUM,hand-read: returns bit2 of RAM 0xFEF023C0
+0x2CC84,set_fef00a30_bit3,signal,MEDIUM,hand-read: sets/clears bit3 (0x08) of RAM 0xFEF00A30 from arg
+0x7B8A0,set_fef02a75_bit0,signal,MEDIUM,hand-read: sets/clears bit0 (0x01) of RAM 0xFEF02A75 from arg
+0x7B8C6,set_fef02a75_bit1,signal,MEDIUM,hand-read: sets/clears bit1 (0x02) of RAM 0xFEF02A75 from arg
+0x219F6,input selector dispatch,signal,MEDIUM,hand-read: selects 0/FUN_1da7a/FUN_1da82/FUN_1da8c by arg 0-3

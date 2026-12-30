@@ -38145,7 +38145,7 @@ Confidence MEDIUM. @0x182628 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2003F" flags="0x0">
     <title>Fuel :: IAP Map 1/2 Blend Enable (no effect)</title>
-    <description>Confidence HIGH - the function cited below provably reads this address (verified by code cross-reference). fuel-map blend/result: when non-zero a blend weight is computed, but the code passes a hard 0 (Fuel reader(0)), so maps 2-6...
+    <description>Confidence HIGH - the function cited below provably reads this address (verified by code cross-reference). fuel-map blend/result: when non-zero a blend weight is computed, but the code passes a hard 0 (min_u16(0)), so maps 2-6...
 STOCK (5JCZSJ30): 4551 raw (raw 4551 / 0x11C7).
 Confidence MEDIUM. @0x18262A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
@@ -41555,7 +41555,7 @@ Confidence HIGH. @0x154330 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2012D" flags="0x0">
     <title>Anti-Lift Control :: parameter #1</title>
-    <description>Read by (anti-lift). Clamp limit (lo/hi) applied to the anti-lift signal 0xFEF009D6 via FUN_91A30 -&gt; 0xFEF00946. Leave stock.
+    <description>Read by (anti-lift). Clamp limit (lo/hi) applied to the anti-lift signal 0xFEF009D6 via clamp_u16 -&gt; 0xFEF00946. Leave stock.
 STOCK (5JCZSJ30): 65535 raw (raw 65535 / 0xFFFF).
 Confidence MEDIUM. @0x154332 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="6" />
@@ -41572,7 +41572,7 @@ Confidence MEDIUM. @0x154332 - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x2012E" flags="0x0">
     <title>Anti-Lift Control :: parameter #2</title>
-    <description>Read by (anti-lift). Clamp limit (lo/hi) applied to the anti-lift signal 0xFEF009D6 via FUN_91A30 -&gt; 0xFEF00946. Leave stock.
+    <description>Read by (anti-lift). Clamp limit (lo/hi) applied to the anti-lift signal 0xFEF009D6 via clamp_u16 -&gt; 0xFEF00946. Leave stock.
 STOCK (5JCZSJ30): 0.00 raw (raw 0 / 0x0).
 Confidence MEDIUM. @0x154334 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="6" />
@@ -61179,7 +61179,7 @@ Confidence MEDIUM. @0x18DA4C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x205B3" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: parameter #1</title>
-    <description>Read by Sensors / Ride Mode / Comms reader (sensor scaling). Clamp limit (lo/hi) applied to sensor signal 0xFEF02A16 via FUN_91A30 -&gt; 0xFEF01E76/1E78. Leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor scaling). Clamp limit (lo/hi) applied to sensor signal 0xFEF02A16 via clamp_u16 -&gt; 0xFEF01E76/1E78. Leave stock.
 STOCK (5JCZSJ30): 46229 raw (raw 46229 / 0xB495).
 Confidence MEDIUM. @0x18DA4E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -61196,7 +61196,7 @@ Confidence MEDIUM. @0x18DA4E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x205B4" flags="0x0">
     <title>Sensors / Ride Mode / Comms :: parameter #2</title>
-    <description>Read by Sensors / Ride Mode / Comms reader (sensor scaling). Clamp limit (lo/hi) applied to sensor signal 0xFEF02A16 via FUN_91A30 -&gt; 0xFEF01E76/1E78. Leave stock.
+    <description>Read by Sensors / Ride Mode / Comms reader (sensor scaling). Clamp limit (lo/hi) applied to sensor signal 0xFEF02A16 via clamp_u16 -&gt; 0xFEF01E76/1E78. Leave stock.
 STOCK (5JCZSJ30): 51026 raw (raw 51026 / 0xC752).
 Confidence MEDIUM. @0x18DA50 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -66240,7 +66240,7 @@ Confidence MEDIUM. @0x18EF7C - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206D8" flags="0x0">
     <title>Sensor Scaling (MAP/baro) :: parameter #1</title>
-    <description>Read by (MAP/baro sensor scaling). Scale/limit constant converting sensor 0xFEF025FA -&gt; 0xFEF0247A (FUN_91ACA/919C2). Leave stock.
+    <description>Read by (MAP/baro sensor scaling). Scale/limit constant converting sensor 0xFEF025FA -&gt; 0xFEF0247A (sub_floor0_u16/919C2). Leave stock.
 STOCK (5JCZSJ30): 52105 raw (raw 52105 / 0xCB89).
 Confidence MEDIUM. @0x18EF7E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
@@ -66257,7 +66257,7 @@ Confidence MEDIUM. @0x18EF7E - full notes: docs/xdf-notes.csv</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x206D9" flags="0x0">
     <title>Sensor Scaling (MAP/baro) :: parameter #2</title>
-    <description>Read by (MAP/baro sensor scaling). Scale/limit constant converting sensor 0xFEF025FA -&gt; 0xFEF0247A (FUN_91ACA/919C2). Leave stock.
+    <description>Read by (MAP/baro sensor scaling). Scale/limit constant converting sensor 0xFEF025FA -&gt; 0xFEF0247A (sub_floor0_u16/919C2). Leave stock.
 STOCK (5JCZSJ30): 60201 raw (raw 60201 / 0xEB29).
 Confidence MEDIUM. @0x18EF80 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
