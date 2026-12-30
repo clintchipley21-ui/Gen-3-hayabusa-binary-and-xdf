@@ -42670,10 +42670,10 @@ HOW IT WORKS: each DTC has a 20-byte record in the diagnostic table at 0x1B9678 
     <mask>0x01</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0xB001" flags="0x0">
-    <title>Sensor :: IAP (manifold) Sensor GAIN</title>
-    <description>IAP sensor gain. FUN_742E2: counts = 7862 + (OFFSET - 0x8000) + rawADC x GAIN x 32 / 21850 (21850 = code immediate at 0x74302), clamped 0..65535; internal scale 393.14 counts/kPa, 7862 = 0 kPa. For a replacement sensor with kPa = a x rawADC + b: GAIN = round(393.14 x a x 21850 / 32), OFFSET = round(32768 + 393.14 x b). With the stock code the internal IAP saturates at 65535 counts (~147 kPa) - a boost-capable sensor needs the divisor patch too. Stock 0x81AA (33194).
+    <title>Sensor Scaling :: IAP (MAP / Manifold Pressure) Sensor GAIN</title>
+    <description>DECODED (v9.4, confidence HIGH): IAP (intake-manifold absolute pressure = MAP) sensor GAIN. In FUN_742E2 the manifold-pressure value is built as fef02624 = clamp( base + (OFFSET[0x18EF5A] - 0x8000) + rawADC[0xFEF02574] x GAIN[0x18EF58] x 32 / 21850 ), internal scale 393.14 counts/kPa with 7862 = 0 kPa, i.e. kPa = (X-7862)/393.14. Raw ADC is ch31 (0xFEF02574); output lands in 0xFEF02622 / 0xFEF026A8 (IAP). Larger GAIN = steeper counts-per-ADC slope. For a replacement sensor with kPa = a x rawADC + b, scale GAIN by a/a_stock. Leave stock unless recalibrating the sensor.
 
-ADDRESS 0x18EF58.</description>
+STOCK (5JCZSJ10): 33194 (raw 33194 / 0x81AA).</description>
     <CATEGORYMEM index="0" category="51" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF58" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -42686,10 +42686,10 @@ ADDRESS 0x18EF58.</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB002" flags="0x0">
-    <title>Sensor :: IAP (manifold) Sensor OFFSET</title>
-    <description>IAP sensor zero offset (see GAIN). Stock 0x8000 + offset; 0x8000 = no offset.
+    <title>Sensor Scaling :: IAP (MAP / Manifold Pressure) Sensor OFFSET</title>
+    <description>DECODED (v9.4, confidence HIGH): IAP (MAP / manifold absolute pressure) sensor zero OFFSET (intercept). Added in FUN_742E2 as (OFFSET[0x18EF5A] - 0x8000): fef02624 = clamp( base + (OFFSET - 0x8000) + rawADC[0xFEF02574] x gain[0x18EF58] x 32 / 21850 ). Stock 0x8000 = no net offset; raise/lower to shift the whole manifold-pressure reading. kPa = (X-7862)/393.14. Leave stock unless recalibrating the sensor.
 
-ADDRESS 0x18EF5A.</description>
+STOCK (5JCZSJ10): 32768 (raw 32768 / 0x8000).</description>
     <CATEGORYMEM index="0" category="51" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF5A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -42702,10 +42702,10 @@ ADDRESS 0x18EF5A.</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB003" flags="0x0">
-    <title>Sensor :: AP (baro) Sensor GAIN</title>
-    <description>Atmospheric pressure sensor gain. FUN_73FD2: counts = OFFSET + ((rawADC x GAIN)/50 &lt;&lt; 5)/437. Every baro-indexed table assumes the stock scale - leave stock unless you change the sensor. Stock 0x81AA (33194).
+    <title>Sensor Scaling :: AP (Barometric Pressure) Sensor GAIN</title>
+    <description>DECODED (v9.4, confidence HIGH): AP (barometric / atmospheric) pressure-sensor GAIN. In FUN_73FD2: fef025CA = clamp( OFFSET[0x18EF60] + ((rawADC[0xFEF02576] x GAIN[0x18EF5E]) / 50 &lt;&lt; 5) / 437 ). Counts-per-ADC slope for the baro sensor; every baro-indexed table assumes the stock scale. kPa = (X-7862)/393.14. Raw ADC is ch30 (0xFEF02576); output lands in 0xFEF025C0 (AP). Same stock value as the IAP gain (identical sensor part). Leave stock unless you change the sensor.
 
-ADDRESS 0x18EF5E.</description>
+STOCK (5JCZSJ10): 33194 (raw 33194 / 0x81AA).</description>
     <CATEGORYMEM index="0" category="51" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF5E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>
@@ -42718,10 +42718,10 @@ ADDRESS 0x18EF5E.</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB004" flags="0x0">
-    <title>Sensor :: AP (baro) Sensor OFFSET</title>
-    <description>Atmospheric pressure sensor offset. Stock 0x1EB7 (7863).
+    <title>Sensor Scaling :: AP (Barometric Pressure) Sensor OFFSET</title>
+    <description>DECODED (v9.4, confidence HIGH): AP (barometric / atmospheric) pressure-sensor OFFSET (intercept). Added in FUN_73FD2: fef025CA = clamp( OFFSET[0x18EF60] + ((rawADC[0xFEF02576] x gain[0x18EF5E]) / 50 &lt;&lt; 5) / 437 ). Stock raw is 7863 - exactly the (X-7862) zero-kPa reference used by the kPa conversion, a direct confirmation this is the baro-sensor intercept. kPa = (X-7862)/393.14. Leave stock unless you change the sensor.
 
-ADDRESS 0x18EF60.</description>
+STOCK (5JCZSJ10): 7863 (raw 7863 / 0x1EB7).</description>
     <CATEGORYMEM index="0" category="51" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF60" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units>raw</units>

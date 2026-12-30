@@ -14751,12 +14751,6 @@ AXES: X axis: 30 points, 13.0 to 1000 raw.
 VALUES (stock 5JCZSJ10): 0.00 to 255 raw.
 
 REFERENCE: data @0x18DEE8, X axis @0x18DC4C, descriptor @0x18DC88, code FUN_6d29c."
-stock (5JCZSJ10 values),0x18EF5E,constant,Sensor :: AP (baro) Sensor GAIN,"Sensors, ECU & IDs","Atmospheric pressure sensor gain. FUN_73FD2: counts = OFFSET + ((rawADC x GAIN)/50 << 5)/437. Every baro-indexed table assumes the stock scale - leave stock unless you change the sensor. Stock 0x81AA (33194).
-
-ADDRESS 0x18EF5E."
-stock (5JCZSJ10 values),0x18EF60,constant,Sensor :: AP (baro) Sensor OFFSET,"Sensors, ECU & IDs","Atmospheric pressure sensor offset. Stock 0x1EB7 (7863).
-
-ADDRESS 0x18EF60."
 stock (5JCZSJ10 values),0x18E194,table,Sensor :: ECT Conversion (ADC -> deg C) | Alternate,"Sensors, ECU & IDs","DECODED (v5, confidence HIGH): FUN_73714: used when option 0x18F0C4 = 0x80.
 
 Previous title: Cluster D :: Curve [RAM_fef025ac] 29pt FUN_73714 #2DF
@@ -14779,12 +14773,6 @@ AXES: X axis: 31 points, 1024 to 62464 raw.
 VALUES (stock 5JCZSJ10): 8 to 249 raw.
 
 REFERENCE: data @0x18E174, X axis @0x18DE6C, descriptor @0x18DC24, code FUN_73714."
-stock (5JCZSJ10 values),0x18EF58,constant,Sensor :: IAP (manifold) Sensor GAIN,"Sensors, ECU & IDs","IAP sensor gain. FUN_742E2: counts = 7862 + (OFFSET - 0x8000) + rawADC x GAIN x 32 / 21850 (21850 = code immediate at 0x74302), clamped 0..65535; internal scale 393.14 counts/kPa, 7862 = 0 kPa. For a replacement sensor with kPa = a x rawADC + b: GAIN = round(393.14 x a x 21850 / 32), OFFSET = round(32768 + 393.14 x b). With the stock code the internal IAP saturates at 65535 counts (~147 kPa) - a boost-capable sensor needs the divisor patch too. Stock 0x81AA (33194).
-
-ADDRESS 0x18EF58."
-stock (5JCZSJ10 values),0x18EF5A,constant,Sensor :: IAP (manifold) Sensor OFFSET,"Sensors, ECU & IDs","IAP sensor zero offset (see GAIN). Stock 0x8000 + offset; 0x8000 = no offset.
-
-ADDRESS 0x18EF5A."
 stock (5JCZSJ10 values),0x18E034,table,Sensor :: IAT Conversion (ADC -> deg C),"Sensors, ECU & IDs","DECODED (v5, confidence HIGH): FUN_73902: IAT fef026C3 = curve(fef025D0>>6), rate-limited by 0x18F0DD.
 
 Previous title: Cluster D :: Curve [?] 30pt FUN_73902 #2E4
@@ -15043,6 +15031,18 @@ stock (5JCZSJ10 values),0x18F0E1,constant,Sensor Scaling (MAP/baro) :: FUN_78DB6
 CODE FUN_78DB6: if (DAT_ram_0018f0e1 == '\0') { DAT_ram_fef025d2 = DAT_ram_fef025ec
 
 STOCK (5JCZSJ10): 0 raw (raw 0 / 0x0). ADDRESS 0x18F0E1, 8-bit."
+stock (5JCZSJ10 values),0x18EF5E,constant,Sensor Scaling :: AP (Barometric Pressure) Sensor GAIN,"Sensors, ECU & IDs","DECODED (v9.4, confidence HIGH): AP (barometric / atmospheric) pressure-sensor GAIN. In FUN_73FD2: fef025CA = clamp( OFFSET[0x18EF60] + ((rawADC[0xFEF02576] x GAIN[0x18EF5E]) / 50 << 5) / 437 ). Counts-per-ADC slope for the baro sensor; every baro-indexed table assumes the stock scale. kPa = (X-7862)/393.14. Raw ADC is ch30 (0xFEF02576); output lands in 0xFEF025C0 (AP). Same stock value as the IAP gain (identical sensor part). Leave stock unless you change the sensor.
+
+STOCK (5JCZSJ10): 33194 (raw 33194 / 0x81AA)."
+stock (5JCZSJ10 values),0x18EF60,constant,Sensor Scaling :: AP (Barometric Pressure) Sensor OFFSET,"Sensors, ECU & IDs","DECODED (v9.4, confidence HIGH): AP (barometric / atmospheric) pressure-sensor OFFSET (intercept). Added in FUN_73FD2: fef025CA = clamp( OFFSET[0x18EF60] + ((rawADC[0xFEF02576] x gain[0x18EF5E]) / 50 << 5) / 437 ). Stock raw is 7863 - exactly the (X-7862) zero-kPa reference used by the kPa conversion, a direct confirmation this is the baro-sensor intercept. kPa = (X-7862)/393.14. Leave stock unless you change the sensor.
+
+STOCK (5JCZSJ10): 7863 (raw 7863 / 0x1EB7)."
+stock (5JCZSJ10 values),0x18EF58,constant,Sensor Scaling :: IAP (MAP / Manifold Pressure) Sensor GAIN,"Sensors, ECU & IDs","DECODED (v9.4, confidence HIGH): IAP (intake-manifold absolute pressure = MAP) sensor GAIN. In FUN_742E2 the manifold-pressure value is built as fef02624 = clamp( base + (OFFSET[0x18EF5A] - 0x8000) + rawADC[0xFEF02574] x GAIN[0x18EF58] x 32 / 21850 ), internal scale 393.14 counts/kPa with 7862 = 0 kPa, i.e. kPa = (X-7862)/393.14. Raw ADC is ch31 (0xFEF02574); output lands in 0xFEF02622 / 0xFEF026A8 (IAP). Larger GAIN = steeper counts-per-ADC slope. For a replacement sensor with kPa = a x rawADC + b, scale GAIN by a/a_stock. Leave stock unless recalibrating the sensor.
+
+STOCK (5JCZSJ10): 33194 (raw 33194 / 0x81AA)."
+stock (5JCZSJ10 values),0x18EF5A,constant,Sensor Scaling :: IAP (MAP / Manifold Pressure) Sensor OFFSET,"Sensors, ECU & IDs","DECODED (v9.4, confidence HIGH): IAP (MAP / manifold absolute pressure) sensor zero OFFSET (intercept). Added in FUN_742E2 as (OFFSET[0x18EF5A] - 0x8000): fef02624 = clamp( base + (OFFSET - 0x8000) + rawADC[0xFEF02574] x gain[0x18EF58] x 32 / 21850 ). Stock 0x8000 = no net offset; raise/lower to shift the whole manifold-pressure reading. kPa = (X-7862)/393.14. Leave stock unless recalibrating the sensor.
+
+STOCK (5JCZSJ10): 32768 (raw 32768 / 0x8000)."
 stock (5JCZSJ10 values),0x18DA38,constant,Sensors / Ride Mode / Comms :: EEPROM Learned-Data Store value written to fef08466 #1,"Sensors, ECU & IDs","TRACED (v9.3, confidence HIGH): Written directly into RAM fef08466 (initial, fallback or target value). Writer of fef08466: FUN_60642 (expr).
 CODE FUN_60642: } DAT_ram_fef08466 = uStack_196
 

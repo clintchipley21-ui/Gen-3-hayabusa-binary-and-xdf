@@ -36709,9 +36709,10 @@ Confidence MEDIUM. @0x15437E - full notes: docs/xdf-notes.csv</description>
     <mask>0x01</mask>
   </XDFFLAG>
   <XDFCONSTANT uniqueid="0xB001" flags="0x0">
-    <title>Sensor :: IAP (manifold) Sensor GAIN</title>
-    <description>IAP sensor gain. MAP IAP reader: counts = 7862 + (OFFSET - 0x8000) + rawADC x GAIN x 32 / 21850 (21850 = code immediate at 0x74302), clamped 0..65535; internal scale 393.14 counts/kPa, 7862 = 0 kPa.
-@0x18EF58 - full notes: docs/xdf-notes.csv</description>
+    <title>Sensor Scaling :: IAP (MAP / Manifold Pressure) Sensor GAIN</title>
+    <description>IAP (intake-manifold absolute pressure = MAP) sensor GAIN. In the manifold-pressure value is built as fef02624 = clamp(base + (OFFSET[0x18EF5A] - 0x8000) + rawADC[0xFEF02574] x GAIN[0x18EF58] x 32 / 21850...
+STOCK (5JCZSJ30): 33194 (raw 33194 / 0x81AA).
+Confidence HIGH. @0x18EF58 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF58" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36725,9 +36726,10 @@ Confidence MEDIUM. @0x15437E - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB002" flags="0x0">
-    <title>Sensor :: IAP (manifold) Sensor OFFSET</title>
-    <description>IAP sensor zero offset (see GAIN). Stock 0x8000 + offset; 0x8000 = no offset.
-@0x18EF5A - full notes: docs/xdf-notes.csv</description>
+    <title>Sensor Scaling :: IAP (MAP / Manifold Pressure) Sensor OFFSET</title>
+    <description>IAP (MAP / manifold absolute pressure) sensor zero OFFSET (intercept). Added in MAP IAP reader as (OFFSET[0x18EF5A] - 0x8000): fef02624 = clamp(base + (OFFSET - 0x8000) + rawADC[0xFEF02574] x gain[0x18EF58] x 32 / 21850...
+STOCK (5JCZSJ30): 32768 (raw 32768 / 0x8000).
+Confidence HIGH. @0x18EF5A - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF5A" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36741,9 +36743,10 @@ Confidence MEDIUM. @0x15437E - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB003" flags="0x0">
-    <title>Sensor :: AP (baro) Sensor GAIN</title>
-    <description>Atmospheric pressure sensor gain. sensor/ECU helper: counts = OFFSET + ((rawADC x GAIN)/50 &lt;&lt; 5)/437. Every baro-indexed table assumes the stock scale - leave stock unless you change the sensor. Stock 0x81AA (33194).
-@0x18EF5E - full notes: docs/xdf-notes.csv</description>
+    <title>Sensor Scaling :: AP (Barometric Pressure) Sensor GAIN</title>
+    <description>AP (barometric / atmospheric) pressure-sensor GAIN. In sensor/ECU helper: fef025CA = clamp(OFFSET[0x18EF60] + ((rawADC[0xFEF02576] x GAIN[0x18EF5E]) / 50 &lt;&lt; 5) / 437). Counts-per-ADC slope for the baro sensor...
+STOCK (5JCZSJ30): 33194 (raw 33194 / 0x81AA).
+Confidence HIGH. @0x18EF5E - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF5E" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36757,9 +36760,10 @@ Confidence MEDIUM. @0x15437E - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xB004" flags="0x0">
-    <title>Sensor :: AP (baro) Sensor OFFSET</title>
-    <description>Atmospheric pressure sensor offset. Stock 0x1EB7 (7863).
-@0x18EF60 - full notes: docs/xdf-notes.csv</description>
+    <title>Sensor Scaling :: AP (Barometric Pressure) Sensor OFFSET</title>
+    <description>AP (barometric / atmospheric) pressure-sensor OFFSET (intercept). Added in sensor/ECU helper: fef025CA = clamp(OFFSET[0x18EF60] + ((rawADC[0xFEF02576] x gain[0x18EF5E]) / 50 &lt;&lt; 5) / 437).
+STOCK (5JCZSJ30): 7863 (raw 7863 / 0x1EB7).
+Confidence HIGH. @0x18EF60 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="8" />
     <CATEGORYMEM index="1" category="28" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18EF60" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />

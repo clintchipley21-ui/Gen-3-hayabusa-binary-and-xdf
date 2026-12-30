@@ -1215,11 +1215,11 @@ address,name,references_in_notes
 0x73B00,launch-control logic,4
 0x73B52,START/starter switch read,4
 0x73BA6,unidentified,1
-0x73FD2,sensor/ECU helper,4
+0x73FD2,sensor/ECU helper,5
 0x740A6,Sensor Scaling (MAP/baro) reader,9
 0x74218,Sensor Scaling (MAP/baro) reader,2
 0x74252,Sensor Scaling (MAP/baro) reader,2
-0x742E2,MAP IAP reader,3
+0x742E2,MAP IAP reader,4
 0x743C0,Sensor Scaling (MAP/baro) reader,1
 0x7446A,neutral/clutch-in flag,49
 0x745E0,SWITCH ETV Monitor / Level-2 Safet reader,2
