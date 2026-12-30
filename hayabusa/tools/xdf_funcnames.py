@@ -14,6 +14,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV = os.path.join(ROOT, 'docs', 'function-names.csv')
 TOKEN = re.compile(r'(?<![A-Za-z0-9_])FUN_([0-9A-Fa-f]+)(?![0-9A-Fa-f])')
+IDENT = re.compile(r'^[A-Za-z_]\w*$')   # plain C identifier - safe to substitute inside a code snippet
 
 
 def load(subst_only=False):
@@ -63,6 +64,13 @@ def rename(text, names=None):
             win = _norm(body[max(0, t.start() - 45):t.start()] + body[t.end():t.end() + 45])
             head = _norm(name.split()[0].strip('(/'))
             return '' if head and head in win else name
+        def sub_ram(t):
+            # Long FUN_ram_<addr> form appears inside verbatim code snippets. Substitute it only when the
+            # name is a plain C identifier (no spaces), so the snippet stays grammatical, e.g.
+            # "FUN_ram_00091a82(x,hi,lo)" -> "clamp_s32(x,hi,lo)". Role-phrase names stay raw here.
+            name = names.get(int(t.group(1), 16))
+            return name if (name and IDENT.match(name)) else t.group(0)
+        body = RAM_TOKEN.sub(sub_ram, body)
         return _clean(TOKEN.sub(sub, body))
 
     for tag in ('description', 'title'):
