@@ -82,6 +82,15 @@ def units_of(el):
             if uu is not None and uu.text: return uu.text.strip()
     return ''
 
+# scalar compare-variables (decompile-extracted: the RAM var each raw threshold is compared against)
+CMPCSV = os.path.join(BASE, 'docs', 'scalar-compare-vars.csv')
+cmpvar = {}
+if os.path.exists(CMPCSV):
+    with open(CMPCSV, newline='', encoding='utf-8') as f:
+        for row in csv.DictReader(f):
+            v = (row.get('compare_var') or '').strip(); nm = (row.get('compare_var_name') or '').strip()
+            cmpvar[(row.get('scalar_uid') or '').strip()] = ('%s (%s)' % (v, nm)) if nm else v
+
 tables, scalars, flags = [], [], []
 for el in root:
     if el.tag == 'XDFTABLE':
@@ -91,7 +100,8 @@ for el in root:
     elif el.tag == 'XDFCONSTANT':
         desc = clean(el.findtext('description')); cs = cats_of(el)
         scalars.append([clean(el.findtext('title')), cs[0] if cs else '', ' | '.join(cs),
-                        direct_addr(el), units_of(el), confidence(desc), resolve_funcs(desc), desc])
+                        direct_addr(el), units_of(el), confidence(desc), resolve_funcs(desc),
+                        cmpvar.get(el.get('uniqueid') or '', ''), desc])
     elif el.tag == 'XDFFLAG':
         desc = clean(el.findtext('description')); cs = cats_of(el)
         flags.append([clean(el.findtext('title')), cs[0] if cs else '', ' | '.join(cs),
@@ -274,8 +284,8 @@ ws = wb.create_sheet('Tables')
 style_sheet(ws, ['Title','Folder (home)','All Folders','Address','Size (cols x rows)','Units','Confidence','ECU routine(s) referenced','Description'],
     tables, [46,24,30,11,16,14,11,34,95], desc_col=9)
 ws = wb.create_sheet('Scalars (Constants)')
-style_sheet(ws, ['Title','Folder (home)','All Folders','Address','Units','Confidence','ECU routine(s) referenced','Description'],
-    scalars, [46,24,30,11,14,11,34,95], desc_col=8)
+style_sheet(ws, ['Title','Folder (home)','All Folders','Address','Units','Confidence','ECU routine(s) referenced','Compared against (RAM var)','Description'],
+    scalars, [46,24,30,11,14,11,30,26,95], desc_col=9)
 ws = wb.create_sheet('Flags')
 style_sheet(ws, ['Title','Folder (home)','All Folders','Address','Bit Mask','Confidence','ECU routine(s) referenced','Description'],
     flags, [46,24,30,11,11,11,34,95], desc_col=8)

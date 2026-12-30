@@ -1,0 +1,481 @@
+scalar_uid,scalar_addr,title,compare_var,compare_var_name,conversion
+0x20050,0x18268B,Accel Enrichment :: Event Hold Cycles,0xFEF010B7,,
+0x20025,0x1824FC,Adaptive Fuel Trim :: Learn Rate Set Switch Point,0xFEF011C0,,
+0x201E0,0x15447E,Anti-Lift Control :: FUN_29660 debounce/timer count #1,0xFEF00943,,
+0x201E9,0x154487,Anti-Lift Control :: FUN_2A0CA debounce/timer count #1,0xFEF0096E,,
+0x20084,0x18DBA4,Cooling Fan :: Fan OFF - Coolant Temp (main),0xFEF026BD,ECT,X*0.9375-30
+0x2007E,0x18DB9E,Cooling Fan :: Fan OFF - Coolant Temp (path C),0xFEF026BD,ECT,X*0.9375-30
+0x2007C,0x18DB9C,Cooling Fan :: Fan OFF - Coolant Temp (path D),0xFEF026BD,ECT,X*0.9375-30
+0x20082,0x18DBA2,Cooling Fan :: Fan OFF - Coolant Temp (stage 2),0xFEF026BD,ECT,X*0.9375-30
+0x20083,0x18DBA3,Cooling Fan :: Fan ON - Coolant Temp (main),0xFEF026BD,ECT,X*0.9375-30
+0x2007D,0x18DB9D,Cooling Fan :: Fan ON - Coolant Temp (path C),0xFEF026BD,ECT,X*0.9375-30
+0x2007B,0x18DB9B,Cooling Fan :: Fan ON - Coolant Temp (path D),0xFEF026BD,ECT,X*0.9375-30
+0x20081,0x18DBA1,Cooling Fan :: Fan ON - Coolant Temp (stage 2),0xFEF026BD,ECT,X*0.9375-30
+0x2007A,0x18DB9A,Cooling Fan :: Intake-Air Temp Flag OFF,0xFEF026C3,IAT,X*0.9375-30
+0x20079,0x18DB99,Cooling Fan :: Intake-Air Temp Flag ON,0xFEF026C3,IAT,X*0.9375-30
+0x2007F,0x18DB9F,Cooling Fan :: Main Request Delay (cycles),0xFEF01C8C,,
+0x20078,0x18DB95,Cooling Fan :: Path C Request Delay (cycles),0xFEF01C8A,,
+0x20080,0x18DBA0,Cooling Fan :: Stage-2 Request Delay (cycles),0xFEF01C8D,,
+0x2014F,0x154396,Cruise Control :: FUN_2D150 speed threshold #1,0xFEF02636,Wheel speed,X/128
+0x20150,0x154398,Cruise Control :: FUN_2D150 speed threshold #2,0xFEF02636,Wheel speed,X/128
+0x20171,0x1543DA,Cruise Control :: FUN_2E64C threshold vs fef025ee #3,0xFEF025EE,,
+0x20176,0x1543E4,Cruise Control :: FUN_2E7CC speed threshold #1,0xFEF009F2,Rear wheel speed (filtered),
+0x20177,0x1543E6,Cruise Control :: FUN_2E88A RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x20178,0x1543E8,Cruise Control :: FUN_2E88A debounce/timer count #2,0xFEF00A76,,
+0x2017F,0x1543F6,Cruise Control :: FUN_2E9AA debounce/timer count #2,0xFEF00A7A,,
+0x2017E,0x1543F4,Cruise Control :: FUN_2E9AA threshold vs fef009f6 #1,0xFEF009F6,,
+0x2018B,0x15440E,Cruise Control :: FUN_2EC1E debounce/timer count #1,0xFEF00A6E,,
+0x2018C,0x154410,Cruise Control :: FUN_2EC1E debounce/timer count #2,0xFEF00A6C,,
+0x20186,0x154404,Cruise Control :: FUN_2EF00 debounce/timer count #1,0xFEF00A80,,
+0x20243,0x15479E,DTC P0110 :: raw-ADC threshold #1,0xFEF02566,IAT raw,X
+0x20242,0x15479C,DTC P0112 :: raw-ADC threshold #1,0xFEF02566,IAT raw,X
+0x202FB,0x154912,DTC P0116 #3 :: debounce/timer count #1,0xFEF031E0,,
+0x20230,0x154778,DTC P0232 / P023F :: voltage voltage threshold #1,0xFEF025A2,Vbatt,X/51.2
+0x20231,0x15477A,DTC P0232 / P023F :: voltage voltage threshold #2,0xFEF025A2,Vbatt,X/51.2
+0x203CF,0x1826A4,Deceleration Fuel Cut :: FUN_4AB6A debounce/timer count #2,0xFEF01290,,
+0x20377,0x18259C,Deceleration Fuel Cut :: FUN_4AB6A throttle-rate threshold #1,0xFEF02604,Throttle opening rate,
+0x203CE,0x1826A2,Deceleration Fuel Cut :: FUN_4AD7A coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x20374,0x182506,Deceleration Fuel Cut :: FUN_4B24A throttle threshold #1,0xFEF02602,TP,X/364.08
+0x20373,0x182504,Deceleration Fuel Cut :: FUN_4B46E threshold vs fef012b8 #1,0xFEF012B8,,
+0x20232,0x15477C,Diagnostics - DTC Lamp Control :: FUN_3362A RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x20233,0x15477E,Diagnostics - DTC Lamp Control :: FUN_3362A throttle threshold #2,0xFEF025D2,Throttle/grip angle,
+0x20234,0x154780,Diagnostics - DTC Lamp Control :: FUN_3368A threshold vs fef00c6c #1,0xFEF00C6C,,
+0x20227,0x154766,Diagnostics - DTC Lamp Control :: FUN_337D6 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x20229,0x15476A,Diagnostics - DTC Lamp Control :: FUN_337D6 throttle threshold #2,0xFEF025D2,Throttle/grip angle,
+0x20228,0x154768,Diagnostics - DTC Lamp Control :: FUN_338D0 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x2022B,0x15476E,Diagnostics - DTC Lamp Control :: FUN_338D0 speed threshold #3,0xFEF02634,Wheel speed,X/128
+0x2022A,0x15476C,Diagnostics - DTC Lamp Control :: FUN_338D0 throttle threshold #2,0xFEF025D2,Throttle/grip angle,
+0x2032E,0x154977,Diagnostics - DTC Lamp Control :: FUN_33BA8 debounce/timer count #1,0xFEF00C7C,,
+0x2032B,0x154971,Diagnostics - DTC Lamp Control :: FUN_33DE4 debounce/timer count #1,0xFEF00C80,,
+0x20339,0x15498B,Diagnostics - DTC Lamp Control :: FUN_33FF6 debounce/timer count #1,0xFEF00C84,,
+0x20550,0x18C4F2,Diagnostics - DTC Lamp Control :: FUN_54890 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x2054F,0x18C4F0,Diagnostics - DTC Lamp Control :: FUN_548E4 pressure threshold #1,0xFEF025C0,AP,(X-7862)/393.14
+0x2056C,0x18C51B,Diagnostics - DTC Lamp Control :: FUN_549A4 intake-air-temp threshold #1,0xFEF026C3,IAT,X*0.9375-30
+0x2056D,0x18C51C,Diagnostics - DTC Lamp Control :: FUN_549A4 intake-air-temp threshold #2,0xFEF026C3,IAT,X*0.9375-30
+0x2056E,0x18C51D,Diagnostics - DTC Lamp Control :: FUN_549A4 intake-air-temp threshold #3,0xFEF026C5,Intake air temperature,
+0x2056F,0x18C51E,Diagnostics - DTC Lamp Control :: FUN_549A4 intake-air-temp threshold #4,0xFEF026C5,Intake air temperature,
+0x20568,0x18C517,Diagnostics - DTC Lamp Control :: FUN_54A34 coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x20569,0x18C518,Diagnostics - DTC Lamp Control :: FUN_54A34 coolant-temp threshold #2,0xFEF026BD,ECT,X*0.9375-30
+0x2056A,0x18C519,Diagnostics - DTC Lamp Control :: FUN_54AA2 coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x2056B,0x18C51A,Diagnostics - DTC Lamp Control :: FUN_54AA2 coolant-temp threshold #2,0xFEF026BD,ECT,X*0.9375-30
+0x20551,0x18C4F4,Diagnostics - DTC Lamp Control :: FUN_54B10 voltage threshold #1,0xFEF025A8,Supply voltage (filtered),
+0x20552,0x18C4F6,Diagnostics - DTC Lamp Control :: FUN_54B10 voltage threshold #2,0xFEF025A8,Supply voltage (filtered),
+0x20327,0x15496C,Diagnostics - Monitors :: FUN_30868 coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x20328,0x15496D,Diagnostics - Monitors :: FUN_30868 intake-air-temp threshold #2,0xFEF026C3,IAT,X*0.9375-30
+0x20308,0x15492C,Diagnostics - Monitors :: FUN_31052 debounce/timer count #1,0xFEF00B1A,,
+0x20309,0x15492E,Diagnostics - Monitors :: FUN_31052 threshold vs fef02a1a #2,0xFEF02A1A,,
+0x2030A,0x154930,Diagnostics - Monitors :: FUN_310A4 debounce/timer count #1,0xFEF00B1C,,
+0x2030B,0x154932,Diagnostics - Monitors :: FUN_310A4 threshold vs fef02a1a #2,0xFEF02A1A,,
+0x2030C,0x154934,Diagnostics - Monitors :: FUN_3111A debounce/timer count #1,0xFEF00B1E,,
+0x2030D,0x154936,Diagnostics - Monitors :: FUN_3111A threshold vs fef02606 #2,0xFEF02606,,
+0x2030E,0x154938,Diagnostics - Monitors :: FUN_3111A threshold vs fef02a1c #3,0xFEF02A1C,,
+0x2030F,0x15493A,Diagnostics - Monitors :: FUN_31182 debounce/timer count #1,0xFEF00B20,,
+0x20310,0x15493C,Diagnostics - Monitors :: FUN_31182 threshold vs fef02606 #2,0xFEF02606,,
+0x20311,0x15493E,Diagnostics - Monitors :: FUN_31182 threshold vs fef02a1c #3,0xFEF02A1C,,
+0x20314,0x154944,Diagnostics - Monitors :: FUN_312F2 debounce/timer count #1,0xFEF00B16,,
+0x20315,0x154946,Diagnostics - Monitors :: FUN_312F2 threshold vs fef00b18 #2,0xFEF00B18,,
+0x20238,0x154788,Diagnostics - Monitors :: FUN_32F64 threshold vs fef00c58 #1,0xFEF00C58,,
+0x20239,0x15478A,Diagnostics - Monitors :: FUN_32FF8 threshold vs fef00c5a #1,0xFEF00C5A,,
+0x2023A,0x15478C,Diagnostics - Monitors :: FUN_3308C debounce/timer count #1,0xFEF00C5C,,
+0x2023B,0x15478E,Diagnostics - Monitors :: FUN_3311E threshold vs fef00c5e #1,0xFEF00C5E,,
+0x20244,0x1547A0,Diagnostics - Monitors :: FUN_3324A threshold vs fef00c62 #1,0xFEF00C62,,
+0x20246,0x1547A4,Diagnostics - Monitors :: FUN_332D6 debounce/timer count #1,0xFEF00C66,,
+0x20245,0x1547A2,Diagnostics - Monitors :: FUN_33360 threshold vs fef00c64 #1,0xFEF00C64,,
+0x20247,0x1547A6,Diagnostics - Monitors :: FUN_333EC threshold vs fef00c68 #1,0xFEF00C68,,
+0x20337,0x154988,Diagnostics - Monitors :: FUN_334EC threshold vs fef0208f #2,0xFEF0208F,,
+0x20213,0x15473E,Diagnostics - Monitors :: FUN_38750 voltage voltage threshold #1,0xFEF025A6,Supply voltage,
+0x20214,0x154740,Diagnostics - Monitors :: FUN_38798 debounce/timer count #1,0xFEF00D02,,
+0x20335,0x154985,Diagnostics - Monitors :: FUN_38C64 threshold vs fef00d0a #1,0xFEF00D0A,,
+0x20287,0x15482A,Diagnostics - Monitors :: FUN_3A3A4 debounce/timer count #1,0xFEF00D3E,,
+0x20286,0x154828,Diagnostics - Monitors :: FUN_3A438 debounce/timer count #1,0xFEF00D40,,
+0x202BD,0x154896,Diagnostics - Monitors :: FUN_3E258 threshold vs fef00df4 #1,0xFEF00DF4,,
+0x202BE,0x154898,Diagnostics - Monitors :: FUN_3E2E2 threshold vs fef00df6 #1,0xFEF00DF6,,
+0x202BF,0x15489A,Diagnostics - Monitors :: FUN_3E36C debounce/timer count #1,0xFEF00DF8,,
+0x202C0,0x15489C,Diagnostics - Monitors :: FUN_3E3F4 threshold vs fef00dfa #1,0xFEF00DFA,,
+0x202C5,0x1548A6,Diagnostics - Monitors :: FUN_3E51A threshold vs fef00dfe #1,0xFEF00DFE,,
+0x202C6,0x1548A8,Diagnostics - Monitors :: FUN_3E5C8 debounce/timer count #1,0xFEF00E00,,
+0x202E3,0x1548E2,Diagnostics - Monitors :: FUN_3F624 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x202E6,0x1548E8,Diagnostics - Monitors :: FUN_3F624 speed threshold #3,0xFEF02636,Wheel speed,X/128
+0x202E5,0x1548E6,Diagnostics - Monitors :: FUN_3F624 throttle threshold #2,0xFEF025D2,Throttle/grip angle,
+0x20619,0x18DB1E,Diagnostics - Monitors :: FUN_40DB4 threshold vs fef01f64 #1,0xFEF01F64,,
+0x20306,0x154928,Diagnostics - Monitors :: FUN_4120E threshold vs fef00c00 #2,0xFEF00C00,,
+0x20305,0x154926,Diagnostics - Monitors :: FUN_4120E threshold vs fef00e88 #1,0xFEF00E88,,
+0x20370,0x18249C,Diagnostics - Monitors :: Fuel-Trim Monitor Limits threshold vs fef011da #9,0xFEF011DA,,
+0x20371,0x18249E,Diagnostics - Monitors :: Fuel-Trim Monitor Limits threshold vs fef011dc #10,0xFEF011DC,,
+0x2097B,0x1B942E,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #1,0xFEF0510E,Cycle counter,
+0x20984,0x1B9437,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #10,0xFEF0510E,Cycle counter,
+0x20985,0x1B9438,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #11,0xFEF0510E,Cycle counter,
+0x20986,0x1B9439,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #12,0xFEF0510E,Cycle counter,
+0x20987,0x1B943A,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #13,0xFEF0510E,Cycle counter,
+0x20988,0x1B943B,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #14,0xFEF0510E,Cycle counter,
+0x20989,0x1B943C,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #15,0xFEF0510E,Cycle counter,
+0x2098A,0x1B943D,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #16,0xFEF0510E,Cycle counter,
+0x2098B,0x1B943E,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #17,0xFEF0510E,Cycle counter,
+0x2098C,0x1B943F,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #18,0xFEF0510E,Cycle counter,
+0x2098D,0x1B9440,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #19,0xFEF0510E,Cycle counter,
+0x2097C,0x1B942F,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #2,0xFEF0510E,Cycle counter,
+0x2098E,0x1B9441,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #20,0xFEF0510E,Cycle counter,
+0x2098F,0x1B9442,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #21,0xFEF0510E,Cycle counter,
+0x20990,0x1B9443,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #22,0xFEF0510E,Cycle counter,
+0x20991,0x1B9444,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #23,0xFEF0510E,Cycle counter,
+0x20992,0x1B9445,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #24,0xFEF0510E,Cycle counter,
+0x20993,0x1B9446,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #25,0xFEF0510E,Cycle counter,
+0x20994,0x1B9447,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #26,0xFEF0510E,Cycle counter,
+0x20995,0x1B9448,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #27,0xFEF0510E,Cycle counter,
+0x20996,0x1B9449,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #28,0xFEF0510E,Cycle counter,
+0x2097D,0x1B9430,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #3,0xFEF0510E,Cycle counter,
+0x2097E,0x1B9431,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #4,0xFEF0510E,Cycle counter,
+0x2097F,0x1B9432,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #5,0xFEF0510E,Cycle counter,
+0x20980,0x1B9433,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #6,0xFEF0510E,Cycle counter,
+0x20981,0x1B9434,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #7,0xFEF0510E,Cycle counter,
+0x20982,0x1B9435,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #8,0xFEF0510E,Cycle counter,
+0x20983,0x1B9436,Diagnostics - OBD / Communication :: Diag Comms Frame Counter debounce/timer count #9,0xFEF0510E,Cycle counter,
+0x208BB,0x1B6F70,Diagnostics - OBD / Communication :: FUN_8B464 threshold vs fef0328c #1,0xFEF0328C,,
+0x208BA,0x1B6F6E,Diagnostics - OBD / Communication :: FUN_8BBA4 threshold vs fef03294 #1,0xFEF03294,,
+0x208E9,0x1B90A8,Diagnostics - OBD / Communication :: FUN_8D652 threshold vs fef05084 #1,0xFEF05084,,
+0x2097A,0x1B942D,Diagnostics - OBD / Communication :: FUN_8F3BA debounce/timer count #2,0xFEF0510C,,
+0x209B3,0x1B946A,Diagnostics - OBD / Communication :: FUN_95EDC RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x209B6,0x1B9470,Diagnostics - OBD / Communication :: FUN_95F08 intake-air-temp threshold #2,0xFEF026C3,IAT,X*0.9375-30
+0x209B1,0x1B9466,Diagnostics - OBD / Communication :: FUN_95F08 pressure threshold #1,0xFEF025C0,AP,(X-7862)/393.14
+0x209BE,0x1B9511,Diagnostics - OBD / Communication :: FUN_9951E debounce/timer count #1,0xFEF06DCA,,
+0x20559,0x18C504,Diagnostics - OBD / Communication :: FUN_ABBEA speed threshold #1,0xFEF02636,Wheel speed,X/128
+0x20549,0x18C4E4,ECU Info :: FUN_566AC throttle threshold #1,0xFEF025D2,Throttle/grip angle,
+0x203FF,0x18B634,ECU Settings :: FUN_19B90 RPM threshold #1,0xFEF0258C,RPM,X/2.56
+0x2055A,0x18C506,ECU Settings :: FUN_56768 voltage voltage threshold #1,0xFEF025A6,Supply voltage,
+0x2055D,0x18C50C,ECU Settings :: FUN_5698E threshold vs fef01c25 #3,0xFEF01C25,,
+0x20547,0x18C4E0,ECU Settings :: FUN_5ACB0 debounce/timer count #1,0xFEF01894,,
+0x20623,0x18DB32,ECU Settings :: FUN_5AF98 speed threshold #1,0xFEF02634,Wheel speed,X/128
+0x20624,0x18DB34,ECU Settings :: FUN_5AF98 speed threshold #2,0xFEF02634,Wheel speed,X/128
+0x2062E,0x18DB48,ECU Settings :: FUN_5AFF4 grip threshold #1,0xFEF025EC,APS,X/364.08
+0x206B5,0x18DBE4,ECU Settings :: FUN_5B028 threshold vs fef020c4 #1,0xFEF020C4,,
+0x206AA,0x18DBD9,ECU Settings :: FUN_5B83E debounce/timer count #1,0xFEF01C68,,
+0x20651,0x18DB6E,ECU Settings :: FUN_5B9B0 debounce/timer count #1,0xFEF01C78,,
+0x20652,0x18DB6F,ECU Settings :: FUN_5BA0A debounce/timer count #1,0xFEF01C79,,
+0x20653,0x18DB70,ECU Settings :: FUN_5BA5E debounce/timer count #1,0xFEF01C7A,,
+0x20654,0x18DB71,ECU Settings :: FUN_5BAA0 debounce/timer count #1,0xFEF01C7B,,
+0x205D2,0x18DA8C,ECU Settings :: FUN_5BB50 debounce/timer count #1,0xFEF01C74,,
+0x205D8,0x18DA9C,ECU Settings :: FUN_5BFF0 throttle threshold #1,0xFEF02602,TP,X/364.08
+0x205D9,0x18DA9E,ECU Settings :: FUN_5BFF0 throttle threshold #2,0xFEF02602,TP,X/364.08
+0x20663,0x18DB81,ECU Settings :: FUN_5C020 coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x20664,0x18DB82,ECU Settings :: FUN_5C020 coolant-temp threshold #2,0xFEF026BD,ECT,X*0.9375-30
+0x20665,0x18DB83,ECU Settings :: FUN_5C020 coolant-temp threshold #3,0xFEF026BD,ECT,X*0.9375-30
+0x20666,0x18DB84,ECU Settings :: FUN_5C020 coolant-temp threshold #4,0xFEF026BD,ECT,X*0.9375-30
+0x205DA,0x18DAA0,ECU Settings :: FUN_5C086 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x205DB,0x18DAA2,ECU Settings :: FUN_5C086 RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x205E4,0x18DAB4,ECU Settings :: FUN_5C1E2 throttle threshold #1,0xFEF02602,TP,X/364.08
+0x205E5,0x18DAB6,ECU Settings :: FUN_5C1E2 throttle threshold #2,0xFEF02602,TP,X/364.08
+0x2066A,0x18DB88,ECU Settings :: FUN_5C212 coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x2066B,0x18DB89,ECU Settings :: FUN_5C212 coolant-temp threshold #2,0xFEF026BD,ECT,X*0.9375-30
+0x2066C,0x18DB8A,ECU Settings :: FUN_5C212 coolant-temp threshold #3,0xFEF026BD,ECT,X*0.9375-30
+0x2066D,0x18DB8B,ECU Settings :: FUN_5C212 coolant-temp threshold #4,0xFEF026BD,ECT,X*0.9375-30
+0x205E6,0x18DAB8,ECU Settings :: FUN_5C278 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x205E7,0x18DABA,ECU Settings :: FUN_5C278 RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x205EC,0x18DAC4,ECU Settings :: FUN_5C33C vacuum vacuum threshold #1,0xFEF02628,Vacuum,(X-7862)/393.14
+0x205ED,0x18DAC6,ECU Settings :: FUN_5C33C vacuum vacuum threshold #2,0xFEF02628,Vacuum,(X-7862)/393.14
+0x20894,0x1B6F3C,ETV Monitor / Level-2 Safety :: FUN_7D0CC RPM threshold #1,0xFEF02592,RPM,X/2.56
+0x20896,0x1B6F40,ETV Monitor / Level-2 Safety :: FUN_7DE20 threshold vs fef02e48 #2,0xFEF02E48,,
+0x20895,0x1B6F3E,ETV Monitor / Level-2 Safety :: FUN_7DE20 threshold vs fef030a0 #1,0xFEF030A0,,
+0x20899,0x1B6F46,ETV Monitor / Level-2 Safety :: FUN_7E18A threshold vs fef02e4a #2,0xFEF02E4A,,
+0x20898,0x1B6F44,ETV Monitor / Level-2 Safety :: FUN_7E18A threshold vs fef030a0 #1,0xFEF030A0,,
+0x20890,0x1B6F34,ETV Monitor / Level-2 Safety :: FUN_7EC02 threshold vs fef030a0 #1,0xFEF030A0,,
+0x20891,0x1B6F36,ETV Monitor / Level-2 Safety :: FUN_7F14E RPM threshold #1,0xFEF02592,RPM,X/2.56
+0x20892,0x1B6F38,ETV Monitor / Level-2 Safety :: FUN_7F14E speed threshold #2,0xFEF02636,Wheel speed,X/128
+0x20873,0x1B6EFA,ETV Monitor / Level-2 Safety :: FUN_7F430 RPM threshold #2,0xFEF02592,RPM,X/2.56
+0x20872,0x1B6EF8,ETV Monitor / Level-2 Safety :: FUN_7F430 threshold vs fef030a0 #1,0xFEF030A0,,
+0x20874,0x1B6EFC,ETV Monitor / Level-2 Safety :: FUN_7F4C2 threshold vs fef030a0 #1,0xFEF030A0,,
+0x2087D,0x1B6F0E,ETV Monitor / Level-2 Safety :: FUN_7F5BE threshold vs fef025d4 #1,0xFEF025D4,,
+0x20883,0x1B6F1A,ETV Monitor / Level-2 Safety :: FUN_7F61C RPM threshold #2,0xFEF02592,RPM,X/2.56
+0x208AC,0x1B6F5D,ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031bf #1,0xFEF031BF,,
+0x208AD,0x1B6F5E,ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c0 #2,0xFEF031C0,,
+0x208AF,0x1B6F60,ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c1 #4,0xFEF031C1,,
+0x208B0,0x1B6F61,ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c2 #5,0xFEF031C2,,
+0x208AE,0x1B6F5F,ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c3 #3,0xFEF031C3,,
+0x208B1,0x1B6F62,ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c4 #6,0xFEF031C4,,
+0x208B2,0x1B6F63,ETV Monitor / Level-2 Safety :: FUN_83094 threshold vs fef031c5 #7,0xFEF031C5,,
+0x208C6,0x1B6F86,ETV Monitor / Level-2 Safety :: FUN_85C44 threshold vs fef031fa #1,0xFEF031FA,,
+0x208C7,0x1B6F88,ETV Monitor / Level-2 Safety :: FUN_85C44 threshold vs fef031fc #2,0xFEF031FC,,
+0x208C4,0x1B6F82,ETV Monitor / Level-2 Safety :: FUN_8600C threshold vs fef03204 #1,0xFEF03204,,
+0x208C5,0x1B6F84,ETV Monitor / Level-2 Safety :: FUN_8600C threshold vs fef03206 #2,0xFEF03206,,
+0x208BC,0x1B6F72,ETV Monitor / Level-2 Safety :: FUN_86A44 threshold vs fef03214 #1,0xFEF03214,,
+0x208C2,0x1B6F7E,ETV Monitor / Level-2 Safety :: FUN_87B58 threshold vs fef03240 #1,0xFEF03240,,
+0x208C3,0x1B6F80,ETV Monitor / Level-2 Safety :: FUN_87B58 threshold vs fef03242 #2,0xFEF03242,,
+0x208C0,0x1B6F7A,ETV Monitor / Level-2 Safety :: FUN_87F2A threshold vs fef0324a #1,0xFEF0324A,,
+0x208C1,0x1B6F7C,ETV Monitor / Level-2 Safety :: FUN_87F2A threshold vs fef0324c #2,0xFEF0324C,,
+0x208BD,0x1B6F74,ETV Monitor / Level-2 Safety :: FUN_8885E threshold vs fef0325c #1,0xFEF0325C,,
+0x208BF,0x1B6F78,ETV Monitor / Level-2 Safety :: FUN_899DE threshold vs fef0326c #1,0xFEF0326C,,
+0x208BE,0x1B6F76,ETV Monitor / Level-2 Safety :: FUN_89DE0 threshold vs fef03272 #1,0xFEF03272,,
+0x20675,0x18DB96,EVAP Purge :: FUN_5CA80 debounce/timer count #1,0xFEF01C8B,,
+0x205F5,0x18DAD6,EVAP Purge :: FUN_5CB9A RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x205F6,0x18DAD8,EVAP Purge :: FUN_5CB9A RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x205F3,0x18DAD2,EVAP Purge :: FUN_5CD5A threshold vs fef01c84 #1,0xFEF01C84,,
+0x205D6,0x18DA98,EVAP Purge :: FUN_5CF3A threshold vs fef01f54 #1,0xFEF01F54,,
+0x205D7,0x18DA9A,EVAP Purge :: FUN_5CF3A threshold vs fef01f54 #2,0xFEF01F54,,
+0x20658,0x18DB76,EVAP Purge :: FUN_5CF6E intake-air-temp threshold #1,0xFEF026C3,IAT,X*0.9375-30
+0x20659,0x18DB77,EVAP Purge :: FUN_5CF6E intake-air-temp threshold #2,0xFEF026C3,IAT,X*0.9375-30
+0x20147,0x154386,Engine Brake Control :: FUN_29024 grip threshold #1,0xFEF025EC,APS,X/364.08
+0x20148,0x154388,Engine Brake Control :: FUN_29024 speed threshold #2,0xFEF02634,Wheel speed,X/128
+0x2005E,0x1826AC,Fuel :: Air-Charge State Delay (cycles),0xFEF0121C,,
+0x203BF,0x18268E,Fuel :: FUN_4687C threshold vs fef010c8 #1,0xFEF010C8,,
+0x203B9,0x182683,Fuel :: FUN_46E26 coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x203BA,0x182684,Fuel :: FUN_46E26 coolant-temp threshold #2,0xFEF026BD,ECT,X*0.9375-30
+0x20055,0x182695,Fuel :: High-Load Condition - ECT OFF,0xFEF026BD,ECT,X*0.9375-30
+0x20056,0x182696,Fuel :: High-Load Condition - ECT ON,0xFEF026BD,ECT,X*0.9375-30
+0x2001E,0x1824DE,Fuel :: High-Load Condition - RPM Hold Cycles,0xFEF0125E,,
+0x20071,0x182703,Fuel :: Neutral/Clutch Maps - Entry Delay (cycles),0xFEF01010,,
+0x20073,0x182705,Fuel :: Per-Gear Enrichment - Neutral Hold Count,0xFEF00FF7,,
+0x20019,0x1824D4,Fuel :: Throttle Flag fef01212 - OFF Threshold,0xFEF02602,TP,X/364.08
+0x2001A,0x1824D6,Fuel :: Throttle Flag fef01212 - ON Threshold,0xFEF02602,TP,X/364.08
+0x20061,0x1826E7,Fuel :: Warm-Engine ECT Threshold,0xFEF026BD,ECT,X*0.9375-30
+0xC009,0x1824C6,Fuel Blend - Tip-In Rate Gate (forces TPS maps),0xFEF02604,Throttle opening rate,
+0x20092,0x18F08A,Gear Calc (RPM/Speed Ratio) :: 1st - Ratio Max,0xFEF02646,,
+0x20091,0x18F088,Gear Calc (RPM/Speed Ratio) :: 1st - Ratio Min,0xFEF02646,,
+0x20094,0x18F08E,Gear Calc (RPM/Speed Ratio) :: 2nd - Ratio Max,0xFEF02646,,
+0x20093,0x18F08C,Gear Calc (RPM/Speed Ratio) :: 2nd - Ratio Min,0xFEF02646,,
+0x20096,0x18F092,Gear Calc (RPM/Speed Ratio) :: 3rd - Ratio Max,0xFEF02646,,
+0x20095,0x18F090,Gear Calc (RPM/Speed Ratio) :: 3rd - Ratio Min,0xFEF02646,,
+0x20098,0x18F096,Gear Calc (RPM/Speed Ratio) :: 4th - Ratio Max,0xFEF02646,,
+0x20097,0x18F094,Gear Calc (RPM/Speed Ratio) :: 4th - Ratio Min,0xFEF02646,,
+0x2009A,0x18F09A,Gear Calc (RPM/Speed Ratio) :: 5th - Ratio Max,0xFEF02646,,
+0x20099,0x18F098,Gear Calc (RPM/Speed Ratio) :: 5th - Ratio Min,0xFEF02646,,
+0x2009C,0x18F09E,Gear Calc (RPM/Speed Ratio) :: 6th - Ratio Max,0xFEF02646,,
+0x2009B,0x18F09C,Gear Calc (RPM/Speed Ratio) :: 6th - Ratio Min,0xFEF02646,,
+0x20005,0x154282,Gear Position Sensor :: Shift-Transition Window 1 High,0xFEF025CE,Gear-position sensor,
+0x20004,0x154280,Gear Position Sensor :: Shift-Transition Window 1 Low,0xFEF025CE,Gear-position sensor,
+0x20007,0x154286,Gear Position Sensor :: Shift-Transition Window 2 High,0xFEF025CE,Gear-position sensor,
+0x20006,0x154284,Gear Position Sensor :: Shift-Transition Window 2 Low,0xFEF025CE,Gear-position sensor,
+0x202A6,0x154868,HO2 / Closed Loop :: FUN_3BB20 threshold vs fef00daa #1,0xFEF00DAA,,
+0x202DA,0x1548D0,HO2 / Closed Loop :: FUN_3F1DC debounce/timer count #1,0xFEF00E1C,,
+0x202E2,0x1548E0,HO2 / Closed Loop :: FUN_3F510 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x202E9,0x1548EE,HO2 / Closed Loop :: FUN_3F510 threshold vs fef02688 #3,0xFEF02688,,
+0x202E4,0x1548E4,HO2 / Closed Loop :: FUN_3F510 throttle threshold #2,0xFEF025D2,Throttle/grip angle,
+0x202FA,0x154910,HO2 / Closed Loop :: FUN_402A4 threshold vs fef00c0e #1,0xFEF00C0E,,
+0x202FD,0x154916,HO2 / Closed Loop :: FUN_403B6 threshold vs fef00c0e #1,0xFEF00C0E,,
+0x20383,0x1825C4,HO2 / Closed Loop :: FUN_42B84 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x20384,0x1825C6,HO2 / Closed Loop :: FUN_42B84 RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x20385,0x1825C8,HO2 / Closed Loop :: FUN_42BC6 threshold vs fef0261c #1,0xFEF0261C,,
+0x20386,0x1825CA,HO2 / Closed Loop :: FUN_42BC6 threshold vs fef0261c #2,0xFEF0261C,,
+0x203F2,0x18270B,HO2 / Closed Loop :: FUN_44DF2 threshold vs fef00fef #1,0xFEF00FEF,,
+0x20877,0x1B6F02,HO2 / Closed Loop :: FUN_7F8D4 threshold vs fef030fe #1,0xFEF030FE,,
+0x20878,0x1B6F04,HO2 / Closed Loop :: FUN_7F8D4 threshold vs fef030fe #2,0xFEF030FE,,
+0x20879,0x1B6F06,HO2 / Closed Loop :: FUN_7F8D4 threshold vs fef030fe #3,0xFEF030FE,,
+0x2087A,0x1B6F08,HO2 / Closed Loop :: FUN_7F8D4 threshold vs fef030fe #4,0xFEF030FE,,
+0x2087E,0x1B6F10,HO2 / Closed Loop :: FUN_7F916 debounce/timer count #1,0xFEF03128,,
+0x2087F,0x1B6F12,HO2 / Closed Loop :: FUN_7F916 threshold vs fef011d8 #2,0xFEF011D8,,
+0x2087B,0x1B6F0A,HO2 / Closed Loop :: FUN_7F964 threshold vs fef030fc #1,0xFEF030FC,,
+0x208A0,0x1B6F50,HO2 / Closed Loop :: FUN_7FA26 coolant-temp threshold #1,0xFEF026BE,Coolant temperature,
+0x208A2,0x1B6F52,HO2 / Closed Loop :: FUN_7FA5A coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x208A3,0x1B6F53,HO2 / Closed Loop :: FUN_7FA8E coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x2088A,0x1B6F28,HO2 / Closed Loop :: FUN_7FB38 threshold vs fef02ed2 #1,0xFEF02ED2,,
+0x2088B,0x1B6F2A,HO2 / Closed Loop :: FUN_7FB74 threshold vs fef02ed4 #1,0xFEF02ED4,,
+0x2038A,0x1825D2,HO2 / Closed Loop :: High-Speed Gate | OFF above,0xFEF02636,Wheel speed,X/128
+0x20389,0x1825D0,HO2 / Closed Loop :: High-Speed Gate | ON below,0xFEF02636,Wheel speed,X/128
+0x20387,0x1825CC,HO2 / Closed Loop :: Low-Speed Gate | OFF below,0xFEF02636,Wheel speed,X/128
+0x20388,0x1825CE,HO2 / Closed Loop :: Low-Speed Gate | ON above,0xFEF02636,Wheel speed,X/128
+0x2019C,0x154430,IMU / Wheel Speed :: FUN_2FE16 debounce/timer count #2,0xFEF00AE2,,
+0x20648,0x18DB65,IMU / Wheel Speed :: FUN_5E47C debounce/timer count #2,0xFEF02195,,
+0x205C4,0x18DA70,IMU / Wheel Speed :: FUN_5E47C throttle-rate threshold #1,0xFEF02604,Throttle opening rate,
+0x20649,0x18DB66,IMU / Wheel Speed :: FUN_5E4E8 debounce/timer count #2,0xFEF02194,,
+0x205C5,0x18DA72,IMU / Wheel Speed :: FUN_5E4E8 throttle-rate threshold #1,0xFEF02604,Throttle opening rate,
+0x205BD,0x18DA62,IMU / Wheel Speed :: FUN_5E5C4 threshold vs fef0264a #1,0xFEF0264A,,
+0x205BE,0x18DA64,IMU / Wheel Speed :: FUN_5E5C4 threshold vs fef0264a #2,0xFEF0264A,,
+0x205B9,0x18DA5A,IMU / Wheel Speed :: FUN_5E7FE speed threshold #1,0xFEF02636,Wheel speed,X/128
+0x2063C,0x18DB59,IMU / Wheel Speed :: FUN_5E85C coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x2063D,0x18DB5A,IMU / Wheel Speed :: FUN_5E85C coolant-temp threshold #2,0xFEF026BD,ECT,X*0.9375-30
+0x205BA,0x18DA5C,IMU / Wheel Speed :: FUN_5EA12 speed threshold #1,0xFEF02636,Wheel speed,X/128
+0x205BB,0x18DA5E,IMU / Wheel Speed :: FUN_5EA12 speed threshold #2,0xFEF02636,Wheel speed,X/128
+0x205BC,0x18DA60,IMU / Wheel Speed :: FUN_5EA12 speed threshold #3,0xFEF02636,Wheel speed,X/128
+0x2063E,0x18DB5B,IMU / Wheel Speed :: FUN_5EB58 debounce/timer count #1,0xFEF02190,,
+0x2063F,0x18DB5C,IMU / Wheel Speed :: FUN_5EB58 threshold vs fef02191 #2,0xFEF02191,,
+0x20634,0x18DB51,IMU / Wheel Speed :: FUN_5EC9C raw-ADC threshold #1,0xFEF026BC,ADC ch2A raw,
+0x20635,0x18DB52,IMU / Wheel Speed :: FUN_5EC9C raw-ADC threshold #2,0xFEF026BC,ADC ch2A raw,
+0x206DA,0x18EF82,IMU / Wheel Speed :: FUN_75570 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x20594,0x18DA10,IMU / Wheel Speed :: Wheel-Speed Processing RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x20595,0x18DA12,IMU / Wheel Speed :: Wheel-Speed Processing RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x20596,0x18DA14,IMU / Wheel Speed :: Wheel-Speed Processing RPM threshold #3,0xFEF0258E,RPM,X/2.56
+0x20597,0x18DA16,IMU / Wheel Speed :: Wheel-Speed Processing RPM threshold #4,0xFEF0258E,RPM,X/2.56
+0x203EE,0x182707,Idle Control :: FUN_4C224 coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x203EF,0x182708,Idle Control :: FUN_4C224 coolant-temp threshold #2,0xFEF026BD,ECT,X*0.9375-30
+0x2039E,0x182646,Idle Control :: FUN_4C266 debounce/timer count #3,0xFEF0133E,,
+0x2039C,0x182642,Idle Control :: FUN_4C266 threshold vs fef011f4 #1,0xFEF011F4,,
+0x2039D,0x182644,Idle Control :: FUN_4C266 threshold vs fef0133c #2,0xFEF0133C,,
+0x2053D,0x18C4D5,Idle Control :: FUN_52B5E debounce/timer count #2,0xFEF01698,,
+0x20505,0x18C47A,Idle Control :: FUN_52EE4 grip threshold #1,0xFEF025EC,APS,X/364.08
+0x20506,0x18C47C,Idle Control :: FUN_52EE4 grip threshold #2,0xFEF025EC,APS,X/364.08
+0x20528,0x18C4C0,Idle Control :: FUN_5307C threshold vs fef016a8 #1,0xFEF016A8,,
+0x20510,0x18C490,Idle Control :: FUN_53264 threshold vs fef01e90 #2,0xFEF01E90,,
+0x20511,0x18C492,Idle Control :: FUN_53264 threshold vs fef01e90 #3,0xFEF01E90,,
+0x2052C,0x18C4C4,Idle Control :: FUN_5384A coolant-temp threshold #2,0xFEF016C5,,
+0x2052B,0x18C4C3,Idle Control :: FUN_5384A threshold vs fef016c6 #1,0xFEF016C6,,
+0x2052D,0x18C4C5,Idle Control :: FUN_53C2E debounce/timer count #3,0xFEF016C8,,
+0x2051B,0x18C4A6,Idle Control :: FUN_53F00 debounce/timer count #2,0xFEF016D2,,
+0x2051A,0x18C4A4,Idle Control :: FUN_53F00 speed threshold #1,0xFEF0263A,Front wheel speed,
+0x2051C,0x18C4A8,Idle Control :: FUN_53F5A threshold vs fef025ee #1,0xFEF025EE,,
+0x2051D,0x18C4AA,Idle Control :: FUN_541AC threshold vs fef025f0 #1,0xFEF025F0,,
+0x20520,0x18C4B0,Idle Control :: Idle Ignition Control Parameter debounce/timer count #13,0xFEF016CE,,
+0x20521,0x18C4B2,Idle Control :: Idle Ignition Control Parameter debounce/timer count #14,0xFEF016D0,,
+0x2051E,0x18C4AC,Idle Control :: Idle Ignition Control Parameter threshold vs fef02598 #11,0xFEF02598,,
+0x2051F,0x18C4AE,Idle Control :: Idle Ignition Control Parameter threshold vs fef02598 #12,0xFEF02598,,
+0x204E8,0x18B7B0,Ignition :: FUN_4F058 debounce/timer count #1,0xFEF014DF,,
+0x204F0,0x18B7B8,Ignition :: FUN_4F058 debounce/timer count #3,0xFEF014E0,,
+0x2047F,0x18B73E,Ignition :: FUN_4FDBE coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x20482,0x18B741,Ignition :: FUN_4FEF4 debounce/timer count #1,0xFEF015AE,,
+0x20483,0x18B742,Ignition :: FUN_4FEF4 debounce/timer count #2,0xFEF015AF,,
+0x20485,0x18B744,Ignition :: FUN_4FFEC threshold vs fef015b1 #1,0xFEF015B1,,
+0x204B9,0x18B781,Ignition :: FUN_50306 threshold vs fef015d4 #1,0xFEF015D4,,
+0x204B0,0x18B76F,Ignition :: FUN_51104 coolant-temp threshold #1,0xFEF026BD,ECT,X*0.9375-30
+0x204B1,0x18B770,Ignition :: FUN_51104 coolant-temp threshold #2,0xFEF026BD,ECT,X*0.9375-30
+0x2048C,0x18B74B,Ignition :: FUN_51F14 debounce/timer count #1,0xFEF01680,,
+0x2048A,0x18B749,Ignition :: FUN_51F8C debounce/timer count #1,0xFEF01685,,
+0x20487,0x18B746,Ignition :: FUN_520E0 debounce/timer count #1,0xFEF01681,,
+0x20494,0x18B753,Ignition :: FUN_52218 debounce/timer count #1,0xFEF01684,,
+0x2042A,0x18B69C,Ignition :: IAT Timing Correction Gate RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x2042B,0x18B69E,Ignition :: IAT Timing Correction Gate RPM threshold #3,0xFEF0258E,RPM,X/2.56
+0x204E3,0x18B7AB,Ignition :: IAT Timing Correction Gate coolant-temp threshold #5,0xFEF026BD,ECT,X*0.9375-30
+0x20429,0x18B69A,Ignition :: IAT Timing Correction Gate throttle threshold #1,0xFEF02600,Throttle valve position,
+0x2042C,0x18B6A0,Ignition :: IAT Timing Correction Gate vacuum vacuum threshold #4,0xFEF02628,Vacuum,(X-7862)/393.14
+0x2042E,0x18B6A4,Ignition :: Ignition Aux State Logic RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x20437,0x18B6B6,Ignition :: Ignition Aux State Logic debounce/timer count #11,0xFEF014D0,,
+0x20438,0x18B6B8,Ignition :: Ignition Aux State Logic debounce/timer count #12,0xFEF014B6,,
+0x2043A,0x18B6BC,Ignition :: Ignition Aux State Logic debounce/timer count #14,0xFEF014D2,,
+0x2042F,0x18B6A6,Ignition :: Ignition Aux State Logic debounce/timer count #3,0xFEF014CA,,
+0x20431,0x18B6AA,Ignition :: Ignition Aux State Logic debounce/timer count #5,0xFEF014CC,,
+0x20432,0x18B6AC,Ignition :: Ignition Aux State Logic debounce/timer count #6,0xFEF014B8,,
+0x20435,0x18B6B2,Ignition :: Ignition Aux State Logic debounce/timer count #9,0xFEF014CE,,
+0x2042D,0x18B6A2,Ignition :: Ignition Aux State Logic speed threshold #1,0xFEF02636,Wheel speed,X/128
+0x20436,0x18B6B4,Ignition :: Ignition Aux State Logic threshold vs fef014c0 #10,0xFEF014C0,,
+0x20430,0x18B6A8,Ignition :: Ignition Aux State Logic threshold vs fef014c0 #4,0xFEF014C0,,
+0x20439,0x18B6BA,Ignition :: Ignition Aux State Logic threshold vs fef014c4 #13,0xFEF014C4,,
+0x20433,0x18B6AE,Ignition :: Ignition Aux State Logic threshold vs fef014c4 #7,0xFEF014C4,,
+0x20434,0x18B6B0,Ignition :: Ignition Aux State Logic threshold vs fef014c4 #8,0xFEF014C4,,
+0x203FD,0x18B630,Ignition :: Ignition RPM Window Flag RPM threshold #1,0xFEF0258C,RPM,X/2.56
+0x20417,0x18B664,Ignition :: Retard Request Logic RPM threshold #12,0xFEF02592,RPM,X/2.56
+0x20418,0x18B666,Ignition :: Retard Request Logic RPM threshold #13,0xFEF02592,RPM,X/2.56
+0x2040C,0x18B64E,Ignition :: Retard Request Logic threshold vs fef01666 #6,0xFEF01666,,
+0x20419,0x18B668,Ignition :: Retard Request Logic throttle threshold #14,0xFEF025D2,Throttle/grip angle,
+0x2041A,0x18B66A,Ignition :: Retard Request Logic throttle threshold #15,0xFEF025D2,Throttle/grip angle,
+0x2040E,0x18B652,Ignition :: Retard Request Logic throttle threshold #8,0xFEF025FE,TP,X/364.08
+0x203FE,0x18B632,Ignition :: Retard Request Logic throttle-rate threshold #1,0xFEF02604,Throttle opening rate,
+0x20411,0x18B658,Ignition :: Ride-Mode A Timing Thresholds threshold vs fef0166a #2,0xFEF0166A,,
+0x20428,0x18B696,Ignition :: Ride-Mode Timing Variant threshold vs fef015c4 #10,0xFEF015C4,,
+0x2041F,0x18B680,Ignition :: Ride-Mode Timing Variant throttle threshold #1,0xFEF015BE,,
+0x20405,0x18B640,Ignition :: Transient One-Shot Timing Correction throttle threshold #3,0xFEF02600,Throttle valve position,
+0x20406,0x18B642,Ignition :: Transient One-Shot Timing Correction throttle threshold #4,0xFEF02600,Throttle valve position,
+0x20403,0x18B63C,Ignition :: Transient One-Shot Timing Correction throttle-rate threshold #1,0xFEF02604,Throttle opening rate,
+0x20404,0x18B63E,Ignition :: Transient One-Shot Timing Correction throttle-rate threshold #2,0xFEF02604,Throttle opening rate,
+0x20407,0x18B644,Ignition :: Transient One-Shot Timing Correction throttle-rate threshold #5,0xFEF02604,Throttle opening rate,
+0x20688,0x18DBB5,Injectors :: FUN_45260 debounce/timer count #1,0xFEF00FFC,,
+0x20140,0x15435A,Launch Control :: FUN_289C4 speed threshold #1,0xFEF0263C,Rear wheel speed,
+0x20142,0x154360,Launch Control :: FUN_28A42 threshold vs fef02596 #2,0xFEF02596,,
+0x20141,0x15435E,Launch Control :: FUN_28A42 throttle threshold #1,0xFEF025FE,TP,X/364.08
+0x201EB,0x15448B,Launch Control :: FUN_28BC6 threshold vs fef00722 #1,0xFEF00722,,
+0x20108,0x15427C,Launch Control :: FUN_2BDBA throttle threshold #1,0xFEF025D2,Throttle/grip angle,
+0x20109,0x15427E,Launch Control :: FUN_2BDBA throttle threshold #2,0xFEF025D2,Throttle/grip angle,
+0x201A5,0x154441,Launch Control :: FUN_2BE96 debounce/timer count #1,0xFEF009C4,,
+0x9840,0x15435C,Launch Control | Release detect grip angle,0xFEF025EC,APS,X/364.08
+0x983F,0x154358,Launch Control | Release detect wheel-speed,0xFEF0263A,Front wheel speed,
+0x201AF,0x15444D,Limiters :: FUN_2C01A debounce/timer count #1,0xFEF009C8,,
+0x20400,0x18B636,Limiters :: FUN_50C92 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x20401,0x18B638,Limiters :: FUN_50C92 RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x20402,0x18B63A,Limiters :: FUN_50C92 debounce/timer count #3,0xFEF01642,,
+0x20412,0x18B65A,Limiters :: FUN_50DD4 RPM threshold #1,0xFEF0258C,RPM,X/2.56
+0x201A6,0x154442,Limiters :: Gear-Position Voltage Window Check debounce/timer count #1,0xFEF00A2A,,
+0x2010A,0x154298,Limiters :: Limiter Wheel-Speed / Grip Conditions speed threshold #1,0xFEF0263A,Front wheel speed,
+0x201A9,0x154445,Limiters :: Limiter Wheel-Speed / Grip Conditions threshold vs fef00a2d #4,0xFEF00A2D,,
+0x2072C,0x18F042,Other ETV Maps :: IMU Signal Parameter debounce/timer count #1,0xFEF0292A,,
+0x2072F,0x18F048,Other ETV Maps :: IMU Signal Parameter threshold vs fef025e8 #3,0xFEF025E8,,
+0x20730,0x18F04A,Other ETV Maps :: IMU Signal Parameter threshold vs fef025ea #4,0xFEF025EA,,
+0x2074C,0x18F082,Pitch Control :: FUN_28508 speed threshold #1,0xFEF02634,Wheel speed,X/128
+0x2012F,0x154336,Pitch Control :: FUN_2934E slip-error threshold #1,0xFEF01562,Grip%,X/5
+0x20101,0x15426E,Pitch Control :: Pitch/Limiter RPM Gate RPM threshold #1,0xFEF0258C,RPM,X/2.56
+0x20103,0x154272,Pitch Control :: Pitch/Limiter RPM Gate RPM threshold #3,0xFEF0258C,RPM,X/2.56
+0x2011A,0x15430C,Quickshifter :: FUN_2A6E8 threshold vs fef00990 #2,0xFEF00992,,
+0x20611,0x18DB0E,Ride Mode Presets :: FUN_6A82A threshold vs fef02202 #1,0xFEF02202,,
+0x2061D,0x18DB26,Ride Mode Presets :: FUN_6AF48 RPM threshold #1,0xFEF0258C,RPM,X/2.56
+0x206A1,0x18DBCF,Ride Mode Presets :: FUN_6B092 threshold vs fef0220e #1,0xFEF0220E,,
+0x2061A,0x18DB20,Ride Mode Presets :: FUN_6B8AE voltage voltage threshold #2,0xFEF025A0,Vbatt,X/51.2
+0x12F8,0x18B678,Ride-Mode Variant :: TP Threshold A,0xFEF025D2,Throttle/grip angle,
+0x12F9,0x18B67C,Ride-Mode Variant :: TP Threshold B,0xFEF025D2,Throttle/grip angle,
+0x12FA,0x18B67E,Ride-Mode Variant :: TP Threshold C,0xFEF025D2,Throttle/grip angle,
+0x12FB,0x18B692,Ride-Mode Variant :: Timer A,0xFEF015C0,,
+0x12FC,0x18B694,Ride-Mode Variant :: Timer B,0xFEF015C2,,
+0x12FD,0x18B698,Ride-Mode Variant :: Timer C,0xFEF015C6,,
+0x20183,0x1543FE,Rider Aids (Cruise/IMU) :: FUN_2EA34 debounce/timer count #2,0xFEF00A7E,,
+0x20182,0x1543FC,Rider Aids (Cruise/IMU) :: FUN_2EA34 threshold vs fef009e6 #1,0xFEF009E6,,
+0x20329,0x15496E,SWITCH Diagnostics - Monitors :: FUN_30B0C threshold vs fef0208f #1,0xFEF0208F,,
+0x2074F,0x18F0A2,Sensor Scaling (MAP/baro) :: FUN_75038 voltage voltage threshold #1,0xFEF025A6,Supply voltage,
+0x2075D,0x18F0C2,Sensor Scaling (MAP/baro) :: FUN_7604C debounce/timer count #1,0xFEF02777,,
+0x20714,0x18EFFA,Sensor Scaling (MAP/baro) :: FUN_78862 debounce/timer count #5,0xFEF02894,,
+0x20710,0x18EFF2,Sensor Scaling (MAP/baro) :: FUN_78862 threshold vs fef0265c #1,0xFEF0265C,,
+0x20712,0x18EFF6,Sensor Scaling (MAP/baro) :: FUN_78862 threshold vs fef0265e #3,0xFEF0265E,,
+0x20719,0x18F004,Sensor Scaling (MAP/baro) :: FUN_7891E debounce/timer count #5,0xFEF02896,,
+0x20715,0x18EFFC,Sensor Scaling (MAP/baro) :: FUN_7891E threshold vs fef0265c #1,0xFEF0265C,,
+0x20717,0x18F000,Sensor Scaling (MAP/baro) :: FUN_7891E threshold vs fef0265e #3,0xFEF0265E,,
+0x2058C,0x18DA00,Sensors / Ride Mode / Comms :: FUN_69F02 threshold vs fef021ca #1,0xFEF021CA,,
+0x2061E,0x18DB28,Sensors / Ride Mode / Comms :: FUN_6C5DA RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x206A6,0x18DBD4,Sensors / Ride Mode / Comms :: FUN_6C5DA debounce/timer count #3,0xFEF02270,,
+0x20735,0x18F054,Sensors / Ride Mode / Comms :: FUN_6DD00 Wheel Speed Limit,0xFEF02634,Wheel speed,X/128
+0x20736,0x18F056,Sensors / Ride Mode / Comms :: FUN_6DD00 grip threshold #2,0xFEF025EC,APS,X/364.08
+0x20737,0x18F058,Sensors / Ride Mode / Comms :: FUN_6DD46 Wheel Speed Limit,0xFEF02634,Wheel speed,X/128
+0x20738,0x18F05A,Sensors / Ride Mode / Comms :: FUN_6DD46 grip threshold #2,0xFEF025EC,APS,X/364.08
+0x20739,0x18F05C,Sensors / Ride Mode / Comms :: FUN_6DD8C Wheel Speed Limit,0xFEF02634,Wheel speed,X/128
+0x2073A,0x18F05E,Sensors / Ride Mode / Comms :: FUN_6DD8C grip threshold #2,0xFEF025EC,APS,X/364.08
+0x2073B,0x18F060,Sensors / Ride Mode / Comms :: FUN_6DDD2 Wheel Speed Limit,0xFEF02634,Wheel speed,X/128
+0x2073C,0x18F062,Sensors / Ride Mode / Comms :: FUN_6DDD2 grip threshold #2,0xFEF025EC,APS,X/364.08
+0x2073D,0x18F064,Sensors / Ride Mode / Comms :: FUN_6DE18 Wheel Speed Limit,0xFEF02634,Wheel speed,X/128
+0x2073E,0x18F066,Sensors / Ride Mode / Comms :: FUN_6DE18 grip threshold #2,0xFEF025EC,APS,X/364.08
+0x2073F,0x18F068,Sensors / Ride Mode / Comms :: FUN_6DE5E Wheel Speed Limit,0xFEF02634,Wheel speed,X/128
+0x20740,0x18F06A,Sensors / Ride Mode / Comms :: FUN_6DE5E grip threshold #2,0xFEF025EC,APS,X/364.08
+0x20744,0x18F072,Sensors / Ride Mode / Comms :: FUN_6DEA4 Wheel Speed Limit,0xFEF02634,Wheel speed,X/128
+0x20745,0x18F074,Sensors / Ride Mode / Comms :: FUN_6DEA4 grip threshold #2,0xFEF025EC,APS,X/364.08
+0x207A8,0x18F111,Sensors / Ride Mode / Comms :: FUN_6E1E0 debounce/timer count #2,0xFEF02285,,
+0x207A7,0x18F110,Sensors / Ride Mode / Comms :: FUN_6E1E0 threshold vs fef026d2 #1,0xFEF026D2,Power mode (active),
+0x207AA,0x18F113,Sensors / Ride Mode / Comms :: FUN_6E3BA debounce/timer count #2,0xFEF02286,,
+0x207A9,0x18F112,Sensors / Ride Mode / Comms :: FUN_6E3BA threshold vs fef026d4 #1,0xFEF026D4,TC level,
+0x207AC,0x18F115,Sensors / Ride Mode / Comms :: FUN_6E5B4 debounce/timer count #2,0xFEF02287,,
+0x207AB,0x18F114,Sensors / Ride Mode / Comms :: FUN_6E5B4 threshold vs fef026d5 #1,0xFEF026D5,Ride-mode field 3,
+0x207AE,0x18F117,Sensors / Ride Mode / Comms :: FUN_6E7AE debounce/timer count #2,0xFEF02288,,
+0x207AD,0x18F116,Sensors / Ride Mode / Comms :: FUN_6E7AE threshold vs fef026d6 #1,0xFEF026D6,Engine-brake level,
+0x207B0,0x18F119,Sensors / Ride Mode / Comms :: FUN_6E9A8 debounce/timer count #2,0xFEF02289,,
+0x207AF,0x18F118,Sensors / Ride Mode / Comms :: FUN_6E9A8 threshold vs fef026d7 #1,0xFEF026D7,Anti-lift level,
+0x207B2,0x18F11B,Sensors / Ride Mode / Comms :: FUN_6EBA2 debounce/timer count #2,0xFEF0228A,,
+0x207B1,0x18F11A,Sensors / Ride Mode / Comms :: FUN_6EBA2 threshold vs fef026d8 #1,0xFEF026D8,Quickshift mode,
+0x207B9,0x18F137,Sensors / Ride Mode / Comms :: FUN_6ED98 threshold vs fef026fe #1,0xFEF026FE,,
+0x207B5,0x18F11E,Sensors / Ride Mode / Comms :: FUN_6F0E0 debounce/timer count #2,0xFEF0228B,,
+0x207B3,0x18F11C,Sensors / Ride Mode / Comms :: FUN_6F0E0 threshold vs fef0228e #1,0xFEF0228E,,
+0x20729,0x18F03C,Sensors / Ride Mode / Comms :: FUN_725EE threshold vs fef023cc #1,0xFEF023CC,,
+0x2072A,0x18F03E,Sensors / Ride Mode / Comms :: FUN_725EE threshold vs fef023d0 #2,0xFEF023D0,,
+0x20725,0x18F034,Sensors / Ride Mode / Comms :: FUN_72812 debounce/timer count #1,0xFEF02404,,
+0x20726,0x18F036,Sensors / Ride Mode / Comms :: FUN_72812 debounce/timer count #2,0xFEF02402,,
+0x205D1,0x18DA8A,Sensors / Ride Mode / Comms :: Switch/Input Processing debounce/timer count #12,0xFEF021BE,,
+0x20074,0x18DA8E,Starter :: Relay Engage - Max RPM,0xFEF0258E,RPM,X/2.56
+0x2080B,0x1AD874,Throttle By Wire :: FUN_7BA02 threshold vs fef025f8 #1,0xFEF025F8,,
+0x20808,0x1AD86E,Throttle By Wire :: FUN_7BB56 RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x20809,0x1AD870,Throttle By Wire :: FUN_7BB56 debounce/timer count #2,0xFEF02A76,,
+0x20810,0x1AD87E,Throttle By Wire :: FUN_7BC5E debounce/timer count #5,0xFEF02A80,,
+0x20846,0x1AD8F0,Throttle By Wire :: FUN_7CDA2 threshold vs fef02af8 #3,0xFEF02AF8,,
+0x207FE,0x1AD858,Throttle By Wire :: FUN_7CE5C threshold vs fef02ae6 #1,0xFEF02AE6,,
+0x202BA,0x154890,Traction Control :: FUN_41712 debounce/timer count #1,0xFEF00EF2,,
+0x2043C,0x18B6C0,Traction Control :: FUN_4C9BA RPM threshold #1,0xFEF0258E,RPM,X/2.56
+0x2043D,0x18B6C2,Traction Control :: FUN_4C9BA RPM threshold #2,0xFEF0258E,RPM,X/2.56
+0x2043E,0x18B6C4,Traction Control :: FUN_4C9EC throttle threshold #1,0xFEF025D2,Throttle/grip angle,
+0x204FA,0x18B7C2,Traction Control :: FUN_4CA10 debounce/timer count #1,0xFEF013BB,,
+0x2043F,0x18B6C6,Traction Control :: FUN_4CA72 speed threshold #1,0xFEF0263A,Front wheel speed,
+0x2043B,0x18B6BE,Traction Control :: FUN_4CAA4 debounce/timer count #1,0xFEF0139E,,
+0x20450,0x18B6E8,Traction Control :: FUN_4CEB6 debounce/timer count #2,0xFEF013A2,,
+0x2044F,0x18B6E6,Traction Control :: FUN_4CEB6 threshold vs fef0136a #1,0xFEF0136A,,
+0x20455,0x18B70A,Traction Control :: FUN_4D374 debounce/timer count #1,0xFEF0139C,,
+0x20457,0x18B70E,Traction Control :: FUN_4D3C8 debounce/timer count #2,0xFEF01398,,
+0x20456,0x18B70C,Traction Control :: FUN_4D3C8 threshold vs fef01386 #1,0xFEF01386,,
+0x20459,0x18B712,Traction Control :: FUN_4D410 debounce/timer count #2,0xFEF0139A,,
+0x20458,0x18B710,Traction Control :: FUN_4D410 threshold vs fef01386 #1,0xFEF01386,,
+0x20500,0x18B7CA,Traction Control :: FUN_4D458 debounce/timer count #2,0xFEF013AD,,
+0x2045A,0x18B714,Traction Control :: FUN_4D458 throttle threshold #1,0xFEF025D2,Throttle/grip angle,
+0x20501,0x18B7CB,Traction Control :: FUN_4D53E debounce/timer count #4,0xFEF013AE,,
+0x20441,0x18B6CA,Traction Control :: FUN_4DB4C debounce/timer count #2,0xFEF01392,,
+0x20442,0x18B6CC,Traction Control :: FUN_4DB4C debounce/timer count #3,0xFEF01394,,
+0x20440,0x18B6C8,Traction Control :: FUN_4DB4C speed threshold #1,0xFEF0263A,Front wheel speed,
+0x20709,0x18EFE4,Traction Control :: FUN_76D06 debounce/timer count #2,0xFEF027BC,,
+0x20755,0x18F0AE,Traction Control :: FUN_76D06 voltage threshold vs fef025d4 #3,0xFEF025D4,,
+0x20708,0x18EFE2,Traction Control :: FUN_76D06 voltage voltage threshold #1,0xFEF025A6,Supply voltage,
+0x20790,0x18F0F5,Traction Control :: FUN_76D84 debounce/timer count #1,0xFEF027C1,,
+0x130A,0x18B77F,Variant byte array [7] @0x18B77F,0xFEF015CB,,
