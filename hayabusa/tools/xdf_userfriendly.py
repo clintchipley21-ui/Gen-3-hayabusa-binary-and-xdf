@@ -26,7 +26,7 @@ from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'docs/xdf-notes.csv')
-DESC_SHORT = 420
+DESC_SHORT = 620
 SUMMARY_MAX = 220
 VALUE_MAX = 150
 
@@ -137,7 +137,7 @@ START_RULES = (r'^(TPS|IAP) - (In Gear|Neutral/Clutch-In) \| Cyl \d$', r'^SD \(a
                r'^ETV - PWR 1 \|', r'^ALS (Enable|Max Active Time)$')
 
 HEADS = ('STOCK', 'VALUES', 'SD-v4.1 VALUE', 'AXES', 'REFERENCE', 'HOW THE ECU USES IT', 'HOW IT WORKS', 'TUNING NOTES',
-         'CONFIDENCE', 'Previous title', 'DIFFERS FROM', 'CODE ', 'STARTING VALUES')
+         'CONFIDENCE', 'Previous title', 'DIFFERS FROM', 'CODE ', 'STARTING VALUES', 'VERIFIED AXIS INPUT', 'COMPARED AGAINST')
 BLOCK = re.compile(r'<(XDFTABLE|XDFCONSTANT|XDFFLAG) uniqueid="(0x[0-9A-Fa-f]+)"[^>]*>.*?</\1>', re.S)
 
 
@@ -224,8 +224,23 @@ def address(blk):
     return '0x%X' % int(z.group(1), 16) if z else ''
 
 
+def tie_lines(desc):
+    # keep the decompile-verified axis-input and compare-variable ties (condensed) in the shipped XDF
+    out = []
+    for p in desc.split('\n\n'):
+        p = p.strip()
+        if p.startswith('VERIFIED AXIS INPUT'):
+            m = re.search(r':\s*(X =.*|Y =.*)', p)
+            if m:
+                out.append(_cut('AXIS INPUT (verified): ' + m.group(1).strip(), VALUE_MAX))
+        elif p.startswith('COMPARED AGAINST'):
+            who = p[len('COMPARED AGAINST:'):].split(' - the raw value')[0].strip()
+            out.append(_cut('COMPARED vs ' + who, VALUE_MAX))
+    return out
+
+
 def short_desc(desc, addr, race_changed_text):
-    parts = [summary(desc)] + value_line(desc)
+    parts = [summary(desc)] + value_line(desc) + tie_lines(desc)
     tags = []
     conf = confidence(desc)
     if conf:
