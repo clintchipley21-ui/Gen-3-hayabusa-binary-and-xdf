@@ -39657,7 +39657,7 @@ Bit 0x80 toggle. Set in 10L4, clear in 10L1. Function unconfirmed.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x903E" flags="0x0">
     <title>TC Slip-Error Gain</title>
-    <description>Gain applied to the slip error in FUN_4DBD6 (x/16).</description>
+    <description>DECODED (v9.4, confidence HIGH): Traction-control slip-error GAIN. In FUN_4DBD6 the measured slip error is multiplied by this value and divided by 16 (error x X / 16) to form the TC correction term; larger = more aggressive cut per unit of slip error. 8-bit at 0x18B7C4. Leave stock unless retuning traction-control response.</description>
     <CATEGORYMEM index="0" category="46" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7C4" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
     <units />
@@ -42735,7 +42735,7 @@ STOCK (5JCZSJ10): 7863 (raw 7863 / 0x1EB7).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC001" flags="0x0">
     <title>Injector Global Size Scaler (K)</title>
-    <description>Global pulsewidth multiplier applied to every primary AND secondary pulse in FUN_4714C: time = deadtime + fuel_time x (K-400)/200. Displayed here as the factor. Stock K=600 = 1.00. FOR LARGER INJECTORS: factor = old_flow / new_flow (e.g. stock to 2x-flow injectors -&gt; 0.50 -&gt; K=500). Fit with matching deadtime tables. This is the cleanest single injector-size knob.
+    <description>DECODED (v9.4, confidence HIGH): Global pulsewidth multiplier applied to every primary AND secondary pulse in FUN_4714C: time = deadtime + fuel_time x (K-400)/200. Displayed here as the factor. Stock K=600 = 1.00. FOR LARGER INJECTORS: factor = old_flow / new_flow (e.g. stock to 2x-flow injectors -&gt; 0.50 -&gt; K=500). Fit with matching deadtime tables. This is the cleanest single injector-size knob.
 
 STOCK (5JCZSJ10): 1 factor (raw 600 / 0x258).</description>
     <CATEGORYMEM index="0" category="52" />
@@ -42751,7 +42751,7 @@ STOCK (5JCZSJ10): 1 factor (raw 600 / 0x258).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC002" flags="0x0">
     <title>Injector Primary Flow Trim - Cyl 1</title>
-    <description>Per-cylinder primary-injector quantity-to-time scaler in FUN_460F6 (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 1. Use for per-cylinder balance or, alternatively to K, to rescale primaries only.
+    <description>DECODED (v9.4, confidence HIGH): Per-cylinder primary-injector quantity-to-time scaler in FUN_460F6 (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 1. Use for per-cylinder balance or, alternatively to K, to rescale primaries only.
 
 STOCK (5JCZSJ10): 132 raw (raw 132 / 0x84).</description>
     <CATEGORYMEM index="0" category="52" />
@@ -42767,7 +42767,7 @@ STOCK (5JCZSJ10): 132 raw (raw 132 / 0x84).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC003" flags="0x0">
     <title>Injector Primary Flow Trim - Cyl 2</title>
-    <description>Per-cylinder primary-injector quantity-to-time scaler in FUN_460F6 (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 2. Use for per-cylinder balance or, alternatively to K, to rescale primaries only.
+    <description>DECODED (v9.4, confidence HIGH): Per-cylinder primary-injector quantity-to-time scaler in FUN_460F6 (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 2. Use for per-cylinder balance or, alternatively to K, to rescale primaries only.
 
 STOCK (5JCZSJ10): 132 raw (raw 132 / 0x84).</description>
     <CATEGORYMEM index="0" category="52" />
@@ -42783,7 +42783,7 @@ STOCK (5JCZSJ10): 132 raw (raw 132 / 0x84).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC004" flags="0x0">
     <title>Injector Primary Flow Trim - Cyl 3</title>
-    <description>Per-cylinder primary-injector quantity-to-time scaler in FUN_460F6 (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 3. Use for per-cylinder balance or, alternatively to K, to rescale primaries only.
+    <description>DECODED (v9.4, confidence HIGH): Per-cylinder primary-injector quantity-to-time scaler in FUN_460F6 (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 3. Use for per-cylinder balance or, alternatively to K, to rescale primaries only.
 
 STOCK (5JCZSJ10): 132 raw (raw 132 / 0x84).</description>
     <CATEGORYMEM index="0" category="52" />
@@ -42799,7 +42799,7 @@ STOCK (5JCZSJ10): 132 raw (raw 132 / 0x84).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC005" flags="0x0">
     <title>Injector Primary Flow Trim - Cyl 4</title>
-    <description>Per-cylinder primary-injector quantity-to-time scaler in FUN_460F6 (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 4. Use for per-cylinder balance or, alternatively to K, to rescale primaries only.
+    <description>DECODED (v9.4, confidence HIGH): Per-cylinder primary-injector quantity-to-time scaler in FUN_460F6 (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 4. Use for per-cylinder balance or, alternatively to K, to rescale primaries only.
 
 STOCK (5JCZSJ10): 132 raw (raw 132 / 0x84).</description>
     <CATEGORYMEM index="0" category="52" />
@@ -42815,7 +42815,7 @@ STOCK (5JCZSJ10): 132 raw (raw 132 / 0x84).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC006" flags="0x0">
     <title>Injector Secondary Flow Scaler</title>
-    <description>Secondary (showerhead) injector quantity-to-time scaler in FUN_460F6 (secondary time = qty x split x this / 2^22). Stock 104. Rescale if you change the secondary injectors only.
+    <description>DECODED (v9.4, confidence HIGH): Secondary (showerhead) injector quantity-to-time scaler in FUN_460F6 (secondary time = qty x split x this / 2^22). Stock 104. Rescale if you change the secondary injectors only.
 
 STOCK (5JCZSJ10): 104 raw (raw 104 / 0x68).</description>
     <CATEGORYMEM index="0" category="52" />
@@ -42831,7 +42831,7 @@ STOCK (5JCZSJ10): 104 raw (raw 104 / 0x68).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC007" flags="0x0">
     <title>Injector Pulsewidth Minimum</title>
-    <description>Lower clamp on computed injector time before deadtime (FUN_460F6), microseconds.
+    <description>DECODED (v9.4, confidence HIGH): Lower clamp on computed injector time before deadtime (FUN_460F6), microseconds.
 
 STOCK (5JCZSJ10): 250 us (raw 250 / 0xFA).</description>
     <CATEGORYMEM index="0" category="52" />
@@ -42847,7 +42847,7 @@ STOCK (5JCZSJ10): 250 us (raw 250 / 0xFA).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC008" flags="0x0">
     <title>Injector Pulsewidth Maximum</title>
-    <description>Upper clamp on computed injector time before deadtime (FUN_460F6), microseconds (stock 25,000 = 25 ms). Check against your max-RPM injection window if you raise fueling a lot.
+    <description>DECODED (v9.4, confidence HIGH): Upper clamp on computed injector time before deadtime (FUN_460F6), microseconds (stock 25,000 = 25 ms). Check against your max-RPM injection window if you raise fueling a lot.
 
 STOCK (5JCZSJ10): 25000 us (raw 25000 / 0x61A8).</description>
     <CATEGORYMEM index="0" category="52" />
@@ -42863,7 +42863,7 @@ STOCK (5JCZSJ10): 25000 us (raw 25000 / 0x61A8).</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC009" flags="0x0">
     <title>Fuel Blend - Tip-In Rate Gate (forces TPS maps)</title>
-    <description>Tip-in rate gate (FUN_4916E / FUN_491BC). Compared with fef02604 = throttle opening rate (TP now - TP 4 samples ago, 0x8000 = 0), NOT throttle position. While the rate is at/above this value, and for 0x18267A (4) cycles after it drops below, the ECU forces 100% TPS-map fuel (blend weight fef011CA = 256). Stock 33282 = TP rise of 1.41 deg within 4 samples. 0xFFFF disables it (SD-v2 and later race bins do this so the speed-density map keeps authority on tip-in). Earlier XDFs showed this as a 91.4 deg WOT gate - that was wrong.
+    <description>DECODED (v9.4, confidence HIGH): Tip-in rate gate (FUN_4916E / FUN_491BC). Compared with fef02604 = throttle opening rate (TP now - TP 4 samples ago, 0x8000 = 0), NOT throttle position. While the rate is at/above this value, and for 0x18267A (4) cycles after it drops below, the ECU forces 100% TPS-map fuel (blend weight fef011CA = 256). Stock 33282 = TP rise of 1.41 deg within 4 samples. 0xFFFF disables it (SD-v2 and later race bins do this so the speed-density map keeps authority on tip-in). Earlier XDFs showed this as a 91.4 deg WOT gate - that was wrong.
 
 STOCK (5JCZSJ10): 1.41 deg/4 samples (raw 33282 / 0x8202). ADDRESS 0x1824C6, 16-bit.</description>
     <CATEGORYMEM index="0" category="53" />
@@ -42880,7 +42880,7 @@ STOCK (5JCZSJ10): 1.41 deg/4 samples (raw 33282 / 0x8202). ADDRESS 0x1824C6, 16-
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC00A" flags="0x0">
     <title>Fuel :: Neutral/Clutch Maps - Min Vacuum Gate</title>
-    <description>FUN_4543E/455E6: the neutral/clutch-in IAP maps are used only while manifold vacuum (fef02628) is at or above this; FUN_455E6 also uses it for the neutral-dwell counter. Stock 7863 = 0.0 kPa vacuum (i.e. whenever IAP &lt;= baro).
+    <description>DECODED (v9.4, confidence HIGH): FUN_4543E/455E6: the neutral/clutch-in IAP maps are used only while manifold vacuum (fef02628) is at or above this; FUN_455E6 also uses it for the neutral-dwell counter. Stock 7863 = 0.0 kPa vacuum (i.e. whenever IAP &lt;= baro).
 
 ADDRESS 0x182626.</description>
     <CATEGORYMEM index="0" category="53" />
@@ -42897,7 +42897,7 @@ ADDRESS 0x182626.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC00C" flags="0x0">
     <title>Diag :: IAP Sensor Circuit-Low Threshold (raw ADC)</title>
-    <description>Raw IAP ADC below which the IAP circuit-low DTC starts debouncing (FUN_39076). Stock 20.
+    <description>DECODED (v9.4, confidence HIGH): Raw IAP ADC below which the IAP circuit-low DTC starts debouncing (FUN_39076). Stock 20.
 
 ADDRESS 0x1547E0.</description>
     <CATEGORYMEM index="0" category="64" />
@@ -42913,7 +42913,7 @@ ADDRESS 0x1547E0.</description>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0xC00B" flags="0x0">
     <title>Diag :: IAP Sensor Circuit-High Threshold (raw ADC)</title>
-    <description>Raw IAP ADC (fef02574) above which the IAP circuit-high DTC starts debouncing (FUN_390F8/FUN_3917A, debounce 0x1547E6). Stock 983 (~4.8 V).
+    <description>DECODED (v9.4, confidence HIGH): Raw IAP ADC (fef02574) above which the IAP circuit-high DTC starts debouncing (FUN_390F8/FUN_3917A, debounce 0x1547E6). Stock 983 (~4.8 V).
 
 ADDRESS 0x1547E2.</description>
     <CATEGORYMEM index="0" category="64" />

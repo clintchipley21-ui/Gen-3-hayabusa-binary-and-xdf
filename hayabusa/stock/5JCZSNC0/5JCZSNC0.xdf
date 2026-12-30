@@ -33643,8 +33643,8 @@ DIFFERS FROM 5JCZSJ10 (notes describe 5JCZSJ10). @0x1FFEF8 - full notes: docs/xd
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x903E" flags="0x0">
     <title>TC Slip-Error Gain</title>
-    <description>Gain applied to the slip error in traction-control map reader (x/16).
-@0x18B7C4 - full notes: docs/xdf-notes.csv</description>
+    <description>Traction-control slip-error GAIN. In the measured slip error is multiplied by this value and divided by 16 (error x X / 16) to form the TC correction term...
+Confidence HIGH. @0x18B7C4 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="6" />
     <CATEGORYMEM index="1" category="23" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x18B7C4" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36780,7 +36780,7 @@ Confidence HIGH. @0x18EF60 - full notes: docs/xdf-notes.csv</description>
     <title>Injector Global Size Scaler (K)</title>
     <description>Global pulsewidth multiplier applied to every primary AND secondary pulse in Injector Deadtime reader: time = deadtime + fuel_time x (K-400)/200. Displayed here as the factor. Stock K=600 = 1.00.
 STOCK (5JCZSNC0): 1 factor (raw 600 / 0x258).
-@0x1824C8 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1824C8 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="12" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1824C8" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36797,7 +36797,7 @@ STOCK (5JCZSNC0): 1 factor (raw 600 / 0x258).
     <title>Injector Primary Flow Trim - Cyl 1</title>
     <description>Per-cylinder primary-injector quantity-to-time scaler in (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 1.
 STOCK (5JCZSNC0): 132 raw (raw 132 / 0x84).
-@0x1826EF - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1826EF - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="12" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826EF" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36814,7 +36814,7 @@ STOCK (5JCZSNC0): 132 raw (raw 132 / 0x84).
     <title>Injector Primary Flow Trim - Cyl 2</title>
     <description>Per-cylinder primary-injector quantity-to-time scaler in (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 2.
 STOCK (5JCZSNC0): 132 raw (raw 132 / 0x84).
-@0x1826F0 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1826F0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="12" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826F0" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36831,7 +36831,7 @@ STOCK (5JCZSNC0): 132 raw (raw 132 / 0x84).
     <title>Injector Primary Flow Trim - Cyl 3</title>
     <description>Per-cylinder primary-injector quantity-to-time scaler in (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 3.
 STOCK (5JCZSNC0): 132 raw (raw 132 / 0x84).
-@0x1826F1 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1826F1 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="12" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826F1" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36848,7 +36848,7 @@ STOCK (5JCZSNC0): 132 raw (raw 132 / 0x84).
     <title>Injector Primary Flow Trim - Cyl 4</title>
     <description>Per-cylinder primary-injector quantity-to-time scaler in (primary time = qty x split x this / 2^23). Stock 132. Proportional: lower = less fuel on cylinder 4.
 STOCK (5JCZSNC0): 132 raw (raw 132 / 0x84).
-@0x1826F2 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1826F2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="12" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826F2" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36865,7 +36865,7 @@ STOCK (5JCZSNC0): 132 raw (raw 132 / 0x84).
     <title>Injector Secondary Flow Scaler</title>
     <description>Secondary (showerhead) injector quantity-to-time scaler in (secondary time = qty x split x this / 2^22). Stock 104. Rescale if you change the secondary injectors only.
 STOCK (5JCZSNC0): 104 raw (raw 104 / 0x68).
-@0x1826F3 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1826F3 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="12" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1826F3" mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36882,7 +36882,7 @@ STOCK (5JCZSNC0): 104 raw (raw 104 / 0x68).
     <title>Injector Pulsewidth Minimum</title>
     <description>Lower clamp on computed injector time before deadtime, microseconds.
 STOCK (5JCZSNC0): 250 us (raw 250 / 0xFA).
-@0x1825FC - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1825FC - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="12" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1825FC" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36899,7 +36899,7 @@ STOCK (5JCZSNC0): 250 us (raw 250 / 0xFA).
     <title>Injector Pulsewidth Maximum</title>
     <description>Upper clamp on computed injector time before deadtime, microseconds (stock 25,000 = 25 ms). Check against your max-RPM injection window if you raise fueling a lot.
 STOCK (5JCZSNC0): 25000 us (raw 25000 / 0x61A8).
-@0x1825FE - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1825FE - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="12" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1825FE" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36916,7 +36916,7 @@ STOCK (5JCZSNC0): 25000 us (raw 25000 / 0x61A8).
     <title>Fuel Blend - Tip-In Rate Gate (forces TPS maps)</title>
     <description>Tip-in rate gate (Fuel Blend reader / MAP/TPS fuel-blend weight). Compared with fef02604 = throttle opening rate (TP now - TP 4 samples ago, 0x8000 = 0), NOT throttle position.
 STOCK (5JCZSNC0): 1.41 deg/4 samples (raw 33282 / 0x8202).
-@0x1824C6 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1824C6 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="11" />
 
@@ -36933,7 +36933,7 @@ STOCK (5JCZSNC0): 1.41 deg/4 samples (raw 33282 / 0x8202).
   <XDFCONSTANT uniqueid="0xC00A" flags="0x0">
     <title>Fuel :: Neutral/Clutch Maps - Min Vacuum Gate</title>
     <description>fuel finalizer (neutral/clutch select)/455E6: the neutral/clutch-in IAP maps are used only while manifold vacuum (fef02628) is at or above this; Fuel reader also uses it for the neutral-dwell counter. Stock 7863 = 0.0 kPa vacuum (i.e.
-@0x182626 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x182626 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="2" />
     <CATEGORYMEM index="1" category="11" />
 
@@ -36950,7 +36950,7 @@ STOCK (5JCZSNC0): 1.41 deg/4 samples (raw 33282 / 0x8202).
   <XDFCONSTANT uniqueid="0xC00C" flags="0x0">
     <title>Diag :: IAP Sensor Circuit-Low Threshold (raw ADC)</title>
     <description>Raw IAP ADC below which the IAP circuit-low DTC starts debouncing (FUN_39076). Stock 20.
-@0x1547E0 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1547E0 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="33" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1547E0" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
@@ -36966,7 +36966,7 @@ STOCK (5JCZSNC0): 1.41 deg/4 samples (raw 33282 / 0x8202).
   <XDFCONSTANT uniqueid="0xC00B" flags="0x0">
     <title>Diag :: IAP Sensor Circuit-High Threshold (raw ADC)</title>
     <description>Raw IAP ADC (fef02574) above which the IAP circuit-high DTC starts debouncing (FUN_390F8/FUN_3917A, debounce 0x1547E6). Stock 983 (~4.8 V).
-@0x1547E2 - full notes: docs/xdf-notes.csv</description>
+Confidence HIGH. @0x1547E2 - full notes: docs/xdf-notes.csv</description>
     <CATEGORYMEM index="0" category="9" />
     <CATEGORYMEM index="1" category="33" />
     <EMBEDDEDDATA mmedtypeflags="0x02" mmedaddress="0x1547E2" mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" />
