@@ -75,3 +75,245 @@ ram_address,name,meaning,display_unit,conversion,confidence
 0xFEF02978,Wheel speed,"Wheel/vehicle speed (axis input, km/h = X/128)",km/h,X/128,high
 0xFEF02ED8,Pressure,Manifold/baro pressure (axis input),kPa,,medium
 0xFEF02ED6,RPM,Engine speed (axis input),RPM,X/2.56,medium
+0xFEF009AC,Quickshifter :: GP-Sensor Deviation Abor (map output),"Interpolated output of table ""Quickshifter :: GP-Sensor Deviation Abort Threshold vs Gear (flat 65535)""",raw,,high
+0xFEF00952,LF - Level Parameter 3 vs LF Level (map output),"Interpolated output of table ""LF - Level Parameter 3 vs LF Level""",raw,,high
+0xFEF00A64,Cruise Control :: Min Set Speed vs Gear  (map output),"Interpolated output of table ""Cruise Control :: Min Set Speed vs Gear (flat)""",raw,,high
+0xFEF00A62,Cruise Control :: Max Set Speed vs Gear  (map output),"Interpolated output of table ""Cruise Control :: Max Set Speed vs Gear (flat)""",raw,,high
+0xFEF00A68,Cruise Control :: Set Speed Limit (unit  (map output),"Interpolated output of table ""Cruise Control :: Set Speed Limit (unit B) vs Gear (flat)""",raw,,high
+0xFEF0128A,Decel Fuel Cut :: Recovery RPM vs RPM (f (map output),"Interpolated output of table ""Decel Fuel Cut :: Recovery RPM vs RPM (flat)""",raw,,high
+0xFEF011D0,Injector Deadtime - Primary (vs battery  (map output),"Interpolated output of table ""Injector Deadtime - Primary (vs battery voltage)""",us,,high
+0xFEF011F0,Injector Deadtime - Secondary (vs batter (map output),"Interpolated output of table ""Injector Deadtime - Secondary (vs battery voltage)""",us,,high
+0xFEF01690,Idle Control :: Limit vs Engine Speed (f (map output),"Interpolated output of table ""Idle Control :: Limit vs Engine Speed (flat)""",raw,,high
+0xFEF016B4,Idle Control :: Low-RPM Threshold vs ECT (map output),"Interpolated output of table ""Idle Control :: Low-RPM Threshold vs ECT (flat)""",raw,,high
+0xFEF016A2,Idle Control :: Base Airflow vs ECT (map output),"Interpolated output of table ""Idle Control :: Base Airflow vs ECT""",raw,,high
+0xFEF0168A,Idle Control :: Initial Value vs ECT (fl (map output),"Interpolated output of table ""Idle Control :: Initial Value vs ECT (flat)""",raw,,high
+0xFEF016E2,Idle Control :: ECT Curve 4 (map output),"Interpolated output of table ""Idle Control :: ECT Curve 4""",raw,,high
+0xFEF016E4,Idle Control :: ECT Curve 3 (map output),"Interpolated output of table ""Idle Control :: ECT Curve 3""",raw,,high
+0xFEF016E6,Idle Control :: ECT Curve 2 (map output),"Interpolated output of table ""Idle Control :: ECT Curve 2""",raw,,high
+0xFEF016E8,Idle Control :: ECT Curve 1 (map output),"Interpolated output of table ""Idle Control :: ECT Curve 1""",raw,,high
+0xFEF03134,ETV Monitor :: Fault Accumulation Rate v (map output),"Interpolated output of table ""ETV Monitor :: Fault Accumulation Rate vs IAP x RPM""",raw,,high
+0xFEF00944,LF - Engine Torque Estimate (map output),"Interpolated output of table ""LF - Engine Torque Estimate""",raw,,high
+0xFEF009AF,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A1E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF023BE,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00ADE,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF009AE,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00725,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00E6E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01212,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00F9A,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0121D,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0271D,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF015B3,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01309,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF013A8,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF013A9,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02198,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02199,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF020E0,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF020C6,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01349,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0096F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF03147,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF03148,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF015C8,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A30,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A19,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF009C6,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF009C1,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01260,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0125C,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01294,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0121E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF010C6,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C90,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF009C5,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF028C1,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A2F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF009BD,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00701,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0092A,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A8D,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A8B,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A8E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A8F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00A8C,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF009C7,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00970,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00AF4,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00D00,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C7A,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C6F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00D0E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C6A,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00CFF,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00CFC,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C56,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C60,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00D2F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF021C1,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00D5C,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00D64,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00D6C,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00DBB,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00DFC,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00E02,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00E2B,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00E50,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00E86,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00E8F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00B22,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00AFA,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00B13,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C7F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C7B,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00CF2,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C6E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00C83,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00AF7,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00F98,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01348,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0120E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF010C7,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF010CB,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01293,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00F9B,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01644,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF015B0,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01687,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0164C,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF014D5,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF014D6,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF013AC,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF013AA,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01651,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01585,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01688,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF015C9,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF014D4,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF016A4,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF08375,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF016D4,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01699,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF016C2,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF016CC,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C28,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C29,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF021D6,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0219A,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF021C0,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF020D3,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C7D,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C7F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C7E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C80,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF020E1,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C92,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C91,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02207,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02233,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0220C,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C58,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02176,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0220A,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C76,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01C77,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF00B01,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF021AE,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02234,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02274,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02774,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF027C6,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF028BC,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF028BD,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02932,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02292,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02293,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF01210,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02718,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF027A2,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02AA0,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02A5A,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0312D,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0312E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0312F,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF02EA0,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF031CB,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF03296,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0328E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF03216,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0325E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF03274,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0326E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF0324E,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF03244,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF06817,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF03209,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF03218,Status/flag byte,Bit-packed status/flag byte (set & cleared by code via bit masks),bitfield,,medium
+0xFEF009D4,Wheel speed-derived,Derived from Wheel speed (0xFEF02636),km/h,X/128,medium
+0xFEF0093A,Wheel speed-derived,Derived from Wheel speed (0xFEF02636),km/h,X/128,medium
+0xFEF00A89,Gear-derived,Derived from Gear (0xFEF026C2),gear bit,X,medium
+0xFEF02638,Wheel speed-derived,Derived from Wheel speed (0xFEF02636),km/h,X/128,medium
+0xFEF00A22,RPM-derived,Derived from RPM (0xFEF02642),RPM,X/2.56,medium
+0xFEF00ABC,Rear wheel speed (filtered)-derived,Derived from Rear wheel speed (filtered) (0xFEF009F2),,,medium
+0xFEF00BDC,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF01076,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF01074,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF0131E,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF01288,RPM-derived,Derived from RPM (0xFEF0258E),RPM,X/2.56,medium
+0xFEF0165E,RPM-derived,Derived from RPM (0xFEF0155C),RPM,X/2.56,medium
+0xFEF01660,RPM-derived,Derived from RPM (0xFEF0155C),RPM,X/2.56,medium
+0xFEF01662,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF0134A,Slip-derived,Derived from Slip (0xFEF009D0),raw (0x8000=0),X-32768,medium
+0xFEF01358,Lean-derived,Derived from Lean (0xFEF0268E),deg (est.),(X-32768)/182.044,medium
+0xFEF016F0,IAT-derived,Derived from IAT (0xFEF026C3),deg C,X*0.9375-30,medium
+0xFEF01692,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF016FE,RPM-derived,Derived from RPM (0xFEF0258E),RPM,X/2.56,medium
+0xFEF021F4,Rear wheel speed-derived,Derived from Rear wheel speed (0xFEF0263C),,,medium
+0xFEF02690,Lean-derived,Derived from Lean (0xFEF0268E),deg (est.),(X-32768)/182.044,medium
+0xFEF0314A,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF03138,RPM-derived,Derived from RPM (0xFEF02592),RPM,X/2.56,medium
+0xFEF02E84,RPM-derived,Derived from RPM (0xFEF02592),RPM,X/2.56,medium
+0xFEF02624,IAP raw-derived,Derived from IAP raw (0xFEF02574),raw,X,medium
+0xFEF00A58,Wheel speed-derived,Derived from Wheel speed (0xFEF00A00),km/h,X/128,medium
+0xFEF02798,APS-derived,Derived from APS (0xFEF025EC),deg (abs. accel angle),X/364.08,medium
+0xFEF00DA4,Vacuum-derived,Derived from Vacuum (0xFEF02628),vacuum kPa,(X-7862)/393.14,medium
+0xFEF00DA6,Vacuum-derived,Derived from Vacuum (0xFEF02628),vacuum kPa,(X-7862)/393.14,medium
+0xFEF00E2E,TP-derived,Derived from TP (0xFEF025FE),deg (abs. TP angle),X/364.08,medium
+0xFEF00E3A,Vacuum-derived,Derived from Vacuum (0xFEF02628),vacuum kPa,(X-7862)/393.14,medium
+0xFEF015BE,Throttle/grip angle-derived,Derived from Throttle/grip angle (0xFEF025D2),,,medium
+0xFEF01573,Gear-derived,Derived from Gear (0xFEF026C2),gear bit,X,medium
+0xFEF01675,Gear-derived,Derived from Gear (0xFEF026C2),gear bit,X,medium
+0xFEF0167F,Gear-derived,Derived from Gear (0xFEF026C2),gear bit,X,medium
+0xFEF014D7,Gear-derived,Derived from Gear (0xFEF026C2),gear bit,X,medium
+0xFEF0271E,RPM-derived,Derived from RPM (0xFEF0258C),RPM,X/2.56,medium
+0xFEF01ACC,ADC ch33 raw-derived,Derived from ADC ch33 raw (0xFEF0257A),ADC,,medium
+0xFEF016BE,AP-derived,Derived from AP (0xFEF025C0),kPa,(X-7862)/393.14,medium
+0xFEF025FA,TP raw A-derived,Derived from TP raw A (0xFEF0256E),raw,X,medium
+0xFEF025E8,APS raw D-derived,Derived from APS raw D (0xFEF0256A),raw,X,medium
+0xFEF025EA,APS raw E-derived,Derived from APS raw E (0xFEF0256C),raw,X,medium
+0xFEF026B0,Supply voltage-derived,Derived from Supply voltage (0xFEF025A6),V,,medium
+0xFEF026BA,AP-derived,Derived from AP (0xFEF025C0),kPa,(X-7862)/393.14,medium
+0xFEF016C7,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF024D8,ECT-derived,Derived from ECT (0xFEF026BD),deg C,X*0.9375-30,medium
+0xFEF025FC,TP raw B-derived,Derived from TP raw B (0xFEF02570),raw,X,medium
+0xFEF026DA,Power mode (active)-derived,Derived from Power mode (active) (0xFEF026D2),mode,,medium
+0xFEF0227C,Temp ch00-derived,Derived from Temp ch00 (0xFEF026C1),deg C,X*0.9375-30,medium
+0xFEF0310E,Throttle valve position-derived,Derived from Throttle valve position (0xFEF02600),,,medium
+0xFEF03122,Wheel speed-derived,Derived from Wheel speed (0xFEF02636),km/h,X/128,medium
+0xFEF03124,RPM-derived,Derived from RPM (0xFEF02592),RPM,X/2.56,medium
+0xFEF03740,RPM-derived,Derived from RPM (0xFEF0258E),RPM,X/2.56,medium
+0xFEF03768,RPM-derived,Derived from RPM (0xFEF0258E),RPM,X/2.56,medium
+0xFEF013A6,Fixed value,Code writes a fixed value (0),,,low
+0xFEF01AA3,Fixed value,Code writes a fixed value (1),,,low
+0xFEF00AF5,Fixed value,Code writes a fixed value (1),,,low
+0xFEF00C1F,Fixed value,Code writes a fixed value (1),,,low
+0xFEF027B0,Fixed value,Code writes a fixed value (0),,,low
+0xFEF02EA6,Fixed value,Code writes a fixed value (0),,,low
+0xFEF050A4,Fixed value,Code writes a fixed value (0),,,low
+0xFEF08374,Fixed value,Code writes a fixed value (0),,,low
+0xFEF0259C,RPM (copy),Copy of RPM (0xFEF0258C),RPM,X/2.56,high
+0xFEF016FC,Idle Control :: Base Airflow vs ECT (map output) (copy),Copy of Idle Control :: Base Airflow vs ECT (map output) (0xFEF016A2),,,medium
+0xFEF02780,APS raw D-derived (copy),Copy of APS raw D-derived (0xFEF025E8),,,medium
+0xFEF02610,TP raw A-derived (copy),Copy of TP raw A-derived (0xFEF025FA),,,medium
+0xFEF02788,APS raw E-derived (copy),Copy of APS raw E-derived (0xFEF025EA),,,medium
