@@ -20,7 +20,7 @@ address,name,references_in_notes
 0x28582,Pitch Control reader,4
 0x28618,launch-control logic,6
 0x2868A,unidentified,1
-0x28730,unidentified,3
+0x28730,set_FEF00703_b0,3
 0x2883E,Launch reader,1
 0x2888C,launch-control logic,10
 0x289C4,launch-control arming,3
@@ -40,8 +40,8 @@ address,name,references_in_notes
 0x29024,Engine Brake Control reader,6
 0x290EA,Engine Brake Control reader,27
 0x2924C,Engine Brake Control reader,2
-0x2925A,unidentified,1
-0x292A6,unidentified,1
+0x2925A,set_FEF0092D_b0,1
+0x292A6,set_FEF0092E_b0,1
 0x2934E,Pitch Control reader,6
 0x2937E,Pitch Control reader,9
 0x29414,Pitch Control reader,4
@@ -55,10 +55,10 @@ address,name,references_in_notes
 0x297D8,Anti-Lift Control reader,4
 0x29812,LF reader,3
 0x298A0,LF reader,2
-0x29A18,unidentified,1
+0x29A18,get_FEF0094A_b0,1
 0x29A4C,Pitch Control reader,1
 0x29A64,LF reader,1
-0x29A98,unidentified,1
+0x29A98,set_FEF0094C_b1,1
 0x29AB0,anti-lift logic,1
 0x29B3E,Anti-Lift Control reader,2
 0x29B6E,SWITCH Anti-Lift Control reader,2
@@ -70,7 +70,7 @@ address,name,references_in_notes
 0x29E7C,anti-lift logic,8
 0x29FD2,Anti-Lift Control reader,14
 0x2A0CA,Anti-Lift Control reader,3
-0x2A2D6,unidentified,1
+0x2A2D6,set_FEF00970_b2,1
 0x2A33A,SWITCH Anti-Lift Control reader,2
 0x2A4D4,quickshifter module,54
 0x2A526,quickshifter control,3
@@ -132,7 +132,7 @@ address,name,references_in_notes
 0x2CA78,limiter logic,6
 0x2CB40,fuel logic,8
 0x2CC84,set_fef00a30_bit3,4
-0x2CCAA,unidentified,1
+0x2CCAA,set_FEF00A30_b4,1
 0x2CD56,Pitch Control reader,6
 0x2CE16,Pitch Control reader,18
 0x2CFE4,cruise-control logic,3
@@ -178,7 +178,7 @@ address,name,references_in_notes
 0x2EF00,cruise-control logic,4
 0x2EFAE,unidentified,1
 0x2F046,cruise-control logic,4
-0x2F17E,unidentified,1
+0x2F17E,get_FEF00A90_b0,1
 0x2F1A4,unidentified,2
 0x2F2E0,cruise-control logic,6
 0x2F330,cruise-control logic,4
@@ -196,7 +196,7 @@ address,name,references_in_notes
 0x2FBA8,cruise-control logic,8
 0x2FE16,IMU / Wheel Speed reader,5
 0x2FE98,IMU / Wheel Speed reader,6
-0x2FF50,unidentified,1
+0x2FF50,set_FEF00AE6_b0,1
 0x2FF8E,cruise-control logic,4
 0x2FFD8,cruise-control logic,2
 0x30064,cruise-control logic,5
@@ -218,10 +218,10 @@ address,name,references_in_notes
 0x30D6E,Diagnostics - Monitors reader,2
 0x30DD6,O2 closed-loop reader,1
 0x30E22,O2 closed-loop reader,1
-0x30EC6,unidentified,1
-0x30EEC,unidentified,1
-0x30F12,unidentified,1
-0x30F38,unidentified,1
+0x30EC6,set_FEF00B15_b0,1
+0x30EEC,set_FEF00B15_b1,1
+0x30F12,set_FEF00B15_b2,1
+0x30F38,set_FEF00B15_b3,1
 0x30F9C,Diagnostics - Monitors reader,2
 0x31052,Diagnostics - Monitors reader,4
 0x310A4,Diagnostics - Monitors reader,4
@@ -230,8 +230,8 @@ address,name,references_in_notes
 0x31256,Diagnostics - Monitors reader,3
 0x312AC,Diagnostics - Monitors reader,2
 0x312F2,Diagnostics - Monitors reader,4
-0x3140A,unidentified,2
-0x314A2,unidentified,2
+0x3140A,set_FEF00B23_b2,2
+0x314A2,set_FEF00B23_b6,2
 0x314E0,DTC monitor,1
 0x31520,Diagnostics - Monitors reader,3
 0x31562,DTC monitor,1
@@ -243,16 +243,16 @@ address,name,references_in_notes
 0x31924,Diagnostics - Monitors reader,2
 0x3199A,Diagnostics - Monitors reader,2
 0x31A06,Diagnostics - Monitors reader,2
-0x31DC0,unidentified,1
-0x31DE6,unidentified,1
-0x31E58,unidentified,1
-0x31E7E,unidentified,1
-0x31EF0,unidentified,1
-0x31F88,unidentified,1
-0x31FAE,unidentified,1
-0x31FD4,unidentified,1
-0x31FFA,unidentified,1
-0x32046,unidentified,1
+0x31DC0,set_FEF00C26_b2,1
+0x31DE6,set_FEF00C27_b6,1
+0x31E58,set_FEF00C26_b5,1
+0x31E7E,set_FEF00C27_b7,1
+0x31EF0,set_FEF00C27_b0,1
+0x31F88,set_FEF00C27_b4,1
+0x31FAE,set_FEF00C27_b5,1
+0x31FD4,set_FEF00C28_b0,1
+0x31FFA,set_FEF00C28_b1,1
+0x32046,set_FEF00C28_b3,1
 0x3205E,DTC monitor,2
 0x320D4,DTC monitor,3
 0x3214A,DTC monitor,2
@@ -263,16 +263,16 @@ address,name,references_in_notes
 0x32400,Diagnostics - Monitors reader,2
 0x3243E,DTC monitor,1
 0x3253A,Diagnostics - Monitors reader,2
-0x3269A,unidentified,1
-0x326C0,unidentified,1
-0x32732,unidentified,1
-0x32758,unidentified,1
-0x327CA,unidentified,1
-0x32862,unidentified,1
-0x32888,unidentified,1
-0x328AE,unidentified,1
-0x328D4,unidentified,1
-0x32920,unidentified,1
+0x3269A,set_FEF00C3E_b2,1
+0x326C0,set_FEF00C3F_b6,1
+0x32732,set_FEF00C3E_b5,1
+0x32758,set_FEF00C3F_b7,1
+0x327CA,set_FEF00C3F_b0,1
+0x32862,set_FEF00C3F_b4,1
+0x32888,set_FEF00C3F_b5,1
+0x328AE,set_FEF00C40_b0,1
+0x328D4,set_FEF00C40_b1,1
+0x32920,set_FEF00C40_b3,1
 0x32938,DTC monitor,2
 0x329AE,DTC monitor,2
 0x32A24,DTC monitor,84
@@ -342,10 +342,10 @@ address,name,references_in_notes
 0x37E44,O2 closed-loop reader,1
 0x38040,O2 closed-loop reader,1
 0x38092,Diagnostics - Monitors reader,8
-0x381DE,unidentified,1
-0x3822A,unidentified,2
-0x38276,unidentified,1
-0x382C2,unidentified,2
+0x381DE,set_FEF00CF3_b0,1
+0x3822A,set_FEF00CF3_b2,2
+0x38276,set_FEF00CF3_b4,1
+0x382C2,set_FEF00CF3_b6,2
 0x38300,SWITCH DTC P1700 reader,1
 0x38346,Diagnostics - Monitors reader,3
 0x383DC,Diagnostics - Monitors reader,3
@@ -356,12 +356,12 @@ address,name,references_in_notes
 0x3862E,Diagnostics - Monitors reader,3
 0x38750,Diagnostics - Monitors reader,2
 0x38798,Diagnostics - Monitors reader,2
-0x38B72,unidentified,1
+0x38B72,set_FEF00D09_b5,1
 0x38C1E,DTC monitor,1
 0x38C64,Diagnostics - Monitors reader,3
 0x38CA6,DTC monitor,1
-0x38F1E,unidentified,2
-0x38FB6,unidentified,2
+0x38F1E,set_FEF00D0F_b2,2
+0x38FB6,set_FEF00D0F_b6,2
 0x39034,Diagnostics - Monitors reader,3
 0x39076,IAP fuel-map reader,2
 0x390B6,Diagnostics - Monitors reader,3
@@ -369,31 +369,31 @@ address,name,references_in_notes
 0x39138,Diagnostics - Monitors reader,3
 0x3917A,IAP fuel-map reader,2
 0x391BA,Diagnostics - Monitors reader,3
-0x392FA,unidentified,2
-0x39392,unidentified,2
+0x392FA,set_FEF00D18_b2,2
+0x39392,set_FEF00D18_b6,2
 0x393D0,DTC monitor,1
 0x39410,Diagnostics - Monitors reader,3
 0x39492,Diagnostics - Monitors reader,3
 0x394D4,DTC monitor,1
 0x39514,Diagnostics - Monitors reader,3
 0x39596,Diagnostics - Monitors reader,3
-0x396D6,unidentified,2
-0x3976E,unidentified,2
+0x396D6,set_FEF00D22_b2,2
+0x3976E,set_FEF00D22_b6,2
 0x397AC,DTC monitor,1
 0x397EC,Diagnostics - Monitors reader,3
 0x3986E,Diagnostics - Monitors reader,3
 0x398B0,DTC monitor,1
 0x398F0,Diagnostics - Monitors reader,3
 0x39972,Diagnostics - Monitors reader,3
-0x39AFE,unidentified,1
+0x39AFE,set_FEF00D2C_b2,1
 0x39B16,DTC monitor,1
 0x39B66,Diagnostics - Monitors reader,2
 0x39D1C,Diagnostics - Monitors reader,2
 0x39DB0,SWITCH DTC P1650 reader,6
 0x39E8A,Diagnostics - Monitors reader,3
 0x39F6A,Diagnostics - Monitors reader,3
-0x3A04A,unidentified,1
-0x3A0E2,unidentified,1
+0x3A04A,set_FEF00D37_b1,1
+0x3A0E2,set_FEF00D37_b5,1
 0x3A110,DTC monitor,2
 0x3A184,Diagnostics - Monitors reader,3
 0x3A234,Diagnostics - Monitors reader,2
@@ -404,25 +404,25 @@ address,name,references_in_notes
 0x3A7DC,Diagnostics - Monitors reader,2
 0x3A81C,Diagnostics - Monitors reader,3
 0x3A96C,Fuel Blend reader,1
-0x3A9A0,unidentified,1
-0x3A9EC,unidentified,1
-0x3AA12,unidentified,2
+0x3A9A0,set_FEF00D4E_b1,1
+0x3A9EC,set_FEF00D4E_b3,1
+0x3AA12,set_FEF00D4E_b4,2
 0x3AA50,DTC monitor,2
 0x3AA9C,Diagnostics - Monitors reader,3
 0x3AADE,DTC monitor,2
 0x3AB46,Diagnostics - Monitors reader,3
-0x3AC32,unidentified,2
+0x3AC32,set_FEF00D54_b2,2
 0x3AC72,Diagnostics - Monitors reader,2
 0x3ACC0,DTC monitor,7
 0x3ADB4,Diagnostics - Monitors reader,3
 0x3ADF6,Diagnostics - Monitors reader,13
-0x3AFF2,unidentified,1
+0x3AFF2,set_FEF00D5D_b1,1
 0x3B0A2,DTC monitor,7
 0x3B196,Diagnostics - Monitors reader,3
-0x3B32E,unidentified,1
+0x3B32E,set_FEF00D65_b2,1
 0x3B3B8,DTC monitor,7
 0x3B4B8,Diagnostics - Monitors reader,3
-0x3B65C,unidentified,1
+0x3B65C,set_FEF00D6D_b2,1
 0x3B984,O2 closed-loop reader,1
 0x3BB20,DTC monitor,4
 0x3BB62,HO2 / Closed Loop reader,3
@@ -482,21 +482,21 @@ address,name,references_in_notes
 0x3F586,HO2 / Closed Loop reader,3
 0x3F624,Diagnostics - Monitors reader,8
 0x3F6D6,Diagnostics - Monitors reader,3
-0x3F8FC,unidentified,1
-0x3F994,unidentified,1
+0x3F8FC,set_FEF00E51_b3,1
+0x3F994,set_FEF00E51_b7,1
 0x3FA44,DTC monitor,2
 0x3FA96,Diagnostics - Monitors reader,3
 0x3FAD8,DTC monitor,2
 0x3FB46,Diagnostics - Monitors reader,3
-0x3FBE6,unidentified,2
-0x3FC32,unidentified,2
+0x3FBE6,set_FEF00E58_b0,2
+0x3FC32,set_FEF00E58_b2,2
 0x3FCBC,DTC monitor,1
 0x3FED2,DTC monitor,2
 0x3FF24,HO2 / Closed Loop reader,3
 0x3FF66,DTC monitor,2
 0x3FFD4,HO2 / Closed Loop reader,3
-0x40074,unidentified,2
-0x400C0,unidentified,2
+0x40074,set_FEF00E62_b0,2
+0x400C0,set_FEF00E62_b2,2
 0x40132,HO2 / Closed Loop reader,2
 0x40188,DTC monitor,1
 0x401DE,SWITCH DTC P0116 #2 / P0116 #3 reader,1
@@ -507,22 +507,22 @@ address,name,references_in_notes
 0x403B6,HO2 / Closed Loop reader,2
 0x4060C,HO2 / Closed Loop reader,3
 0x406E4,HO2 / Closed Loop reader,3
-0x407D0,unidentified,2
+0x407D0,set_FEF00E74_b2,2
 0x4080E,DTC monitor,1
 0x40866,HO2 / Closed Loop reader,3
 0x4099A,Diagnostics - Monitors reader,3
-0x40B64,unidentified,2
+0x40B64,set_FEF00E7E_b0,2
 0x40D44,DTC monitor,2
 0x40DB4,Diagnostics - Monitors reader,2
 0x40DE2,Diagnostics - Monitors reader,3
-0x40F58,unidentified,1
-0x40FA4,unidentified,1
+0x40F58,set_FEF00E87_b1,1
+0x40FA4,set_FEF00E87_b3,1
 0x4102E,Diagnostics - Monitors reader,2
 0x4104C,Diagnostics - Monitors reader,2
 0x41144,Diagnostics - Monitors reader,3
 0x4120E,Diagnostics - Monitors reader,5
 0x41278,Diagnostics - Monitors reader,2
-0x41526,unidentified,2
+0x41526,set_FEF00EE0_b0,2
 0x416BA,Traction Control reader,4
 0x41712,Traction Control reader,2
 0x4189E,traction-control map reader,10
@@ -533,8 +533,8 @@ address,name,references_in_notes
 0x41CD2,DTC monitor,1
 0x41D12,Traction Control reader,3
 0x41D94,EVAP Purge reader,3
-0x41ED4,unidentified,2
-0x41F6C,unidentified,2
+0x41ED4,set_FEF00F06_b2,2
+0x41F6C,set_FEF00F06_b6,2
 0x421C6,O2 closed-loop reader,1
 0x42216,O2 closed-loop reader,1
 0x42264,EVAP Purge reader,3
@@ -716,7 +716,7 @@ address,name,references_in_notes
 0x4B560,HO2 / Closed Loop reader,4
 0x4B59A,decel-fuel-cut logic,3
 0x4B624,Fuel reader,6
-0x4B752,unidentified,1
+0x4B752,set_FEF012CA_b4,1
 0x4B76A,ignition map reader,4
 0x4B7C0,Fuel reader,4
 0x4B85E,Progressive Limiter reader,9
@@ -785,7 +785,7 @@ address,name,references_in_notes
 0x4F058,ignition map reader,12
 0x4F16E,ignition map reader,2
 0x4F180,ignition map reader,6
-0x4F2A0,unidentified,2
+0x4F2A0,set_FEF01538_b0,2
 0x4F2B8,ignition map reader,7
 0x4F364,ignition map reader,2
 0x4F3A0,ignition map reader,7
@@ -880,7 +880,7 @@ address,name,references_in_notes
 0x52CD4,Idle Control reader,16
 0x52D34,Idle Control reader,2
 0x52DFA,Idle Control reader,4
-0x52E5C,unidentified,1
+0x52E5C,set_FEF0169F_b1,1
 0x52E9A,Idle Control reader,4
 0x52EE4,Idle Control reader,4
 0x52F74,Idle Control reader,10
@@ -913,18 +913,18 @@ address,name,references_in_notes
 0x5425E,Idle Control reader,4
 0x546CA,Idle Control reader,6
 0x5477A,Idle Control reader,6
-0x54824,unidentified,1
+0x54824,set_FEF01C06_b0,1
 0x54890,Diagnostics - DTC Lamp Control reader,2
-0x548CC,unidentified,1
+0x548CC,set_FEF01C08_b0,1
 0x548E4,Diagnostics - DTC Lamp Control reader,2
-0x5492C,unidentified,1
+0x5492C,set_FEF01C09_b0,1
 0x549A4,Diagnostics - DTC Lamp Control reader,8
 0x54A34,Diagnostics - DTC Lamp Control reader,4
-0x54A8A,unidentified,2
+0x54A8A,set_FEF01C0C_b0,2
 0x54AA2,Diagnostics - DTC Lamp Control reader,4
-0x54AF8,unidentified,2
+0x54AF8,set_FEF01C0D_b0,2
 0x54B10,Diagnostics - DTC Lamp Control reader,4
-0x54B66,unidentified,2
+0x54B66,set_FEF01C0E_b0,2
 0x5502E,Meter / CAN Outputs reader,3
 0x550CE,O2 closed-loop reader,1
 0x5518E,Meter Fuel Consumption reader,9
@@ -1063,8 +1063,8 @@ address,name,references_in_notes
 0x5EA12,IMU / Wheel Speed reader,7
 0x5EA9E,IMU / Wheel Speed reader,9
 0x5EB58,IMU / Wheel Speed reader,5
-0x5EC50,unidentified,1
-0x5EC76,unidentified,2
+0x5EC50,set_FEF0219B_b1,1
+0x5EC76,set_FEF0219B_b2,2
 0x5EC9C,IMU / Wheel Speed reader,4
 0x5ECCC,IMU / Wheel Speed reader,3
 0x5ED1A,IMU / Wheel Speed reader,13
@@ -1115,13 +1115,13 @@ address,name,references_in_notes
 0x6ABC6,Ride Mode Presets reader,14
 0x6AD3C,Ride Mode Presets reader,16
 0x6AE4E,Ride Mode Presets reader,4
-0x6AF06,unidentified,1
+0x6AF06,set_FEF0220B_b0,1
 0x6AF48,Ride Mode Presets reader,2
 0x6AF66,Ride Mode Presets reader,2
 0x6AFA2,Ride Mode Presets reader,2
 0x6AFFA,Ride Mode Presets reader,3
 0x6B092,Ride Mode Presets reader,3
-0x6B150,unidentified,1
+0x6B150,set_FEF0220F_b0,1
 0x6B18E,Ride Mode reader,29
 0x6B1F0,Diagnostics - Monitors reader,4
 0x6B298,Ride Mode Presets reader,8
@@ -1181,7 +1181,7 @@ address,name,references_in_notes
 0x70A16,Sensors / Ride Mode / Comms reader,2
 0x711C2,get_fef023bf_bit7,6
 0x71234,get_fef023c0_bit2,6
-0x71422,unidentified,1
+0x71422,get_FEF023C2_b0,1
 0x7195A,Sensors / Ride Mode / Comms reader,2
 0x71A42,Sensors / Ride Mode / Comms reader,4
 0x725EE,Sensors / Ride Mode / Comms reader,6
@@ -1214,7 +1214,7 @@ address,name,references_in_notes
 0x73AC4,launch-control logic,4
 0x73B00,launch-control logic,4
 0x73B52,START/starter switch read,4
-0x73BA6,unidentified,1
+0x73BA6,get_FEF024DF_b0,1
 0x73FD2,sensor/ECU helper,5
 0x740A6,Sensor Scaling (MAP/baro) reader,9
 0x74218,Sensor Scaling (MAP/baro) reader,2
@@ -1279,20 +1279,20 @@ address,name,references_in_notes
 0x77636,IMU / Wheel Speed reader,2
 0x7772E,IMU / Wheel Speed reader,11
 0x777DE,IMU / Wheel Speed reader,2
-0x7782A,unidentified,1
+0x7782A,get_FEF0284C_b0,1
 0x77850,unidentified,1
 0x77876,unidentified,1
 0x7789C,unidentified,1
 0x778C2,get_fef0284c_bit4,6
 0x778E8,get_fef0284c_bit5,7
 0x7790E,unidentified,2
-0x77934,unidentified,3
+0x77934,get_FEF0284C_fld,3
 0x77A72,Sensor Scaling (MAP/baro) reader,3
 0x77A98,Sensor Scaling (MAP/baro) reader,3
 0x77ABE,Sensor Scaling (MAP/baro) reader,3
 0x77AE4,Sensor Scaling (MAP/baro) reader,3
-0x77BC8,unidentified,1
-0x77BEE,unidentified,2
+0x77BC8,set_FEF0284F_b1,1
+0x77BEE,set_FEF0284F_b2,2
 0x77D5C,unidentified,1
 0x77DA8,unidentified,1
 0x77F24,Sensor Scaling (MAP/baro) reader,4
@@ -1310,8 +1310,8 @@ address,name,references_in_notes
 0x79582,Other ETV Maps reader,6
 0x79622,Other ETV Maps reader,2
 0x7968A,SWITCH Other ETV Maps reader,2
-0x796BE,unidentified,1
-0x796CC,unidentified,1
+0x796BE,get_FEF02933_b0,1
+0x796CC,set_FEF02933_b0,1
 0x79724,ETV throttle-map selector,4
 0x79748,ETV throttle-map selector,1
 0x79A14,SWITCH Other ETV Maps reader,18
@@ -1328,7 +1328,7 @@ address,name,references_in_notes
 0x7A638,IMU / Wheel Speed reader,2
 0x7A730,IMU / Wheel Speed reader,4
 0x7A7CA,IMU/lean reader,5
-0x7A86E,unidentified,2
+0x7A86E,get_FEF029FE_b0,2
 0x7A89E,ignition logic,3
 0x7A8D4,IMU / Wheel Speed reader,4
 0x7A92C,IMU / Wheel Speed reader,2
@@ -1353,7 +1353,7 @@ address,name,references_in_notes
 0x7B5D8,ETV throttle-map selector,5
 0x7B8A0,set_fef02a75_bit0,4
 0x7B8C6,set_fef02a75_bit1,4
-0x7B8EC,unidentified,1
+0x7B8EC,set_FEF02A75_b2,1
 0x7BA02,Throttle By Wire reader,2
 0x7BB56,Throttle By Wire reader,4
 0x7BC5E,Throttle By Wire reader,11
@@ -1382,9 +1382,9 @@ address,name,references_in_notes
 0x7CDA2,Throttle By Wire reader,12
 0x7CE5C,Throttle By Wire reader,4
 0x7CEA6,Throttle By Wire reader,10
-0x7D014,unidentified,1
+0x7D014,set_FEF02B14_b0,1
 0x7D02C,ETV safety monitor,33
-0x7D03A,unidentified,1
+0x7D03A,set_FEF02B15_b0,1
 0x7D078,ETV Monitor / Level-2 Safety reader,7
 0x7D0CC,ETV Monitor / Level-2 Safety reader,8
 0x7D186,ETV Monitor / Level-2 Safety reader,2
@@ -1600,7 +1600,7 @@ address,name,references_in_notes
 0x9B3F4,OBD/CAN diagnostics,4
 0x9B4AC,OBD/CAN diagnostics,0
 0x9B4F4,SWITCH Diagnostics - OBD / Communi reader,0
-0x9B9A6,unidentified,4
+0x9B9A6,bit_scan_any_set,4
 0x9BF20,OBD/CAN diagnostics,4
 0x9BFD8,OBD/CAN diagnostics,8
 0x9C1B8,OBD/CAN diagnostics,4

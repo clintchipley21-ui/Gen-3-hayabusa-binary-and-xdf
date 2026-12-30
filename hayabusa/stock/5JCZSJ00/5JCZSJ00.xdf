@@ -78919,7 +78919,7 @@ Confidence LOW. @0x1B9472 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209B9" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_9B9A6 parameter #1</title>
+    <title>Diagnostics - OBD / Communication :: bit_scan_any_set parameter #1</title>
     <description>No code reads this address directly (only data/pointer references), so it is probably a field inside a structure. Purpose unknown - leave stock.
 STOCK (5JCZSJ00): 3 raw (raw 3 / 0x3).
 Confidence LOW. @0x1B9473 - full notes: docs/xdf-notes.csv</description>
@@ -78937,7 +78937,7 @@ Confidence LOW. @0x1B9473 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209BA" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_9B9A6 parameter #2</title>
+    <title>Diagnostics - OBD / Communication :: bit_scan_any_set parameter #2</title>
     <description>No code reads this address directly (only data/pointer references), so it is probably a field inside a structure. Purpose unknown - leave stock.
 STOCK (5JCZSJ00): 128 raw (raw 128 / 0x80).
 Confidence LOW. @0x1B9474 - full notes: docs/xdf-notes.csv</description>
@@ -78955,7 +78955,7 @@ Confidence LOW. @0x1B9474 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209BB" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_9B9A6 parameter #3</title>
+    <title>Diagnostics - OBD / Communication :: bit_scan_any_set parameter #3</title>
     <description>Read by OBD/CAN diagnostics; the trace could not resolve how the value is used (indirect or structure access). Purpose unknown - leave stock.
 STOCK (5JCZSJ00): 4 raw (raw 4 / 0x4).
 Confidence LOW. @0x1B9475 - full notes: docs/xdf-notes.csv</description>
@@ -78973,7 +78973,7 @@ Confidence LOW. @0x1B9475 - full notes: docs/xdf-notes.csv</description>
     </MATH>
   </XDFCONSTANT>
   <XDFCONSTANT uniqueid="0x209BC" flags="0x0">
-    <title>Diagnostics - OBD / Communication :: FUN_9B9A6 threshold (computed input) #4</title>
+    <title>Diagnostics - OBD / Communication :: bit_scan_any_set threshold (computed input) #4</title>
     <description>Compared with a value computed inside the function (not a single RAM variable).
 STOCK (5JCZSJ00): 80 raw (raw 80 / 0x50).
 Confidence MEDIUM. @0x1B9476 - full notes: docs/xdf-notes.csv</description>
